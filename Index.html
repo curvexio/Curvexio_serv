@@ -1,11 +1,162 @@
+
 <!DOCTYPE html>
 <html lang="fr">
 <head>
     <meta charset="UTF-8">
-    <title>Mon site</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Curvexio - Explore un autre monde</title>
+
+    <meta name="description" content="Rejoins Curvexio, un univers Minecraft rempli d'îles flottantes, de mystères et d'aventures.">
+
+    <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
-    <h1>Bienvenue sur mon site !</h1>
-    <p>Mon site est hébergé sur GitHub.</p>
+
+    <!-- NAVIGATION -->
+    <header>
+        <nav>
+            <div class="logo">CURVEXIO</div>
+
+            <ul>
+                <li><a href="#accueil">Accueil</a></li>
+                <li><a href="#univers">Univers</a></li>
+                <li><a href="#aventure">Aventure</a></li>
+                <li><a href="#rejoindre">Rejoindre</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- ACCUEIL -->
+    <main>
+        <section class="hero" id="accueil">
+
+            <div class="floating-island island-one"></div>
+            <div class="floating-island island-two"></div>
+
+            <h1>CURVEXIO</h1>
+
+            <p>
+                Au-delà des nuages, un monde attend d'être découvert.
+                Explore des terres inconnues, découvre des secrets
+                et écris ta propre aventure.
+            </p>
+
+            <div>
+                <a href="#rejoindre" class="btn">
+                    REJOINDRE L'AVENTURE
+                </a>
+
+                <a href="#univers" class="btn btn-secondary">
+                    DÉCOUVRIR LE MONDE
+                </a>
+            </div>
+
+        </section>
+
+        <!-- UNIVERS -->
+        <section class="world" id="univers">
+
+            <h2 class="section-title">UN MONDE À EXPLORER</h2>
+
+            <div class="cards">
+
+                <article class="card reveal">
+                    <h3>☁ Îles flottantes</h3>
+                    <p>
+                        Découvre un lobby suspendu dans les airs,
+                        composé d'îles mystérieuses et de paysages
+                        extraordinaires.
+                    </p>
+                </article>
+
+                <article class="card reveal">
+                    <h3>⚒ Exploration</h3>
+                    <p>
+                        Pars à la découverte de nouveaux territoires,
+                        de structures anciennes et de secrets oubliés.
+                    </p>
+                </article>
+
+                <article class="card reveal">
+                    <h3>✦ Mystères</h3>
+                    <p>
+                        Chaque recoin du monde cache peut-être
+                        une histoire ou un trésor à découvrir.
+                    </p>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- AVENTURE -->
+        <section id="aventure">
+
+            <h2 class="section-title">TON AVENTURE COMMENCE ICI</h2>
+
+            <div class="cards">
+
+                <article class="card reveal">
+                    <h3>Explore</h3>
+                    <p>
+                        Voyage à travers un univers immense
+                        et découvre ses secrets.
+                    </p>
+                </article>
+
+                <article class="card reveal">
+                    <h3>Construis</h3>
+                    <p>
+                        Donne vie à tes idées et laisse
+                        ta créativité s'exprimer.
+                    </p>
+                </article>
+
+                <article class="card reveal">
+                    <h3>Rencontre</h3>
+                    <p>
+                        Rejoins une communauté de joueurs
+                        et partage tes aventures.
+                    </p>
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- REJOINDRE -->
+        <section class="world" id="rejoindre">
+
+            <h2 class="section-title">PRÊT À NOUS REJOINDRE ?</h2>
+
+            <p style="text-align:center; color:var(--beige);">
+                L'aventure de Curvexio n'attend que toi.
+            </p>
+
+            <div style="text-align:center; margin-top:30px;">
+                <button class="btn" id="copy-ip">
+                    COPIER L'ADRESSE DU SERVEUR
+                </button>
+
+                <p id="copy-message" style="margin-top:15px;"></p>
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>© <span id="year"></span> CURVEXIO - Tous droits réservés.</p>
+        <p>Un monde au-delà des nuages.</p>
+    </footer>
+
+    <button id="back-to-top" class="btn" style="display:none; position:fixed; bottom:20px; right:20px;">
+        ↑
+    </button>
+
+    <script src="script.js"></script>
+
 </body>
 </html>
