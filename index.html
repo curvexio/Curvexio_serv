@@ -1,162 +1,142 @@
-
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>Curvexio - Explore un autre monde</title>
-
-    <meta name="description" content="Rejoins Curvexio, un univers Minecraft rempli d'îles flottantes, de mystères et d'aventures.">
-
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#071426">
+  <meta name="description" content="Curvexio — L'aventure prend de la hauteur. Explore, construis et partage ton aventure Minecraft.">
+  <title>Curvexio — L'aventure prend de la hauteur</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
 </head>
-
 <body>
+  <div class="page-glow"></div>
+  <header class="site-header">
+    <a class="brand" href="#accueil" aria-label="Curvexio, accueil">
+      <span class="brand-mark">C</span><span>CURVEXIO</span>
+    </a>
+    <button class="menu-toggle" aria-label="Ouvrir le menu" aria-expanded="false">☰</button>
+    <nav class="main-nav" aria-label="Navigation principale">
+      <a class="active" href="#accueil">Accueil</a>
+      <a href="#univers">Univers</a>
+      <a href="#gameplay">Gameplay</a>
+      <a href="#astrea">Astréa</a>
+      <a href="#communaute">Communauté</a>
+      <a class="nav-join" href="#rejoindre">Nous rejoindre <span>↗</span></a>
+    </nav>
+  </header>
 
-    <!-- NAVIGATION -->
-    <header>
-        <nav>
-            <div class="logo">CURVEXIO</div>
+  <main>
+    <section class="hero" id="accueil">
+      <div class="hero-shade"></div>
+      <div class="hero-content reveal">
+        <p class="eyebrow"><span></span> SERVEUR MINECRAFT • UN UNIVERS À PART</p>
+        <p class="hero-kicker">Bienvenue dans</p>
+        <h1>CURVEXIO</h1>
+        <p class="tagline">L'aventure prend de la hauteur.</p>
+        <p class="hero-copy">Explore des terres inconnues, construis ton territoire, développe tes compétences et écris ta propre histoire dans un monde à découvrir.</p>
+        <div class="hero-actions">
+          <a class="button button-gold" href="#rejoindre">Rejoindre l'aventure <span>→</span></a>
+          <a class="button button-ghost" href="#univers">Découvrir le monde</a>
+        </div>
+      </div>
+      <a class="scroll-cue" href="#univers"><span></span> DÉCOUVRIR</a>
+      <div class="hero-caption">UN MONDE AU-DELÀ DES NUAGES</div>
+    </section>
 
-            <ul>
-                <li><a href="#accueil">Accueil</a></li>
-                <li><a href="#univers">Univers</a></li>
-                <li><a href="#aventure">Aventure</a></li>
-                <li><a href="#rejoindre">Rejoindre</a></li>
-            </ul>
-        </nav>
-    </header>
+    <section class="intro section-wrap" id="univers">
+      <div class="section-heading reveal">
+        <p class="eyebrow">TON HISTOIRE COMMENCE ICI</p>
+        <h2>Un univers <em>à explorer</em></h2>
+        <p>Curvexio est un projet de serveur Minecraft moddé imaginé autour d'une expérience communautaire riche, évolutive et accessible. Aventurier, bâtisseur, commerçant ou explorateur : trouve ta place.</p>
+      </div>
+      <div class="feature-grid">
+        <article class="feature-card reveal">
+          <div class="feature-image image-astrea" role="img" aria-label="Illustration du lobby Astréa"></div>
+          <div class="feature-body"><span class="card-number">01 / LE POINT DE DÉPART</span><h3>Astréa — Le Lobby</h3><p>Une île flottante majestueuse, le cœur de la communauté et le point de rencontre des joueurs.</p><a href="#astrea">Découvrir Astréa <b>↗</b></a></div>
+        </article>
+        <article class="feature-card reveal">
+          <div class="feature-image image-exploration" role="img" aria-label="Illustration de l'exploration"></div>
+          <div class="feature-body"><span class="card-number">02 / PARTIR À L'AVENTURE</span><h3>Exploration</h3><p>Biomes variés, structures inédites, donjons, lieux secrets, boss et ressources rares.</p><a href="#exploration">Explorer le monde <b>↗</b></a></div>
+        </article>
+        <article class="feature-card reveal">
+          <div class="feature-image image-pvp" role="img" aria-label="Illustration du PvP"></div>
+          <div class="feature-body"><span class="card-number">03 / RELEVER LE DÉFI</span><h3>PvP</h3><p>Affronte d'autres joueurs et mesure-toi à de nouveaux défis. Les détails des modes seront ajoutés au fil du projet.</p><a href="#pvp">Découvrir le PvP <b>↗</b></a></div>
+        </article>
+        <article class="feature-card reveal">
+          <div class="feature-image image-construction" role="img" aria-label="Illustration de construction et communauté"></div>
+          <div class="feature-body"><span class="card-number">04 / CRÉER ENSEMBLE</span><h3>Construction & Communauté</h3><p>Développe ton territoire, crée une ville avec d'autres joueurs et participe aux projets collectifs.</p><a href="#communaute">Construire ensemble <b>↗</b></a></div>
+        </article>
+        <article class="feature-card reveal">
+          <div class="feature-image image-grotte" role="img" aria-label="Illustration de la Grotte Astréa"></div>
+          <div class="feature-body"><span class="card-number">05 / UN LIEU MYSTÉRIEUX</span><h3>La Grotte Astréa</h3><p>Un espace à part, rempli de mini-jeux, de beaux lieux à explorer et de surprises à découvrir.</p><a href="#grotte">Entrer dans la grotte <b>↗</b></a></div>
+        </article>
+      </div>
+    </section>
 
-    <!-- ACCUEIL -->
-    <main>
-        <section class="hero" id="accueil">
+    <section class="split-section section-wrap" id="astrea">
+      <div class="split-art art-astrea reveal" role="img" aria-label="Astréa, île flottante"></div>
+      <div class="split-copy reveal">
+        <p class="eyebrow">LE CŒUR DE CURVEXIO</p><h2>Astréa <em>— le point de départ</em></h2>
+        <p>Au-dessus du monde de survie se trouve Astréa, une île flottante pensée comme un véritable lieu de vie. Entre architecture fantastique, nature luxuriante et cristaux mystérieux, c'est ici que la communauté se retrouve.</p>
+        <ul class="gold-list"><li>Une place centrale pour se rencontrer</li><li>Des espaces dédiés aux activités</li><li>Un marché et des lieux d'échange</li><li>Des bâtiments et points d'intérêt</li><li>Un portail vers le monde de survie</li></ul>
+      </div>
+    </section>
 
-            <div class="floating-island island-one"></div>
-            <div class="floating-island island-two"></div>
+    <section class="gameplay section-wrap" id="gameplay">
+      <div class="section-heading reveal"><p class="eyebrow">FAÇONNE TON AVENTURE</p><h2>Un gameplay <em>qui te ressemble</em></h2><p>Développe ton personnage, choisis tes activités et fais évoluer ton territoire.</p></div>
+      <div class="gameplay-grid">
+        <article class="gameplay-panel reveal"><span class="panel-icon">✧</span><h3>RPG & progression</h3><p>Métiers, compétences à améliorer, économie entre joueurs, équipements personnalisés, quêtes et objectifs.</p></article>
+        <article class="gameplay-panel reveal"><span class="panel-icon">✦</span><h3>Magie, technologie & artisanat</h3><p>Découvre des sorts, capacités spéciales, objets enchantés et artefacts. Développe aussi des machines, automatisations et infrastructures.</p></article>
+        <article class="gameplay-panel reveal" id="pvp"><span class="panel-icon">⚔</span><h3>PvP</h3><p>Un espace consacré à l'affrontement entre joueurs. Les informations précises sur les modes et les règles seront communiquées prochainement.</p></article>
+      </div>
+    </section>
 
-            <h1>CURVEXIO</h1>
+    <section class="split-section reverse section-wrap" id="grotte">
+      <div class="split-art art-grotte reveal" role="img" aria-label="La Grotte Astréa"></div>
+      <div class="split-copy reveal">
+        <p class="eyebrow">SOUS LES ÎLES, UN AUTRE MONDE</p><h2>La Grotte <em>Astréa</em></h2>
+        <p>Descends dans un lieu mystérieux imaginé pour changer de rythme et multiplier les découvertes.</p>
+        <ul class="gold-list"><li>Des mini-jeux pour s'amuser ensemble</li><li>Des décors et endroits à explorer</li><li>Des surprises et secrets à découvrir</li></ul>
+        <p class="small-note">Cette rubrique sera enrichie avec tes images et les détails des activités disponibles.</p>
+      </div>
+    </section>
 
-            <p>
-                Au-delà des nuages, un monde attend d'être découvert.
-                Explore des terres inconnues, découvre des secrets
-                et écris ta propre aventure.
-            </p>
+    <section class="community section-wrap" id="communaute">
+      <div class="community-copy reveal"><p class="eyebrow">PLUS QU'UN SERVEUR</p><h2>Une communauté <em>vivante</em></h2><p>Curvexio souhaite proposer un environnement où les joueurs peuvent se retrouver, collaborer et partager leurs aventures.</p></div>
+      <div class="community-points reveal">
+        <div><span>✦</span> Événements communautaires</div>
+        <div><span>✦</span> Quêtes et défis collectifs</div>
+        <div><span>✦</span> Activités entre joueurs</div>
+        <div><span>✦</span> Téléportation avec consentement</div>
+        <div><span>✦</span> Carte interactive du monde</div>
+        <div><span>✦</span> Communication vocale à proximité</div>
+      </div>
+    </section>
 
-            <div>
-                <a href="#rejoindre" class="btn">
-                    REJOINDRE L'AVENTURE
-                </a>
+    <section class="join-section" id="rejoindre">
+      <div class="join-inner reveal">
+        <p class="eyebrow">TA PROCHAINE AVENTURE T'ATTEND</p>
+        <h2>Prêt à prendre <em>de la hauteur ?</em></h2>
+        <p>Explore, construis, combats, échanges et partage de bons moments avec les autres joueurs.</p>
+        <div class="server-address">
+          <span class="server-label">ADRESSE DU SERVEUR</span>
+          <strong id="server-ip">À RENSEIGNER</strong>
+          <button class="copy-button" id="copy-ip" type="button">Copier l'adresse</button>
+        </div>
+        <p class="small-note">L'adresse et les versions compatibles seront ajoutées dès qu'elles seront confirmées.</p>
+      </div>
+    </section>
+  </main>
 
-                <a href="#univers" class="btn btn-secondary">
-                    DÉCOUVRIR LE MONDE
-                </a>
-            </div>
-
-        </section>
-
-        <!-- UNIVERS -->
-        <section class="world" id="univers">
-
-            <h2 class="section-title">UN MONDE À EXPLORER</h2>
-
-            <div class="cards">
-
-                <article class="card reveal">
-                    <h3>☁ Îles flottantes</h3>
-                    <p>
-                        Découvre un lobby suspendu dans les airs,
-                        composé d'îles mystérieuses et de paysages
-                        extraordinaires.
-                    </p>
-                </article>
-
-                <article class="card reveal">
-                    <h3>⚒ Exploration</h3>
-                    <p>
-                        Pars à la découverte de nouveaux territoires,
-                        de structures anciennes et de secrets oubliés.
-                    </p>
-                </article>
-
-                <article class="card reveal">
-                    <h3>✦ Mystères</h3>
-                    <p>
-                        Chaque recoin du monde cache peut-être
-                        une histoire ou un trésor à découvrir.
-                    </p>
-                </article>
-
-            </div>
-        </section>
-
-        <!-- AVENTURE -->
-        <section id="aventure">
-
-            <h2 class="section-title">TON AVENTURE COMMENCE ICI</h2>
-
-            <div class="cards">
-
-                <article class="card reveal">
-                    <h3>Explore</h3>
-                    <p>
-                        Voyage à travers un univers immense
-                        et découvre ses secrets.
-                    </p>
-                </article>
-
-                <article class="card reveal">
-                    <h3>Construis</h3>
-                    <p>
-                        Donne vie à tes idées et laisse
-                        ta créativité s'exprimer.
-                    </p>
-                </article>
-
-                <article class="card reveal">
-                    <h3>Rencontre</h3>
-                    <p>
-                        Rejoins une communauté de joueurs
-                        et partage tes aventures.
-                    </p>
-                </article>
-
-            </div>
-
-        </section>
-
-        <!-- REJOINDRE -->
-        <section class="world" id="rejoindre">
-
-            <h2 class="section-title">PRÊT À NOUS REJOINDRE ?</h2>
-
-            <p style="text-align:center; color:var(--beige);">
-                L'aventure de Curvexio n'attend que toi.
-            </p>
-
-            <div style="text-align:center; margin-top:30px;">
-                <button class="btn" id="copy-ip">
-                    COPIER L'ADRESSE DU SERVEUR
-                </button>
-
-                <p id="copy-message" style="margin-top:15px;"></p>
-            </div>
-
-        </section>
-
-    </main>
-
-    <!-- FOOTER -->
-    <footer>
-        <p>© <span id="year"></span> CURVEXIO - Tous droits réservés.</p>
-        <p>Un monde au-delà des nuages.</p>
-    </footer>
-
-    <button id="back-to-top" class="btn" style="display:none; position:fixed; bottom:20px; right:20px;">
-        ↑
-    </button>
-
-    <script src="script.js"></script>
-
+  <footer class="site-footer">
+    <a class="brand footer-brand" href="#accueil"><span class="brand-mark">C</span><span>CURVEXIO</span></a>
+    <p>Curvexio — L'aventure prend de la hauteur.</p>
+    <span>© <span id="year"></span> Curvexio. Tous droits réservés.</span>
+  </footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
 </body>
 </html>
