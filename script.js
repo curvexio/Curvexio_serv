@@ -1,52 +1,107 @@
+// ========================================
+// MENU DE NAVIGATION
+// ========================================
+
 const menuButton = document.querySelector(".menu-toggle");
 const nav = document.querySelector(".main-nav");
 
 if (menuButton && nav) {
   menuButton.addEventListener("click", () => {
     const isOpen = nav.classList.toggle("open");
+
     menuButton.setAttribute("aria-expanded", String(isOpen));
-    menuButton.setAttribute("aria-label", isOpen ? "Fermer le menu" : "Ouvrir le menu");
+    menuButton.setAttribute(
+      "aria-label",
+      isOpen ? "Fermer le menu" : "Ouvrir le menu"
+    );
   });
 
-  nav.querySelectorAll("a").forEach(link => {
+  nav.querySelectorAll("a").forEach((link) => {
     link.addEventListener("click", () => {
       nav.classList.remove("open");
       menuButton.setAttribute("aria-expanded", "false");
+      menuButton.setAttribute("aria-label", "Ouvrir le menu");
     });
   });
 }
 
-const revealObserver = new IntersectionObserver(entries => {
-  entries.forEach(entry => {
-    if (entry.isIntersecting) {
-      entry.target.classList.add("visible");
-      revealObserver.unobserve(entry.target);
+// ========================================
+// ANIMATIONS AU DÉFILEMENT
+// ========================================
+
+const revealElements = document.querySelectorAll(".reveal");
+
+if ("IntersectionObserver" in window) {
+  const revealObserver = new IntersectionObserver(
+    (entries, observer) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("visible");
+          observer.unobserve(entry.target);
+        }
+      });
+    },
+    {
+      threshold: 0.12
     }
+  );
+
+  revealElements.forEach((element) => {
+    revealObserver.observe(element);
   });
-}, { threshold: 0.12 });
+} else {
+  revealElements.forEach((element) => {
+    element.classList.add("visible");
+  });
+}
 
-document.querySelectorAll(".reveal").forEach(element => revealObserver.observe(element));
+// ========================================
+// ANNÉE AUTOMATIQUE DANS LE FOOTER
+// ========================================
 
-document.getElementById("year").textContent = new Date().getFullYear();
+const yearElement = document.getElementById("year");
 
-// Remplace cette valeur dans index.html lorsque l'adresse officielle du serveur sera connue.
-const serverAddress = document.getElementById("server-ip")?.textContent.trim();
+if (yearElement) {
+  yearElement.textContent = new Date().getFullYear();
+}
+
+// ========================================
+// COPIE DE L'ADRESSE DU SERVEUR
+// ========================================
+
+const serverIpElement = document.getElementById("server-ip");
 const copyButton = document.getElementById("copy-ip");
 const toast = document.getElementById("toast");
 
-copyButton?.addEventListener("click", async () => {
-  if (!serverAddress || serverAddress === "À RENSEIGNER") {
-    toast.textContent = "L'adresse du serveur n'a pas encore été renseignée.";
-    toast.classList.add("show");
-    setTimeout(() => toast.classList.remove("show"), 2600);
-    return;
-  }
-  try {
-    await navigator.clipboard.writeText(serverAddress);
-    toast.textContent = "Adresse copiée !";
-  } catch {
-    toast.textContent = "Copie impossible : sélectionne l'adresse manuellement.";
-  }
+const serverAddress = serverIpElement
+  ? serverIpElement.textContent.trim()
+  : "";
+
+function showToast(message) {
+  if (!toast) return;
+
+  toast.textContent = message;
   toast.classList.add("show");
-  setTimeout(() => toast.classList.remove("show"), 2600);
-});
+
+  setTimeout(() => {
+    toast.classList.remove("show");
+  }, 2600);
+}
+
+if (copyButton) {
+  copyButton.addEventListener("click", async () => {
+    if (!serverAddress || serverAddress === "À RENSEIGNER") {
+      showToast("L'adresse du serveur n'a pas encore été renseignée.");
+      return;
+    }
+
+    try {
+      await navigator.clipboard.writeText(serverAddress);
+      showToast("Adresse du serveur copiée !");
+    } catch (error) {
+      showToast(
+        "Copie impossible : sélectionne l'adresse manuellement."
+      );
+    }
+  });
+}
