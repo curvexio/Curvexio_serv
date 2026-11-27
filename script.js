@@ -3,7 +3,7 @@
    CURVEXIO - INTERACTIONS
    ================================= */
 
-// Animation des éléments au défilement
+// ANIMATIONS AU DÉFILEMENT
 
 const observer = new IntersectionObserver((entries) => {
     entries.forEach(entry => {
@@ -19,7 +19,7 @@ document.querySelectorAll(".reveal").forEach(element => {
     observer.observe(element);
 });
 
-// Animation du logo
+// ANIMATION DU LOGO
 
 const logo = document.querySelector(".logo");
 
@@ -33,7 +33,7 @@ if (logo) {
     });
 }
 
-// Année automatique dans le footer
+// ANNÉE AUTOMATIQUE
 
 const year = document.querySelector("#year");
 
@@ -41,7 +41,7 @@ if (year) {
     year.textContent = new Date().getFullYear();
 }
 
-// Bouton de retour en haut
+// RETOUR EN HAUT
 
 const topButton = document.querySelector("#back-to-top");
 
@@ -59,7 +59,34 @@ if (topButton) {
     });
 }
 
-// Message dans la console
+// COPIER L'ADRESSE MINECRAFT
+
+const copyButton = document.querySelector("#copy-ip");
+const copyMessage = document.querySelector("#copy-message");
+
+// À MODIFIER AVEC TON IP MINECRAFT
+const serverIP = "TON-IP-MINECRAFT";
+
+if (copyButton && copyMessage) {
+    copyButton.addEventListener("click", async () => {
+        try {
+            await navigator.clipboard.writeText(serverIP);
+
+            copyMessage.textContent =
+                "✓ Adresse copiée ! À bientôt sur Curvexio !";
+
+            copyMessage.style.color = "#00E5FF";
+
+        } catch (error) {
+            copyMessage.textContent =
+                "Impossible de copier l'adresse.";
+
+            copyMessage.style.color = "#FFE66D";
+        }
+    });
+}
+
+// CONSOLE
 
 console.log(
     "%c CURVEXIO ",
