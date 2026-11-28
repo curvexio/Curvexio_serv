@@ -1,213 +1,159 @@
-
 <!DOCTYPE html>
 <html lang="fr">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#080d18">
-  <meta name="description" content="Curvexio, l'aventure prend de la hauteur.">
   <title>Curvexio — L'aventure prend de la hauteur</title>
-
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-
   <link rel="stylesheet" href="style.css">
   <script src="script.js" defer></script>
 </head>
+
 <body>
 
-<div class="page-glow"></div>
-
-<header class="site-header">
-  <a class="brand" href="index.html">
-    <img class="brand-logo" src="assets/logo-curvexio.png" alt="Logo Curvexio">
-    <span class="brand-copy">
-      <span class="brand-name">CURVEXIO</span>
-      <span class="brand-tagline">L'aventure prend de la hauteur.</span>
+<header class="header">
+  <a href="index.html" class="brand">
+    <img src="assets/logo-curvexio.png" alt="Logo Curvexio">
+    <span class="brand-name">
+      CURVEXIO<sup>BY AXEL</sup>
+      <small>L'aventure prend de la hauteur</small>
     </span>
   </a>
 
-  <button class="menu-toggle" type="button" aria-label="Ouvrir le menu" aria-expanded="false">
-    <span></span>
-    <span></span>
-    <span></span>
-  </button>
-
-  <nav class="main-nav">
-    <a href="index.html">Accueil</a>
-    <a href="astrea.html">Astréa</a>
-    <a href="exploration.html">Exploration</a>
-    <a href="pvp.html">PvP</a>
-    <a href="construction.html">Communauté</a>
-    <a href="grotte.html">La Grotte</a>
+  <nav class="navigation">
+    <a href="#accueil">Accueil</a>
+    <a href="#univers">Nos univers</a>
+    <a href="#serveur">Le serveur</a>
   </nav>
 </header>
 
 <main>
 
-  <!-- GRANDE BANNIÈRE D'ACCUEIL -->
-  <section class="hero">
-    <div class="hero-content reveal">
-      <p class="eyebrow">BIENVENUE DANS UN NOUVEL UNIVERS</p>
+<section class="hero" id="accueil">
+  <div class="hero-content">
+    <p class="eyebrow">BIENVENUE SUR NOTRE SERVEUR MINECRAFT</p>
+    <h1>CURVEXIO</h1>
+    <h2>L'aventure prend de la hauteur.</h2>
 
-      <h1>CURVEXIO</h1>
+    <p>
+      Explore un univers unique, rencontre une communauté,
+      relève des défis et écris ta propre histoire.
+    </p>
 
-      <p class="hero-subtitle">
-        L'aventure prend de la hauteur.
-      </p>
+    <a href="#univers" class="main-button">Découvrir Curvexio</a>
+  </div>
+</section>
 
-      <p class="hero-description">
-        Explore des terres mystérieuses, relève des défis et écris
-        ta propre histoire dans un univers Minecraft unique.
-      </p>
+<section class="intro section">
+  <p class="eyebrow">UN UNIVERS À DÉCOUVRIR</p>
+  <h2>Bienvenue dans l'aventure</h2>
 
-      <div class="hero-actions">
-        <a href="#univers" class="button button-primary">
-          Découvrir le serveur
-        </a>
+  <p>
+    Curvexio est un serveur Minecraft imaginé pour rassembler
+    les joueurs autour de plusieurs expériences : exploration,
+    PvP, construction, mini-jeux et communauté.
+  </p>
+</section>
 
-        <a href="astrea.html" class="button button-secondary">
-          Explorer Astréa
-        </a>
+<section class="section univers" id="univers">
+  <p class="eyebrow">EXPLORE NOS DIFFÉRENTS MONDES</p>
+  <h2>Les univers de Curvexio</h2>
+
+  <div class="cards">
+
+    <article class="card">
+      <img src="assets/astrea-lobby.png" alt="Astréa">
+      <div class="card-content">
+        <span class="number">01</span>
+        <h3>Astréa — Le Lobby</h3>
+        <p>
+          Découvre le cœur de Curvexio, un lieu de rencontre
+          pour préparer tes prochaines aventures.
+        </p>
+        <a href="astrea.html" class="card-button">Découvrir</a>
       </div>
+    </article>
 
-      <!-- BOUTON POUR COPIER L'ADRESSE -->
-      <div class="server-address">
-        <span class="server-label">ADRESSE DU SERVEUR</span>
-
-        <button class="server-copy-button" id="copy-ip" type="button">
-          Copier l'adresse Minecraft
-        </button>
-
-        <span id="server-ip" data-address="À RENSEIGNER" hidden></span>
+    <article class="card">
+      <img src="assets/exploration.png" alt="Exploration">
+      <div class="card-content">
+        <span class="number">02</span>
+        <h3>Exploration</h3>
+        <p>
+          Pars à la découverte de nouveaux paysages,
+          de lieux mystérieux et de secrets cachés.
+        </p>
+        <a href="exploration.html" class="card-button">Découvrir</a>
       </div>
-    </div>
-  </section>
+    </article>
 
-  <!-- LES DIFFÉRENTES SECTIONS -->
-  <section class="section" id="univers">
+    <article class="card">
+      <img src="assets/pvp.png" alt="PvP">
+      <div class="card-content">
+        <span class="number">03</span>
+        <h3>PvP</h3>
+        <p>
+          Affronte d'autres joueurs, développe tes compétences
+          et prouve ta valeur dans les combats.
+        </p>
+        <a href="pvp.html" class="card-button">Découvrir</a>
+      </div>
+    </article>
 
-    <div class="section-heading reveal">
-      <p class="eyebrow">UN MONDE À DÉCOUVRIR</p>
-      <h2>Ton aventure commence ici</h2>
+    <article class="card">
+      <img src="assets/construction-communaute.png" alt="Construction et communauté">
+      <div class="card-content">
+        <span class="number">04</span>
+        <h3>Construction & Communauté</h3>
+        <p>
+          Construis, partage tes créations et participe
+          à la vie de la communauté.
+        </p>
+        <a href="construction.html" class="card-button">Découvrir</a>
+      </div>
+    </article>
 
-      <p>
-        Explore les différents univers de Curvexio, découvre de
-        nouveaux endroits et partage ton aventure avec les autres joueurs.
-      </p>
-    </div>
+    <article class="card">
+      <img src="assets/grotte-astrea.png" alt="La Grotte Astréa">
+      <div class="card-content">
+        <span class="number">05</span>
+        <h3>La Grotte Astréa</h3>
+        <p>
+          Découvre un espace rempli de mini-jeux,
+          d'activités et de lieux à explorer.
+        </p>
+        <a href="grotte.html" class="card-button">Découvrir</a>
+      </div>
+    </article>
 
-    <div class="feature-grid">
+  </div>
+</section>
 
-      <article class="feature-card reveal">
-        <div class="feature-image image-astrea"></div>
-        <div class="feature-content">
-          <span class="card-number">01</span>
-          <h3>Astréa — Le Lobby</h3>
-          <p>Découvre le cœur de Curvexio et prépare ton aventure.</p>
-          <a href="astrea.html" class="button button-primary">Découvrir</a>
-        </div>
-      </article>
+<section class="server-section section" id="serveur">
+  <p class="eyebrow">REJOINS-NOUS</p>
+  <h2>Prêt à nous rejoindre ?</h2>
+  <p>
+    L'aventure Curvexio n'attend plus que toi.
+    Copie l'adresse du serveur et rejoins la communauté !
+  </p>
 
-      <article class="feature-card reveal">
-        <div class="feature-image image-exploration"></div>
-        <div class="feature-content">
-          <span class="card-number">02</span>
-          <h3>Exploration</h3>
-          <p>Parcours des paysages, découvre des lieux et relève des défis.</p>
-          <a href="exploration.html" class="button button-primary">Découvrir</a>
-        </div>
-      </article>
+  <button
+    class="ip-button"
+    data-copy="À RENSEIGNER"
+    id="serverIp">
+    <span id="ipText">IP : À RENSEIGNER</span>
+    <span class="copy-label">Copier</span>
+  </button>
 
-      <article class="feature-card reveal">
-        <div class="feature-image image-pvp"></div>
-        <div class="feature-content">
-          <span class="card-number">03</span>
-          <h3>PvP</h3>
-          <p>Affronte les autres joueurs et montre ta maîtrise du combat.</p>
-          <a href="pvp.html" class="button button-primary">Découvrir</a>
-        </div>
-      </article>
-
-      <article class="feature-card reveal">
-        <div class="feature-image image-construction"></div>
-        <div class="feature-content">
-          <span class="card-number">04</span>
-          <h3>Construction & Communauté</h3>
-          <p>Construis, partage tes idées et fais vivre le serveur.</p>
-          <a href="construction.html" class="button button-primary">Découvrir</a>
-        </div>
-      </article>
-
-      <article class="feature-card reveal">
-        <div class="feature-image image-grotte"></div>
-        <div class="feature-content">
-          <span class="card-number">05</span>
-          <h3>La Grotte Astréa</h3>
-          <p>Découvre des mini-jeux et des endroits surprenants.</p>
-          <a href="grotte.html" class="button button-primary">Découvrir</a>
-        </div>
-      </article>
-
-    </div>
-  </section>
-
-  <!-- PRÉSENTATION D'ASTRÉA -->
-  <section class="split-section">
-    <div class="split-art art-astrea reveal"></div>
-
-    <div class="split-content reveal">
-      <p class="eyebrow">LE POINT DE DÉPART</p>
-      <h2>Astréa, le cœur de Curvexio</h2>
-
-      <p>
-        Retrouve les joueurs dans le lobby, découvre les possibilités
-        du serveur et prépare-toi à partir à l'aventure.
-      </p>
-
-      <a href="astrea.html" class="button button-secondary">
-        Découvrir Astréa
-      </a>
-    </div>
-  </section>
-
-  <!-- FIN -->
-  <section class="join-section">
-    <div class="join-content reveal">
-      <p class="eyebrow">TON AVENTURE T'ATTEND</p>
-      <h2>Prêt à rejoindre Curvexio ?</h2>
-
-      <p>
-        Explore les différentes facettes du serveur et trouve
-        ta prochaine aventure.
-      </p>
-
-      <a href="#accueil" class="button button-primary">
-        Retour en haut
-      </a>
-    </div>
-  </section>
+  <p class="copy-message" id="copyMessage" aria-live="polite"></p>
+</section>
 
 </main>
 
-<footer class="site-footer">
-  <a class="brand" href="index.html">
-    <img class="brand-logo" src="assets/logo-curvexio.png" alt="Logo Curvexio">
-    <span class="brand-copy">
-      <span class="brand-name">CURVEXIO</span>
-      <span class="brand-tagline">L'aventure prend de la hauteur.</span>
-    </span>
-  </a>
-
-  <p>Un univers Minecraft à découvrir ensemble.</p>
-
-  <span class="copyright">
-    © <span id="year"></span> Curvexio. Tous droits réservés.
-  </span>
+<footer class="footer">
+  <a href="index.html" class="footer-brand">CURVEXIO <sup>BY AXEL</sup></a>
+  <p>L'aventure prend de la hauteur.</p>
+  <p>© 2026 Curvexio — Tous droits réservés.</p>
 </footer>
-
-<div class="toast" id="toast" role="status" aria-live="polite"></div>
 
 </body>
 </html>
