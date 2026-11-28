@@ -1,45 +1,63 @@
-
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Exploration — Curvexio</title>
-<link rel="stylesheet" href="style.css">
-<script src="script.js" defer></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Exploration — Curvexio</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<div class="page-glow"></div>
-<header class="site-header">
-<a class="brand" href="index.html"><img class="brand-logo" src="assets/logo-curvexio.png" alt="Logo Curvexio"><span class="brand-copy"><span class="brand-name">CURVEXIO</span><span class="brand-tagline">L'aventure prend de la hauteur.</span></span></a>
-<button class="menu-toggle" type="button" aria-label="Ouvrir le menu" aria-expanded="false"><span></span><span></span><span></span></button>
-<nav class="main-nav"><a href="index.html">Accueil</a><a href="astrea.html">Astréa</a><a href="exploration.html">Exploration</a><a href="pvp.html">PvP</a><a href="construction.html">Communauté</a><a href="grotte.html">La Grotte</a></nav>
+
+<header class="header">
+  <a href="index.html" class="brand">
+    <img src="assets/logo-curvexio.png" alt="Logo Curvexio">
+    <span class="brand-name">CURVEXIO<sup>BY AXEL</sup><small>L'aventure prend de la hauteur</small></span>
+  </a>
+  <nav class="navigation">
+    <a href="index.html">Accueil</a>
+    <a href="index.html#univers">Nos univers</a>
+    <a href="index.html#serveur">Le serveur</a>
+  </nav>
 </header>
 
-<main>
-<section class="detail-hero exploration"><div class="reveal"><p class="eyebrow">AU-DELÀ DE L'HORIZON</p><h1>Exploration</h1></div></section>
-<section class="detail-body">
-<div class="detail-intro reveal">
-<p class="eyebrow">DÉCOUVRE LE MONDE</p>
-<h1>L'exploration n'a pas de limites</h1>
-<p>L'exploration est une invitation à prendre la route et à découvrir le monde de Curvexio. Traverse des paysages variés, observe les environnements qui t'entourent et garde l'œil ouvert : les lieux les plus intéressants sont parfois ceux que l'on ne s'attend pas à trouver.</p>
-</div>
-<div class="detail-gallery reveal"><div class="gallery-image exploration"></div></div>
-<div class="detail-copy reveal">
-<h2>Pars à la découverte</h2>
-<p>Avance à ton rythme, pars avec tes amis ou prends le temps de contempler les constructions et les décors. Chaque expédition peut devenir une nouvelle histoire à raconter à la communauté.</p>
-<h2>Ouvre les yeux</h2>
-<p>Les paysages, les chemins et les lieux cachés font partie de l'aventure. Prends le temps de découvrir ce que le monde de Curvexio a à offrir.</p>
-</div>
-<div class="detail-footer-actions"><a class="button button-primary" href="index.html">Retour à l'accueil</a></div>
+<section class="detail-hero" style="background-image:linear-gradient(#080d1a88,#080d1add),url('assets/exploration.png')">
+  <div>
+    <p class="eyebrow">02 — PARS À L'AVENTURE</p>
+    <h1>Exploration</h1>
+    <p>De nouveaux horizons t'attendent.</p>
+  </div>
 </section>
+
+<main class="section">
+  <div class="detail-content">
+    <h2>Un monde à parcourir</h2>
+
+    <p>
+      L'exploration est une invitation à partir à l'aventure,
+      à découvrir des paysages variés et à parcourir le monde
+      de Curvexio.
+    </p>
+
+    <p>
+      Avance à ton rythme, observe ton environnement et pars
+      à la recherche de lieux intéressants. Chaque excursion
+      peut devenir une nouvelle aventure à partager avec
+      les autres joueurs.
+    </p>
+
+    <div class="gallery">
+      <img src="assets/exploration.png" alt="Univers Exploration">
+    </div>
+
+    <a href="index.html" class="back-button">Retour à l'accueil</a>
+  </div>
 </main>
 
-<footer class="site-footer">
-<a class="brand" href="index.html"><img class="brand-logo" src="assets/logo-curvexio.png" alt="Logo Curvexio"><span class="brand-copy"><span class="brand-name">CURVEXIO</span><span class="brand-tagline">L'aventure prend de la hauteur.</span></span></a>
-<p>Un univers Minecraft à découvrir ensemble.</p>
-<span class="copyright">© <span id="year"></span> Curvexio. Tous droits réservés.</span>
+<footer class="footer">
+  <a href="index.html" class="footer-brand">CURVEXIO <sup>BY AXEL</sup></a>
+  <p>L'aventure prend de la hauteur.</p>
+  <p>© 2026 Curvexio — Tous droits réservés.</p>
 </footer>
-<div class="toast" id="toast"></div>
+
 </body>
 </html>
