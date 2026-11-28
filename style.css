@@ -432,3 +432,54 @@ a {
   display: block;
   margin: 20px auto;
 }
+
+/* AJOUT : SECTION DE TÉLÉCHARGEMENT DU MOD CURVEXIO */
+
+.download-section {
+  width: 100%;
+  margin-top: 30px;
+  padding: 25px 20px;
+  text-align: center;
+  border: 1px solid rgba(217, 173, 91, 0.25);
+  border-radius: 18px;
+  background: rgba(16, 26, 45, 0.85);
+}
+
+.download-section h3 {
+  color: var(--gold-light);
+  font-size: 1.2rem;
+  margin-bottom: 8px;
+}
+
+.mod-version {
+  color: var(--muted);
+  font-size: 0.85rem;
+  margin-bottom: 18px;
+}
+
+.download-buttons {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.download-buttons .main-button {
+  font-family: inherit;
+}
+
+@media (max-width: 750px) {
+  .download-section {
+    padding: 22px 12px;
+  }
+
+  .download-buttons {
+    flex-direction: column;
+  }
+
+  .download-buttons .main-button {
+    width: 100%;
+    max-width: 280px;
+  }
+}
