@@ -1,7 +1,5 @@
-// ========================================
-// MENU DE NAVIGATION
-// ========================================
 
+// MENU MOBILE
 const menuButton = document.querySelector(".menu-toggle");
 const nav = document.querySelector(".main-nav");
 
@@ -25,10 +23,7 @@ if (menuButton && nav) {
   });
 }
 
-// ========================================
 // ANIMATIONS AU DÉFILEMENT
-// ========================================
-
 const revealElements = document.querySelectorAll(".reveal");
 
 if ("IntersectionObserver" in window) {
@@ -41,9 +36,7 @@ if ("IntersectionObserver" in window) {
         }
       });
     },
-    {
-      threshold: 0.12
-    }
+    { threshold: 0.12 }
   );
 
   revealElements.forEach((element) => {
@@ -55,27 +48,17 @@ if ("IntersectionObserver" in window) {
   });
 }
 
-// ========================================
-// ANNÉE AUTOMATIQUE DANS LE FOOTER
-// ========================================
-
+// ANNÉE AUTOMATIQUE
 const yearElement = document.getElementById("year");
 
 if (yearElement) {
   yearElement.textContent = new Date().getFullYear();
 }
 
-// ========================================
-// COPIE DE L'ADRESSE DU SERVEUR
-// ========================================
-
-const serverIpElement = document.getElementById("server-ip");
+// COPIE DE L'ADRESSE MINECRAFT
 const copyButton = document.getElementById("copy-ip");
 const toast = document.getElementById("toast");
-
-const serverAddress = serverIpElement
-  ? serverIpElement.textContent.trim()
-  : "";
+const serverIp = document.getElementById("server-ip");
 
 function showToast(message) {
   if (!toast) return;
@@ -90,18 +73,18 @@ function showToast(message) {
 
 if (copyButton) {
   copyButton.addEventListener("click", async () => {
-    if (!serverAddress || serverAddress === "À RENSEIGNER") {
-      showToast("L'adresse du serveur n'a pas encore été renseignée.");
+    const address = serverIp?.dataset.address?.trim() || "";
+
+    if (!address || address === "À RENSEIGNER") {
+      showToast("L'adresse du serveur sera bientôt disponible.");
       return;
     }
 
     try {
-      await navigator.clipboard.writeText(serverAddress);
+      await navigator.clipboard.writeText(address);
       showToast("Adresse du serveur copiée !");
-    } catch (error) {
-      showToast(
-        "Copie impossible : sélectionne l'adresse manuellement."
-      );
+    } catch {
+      showToast("Copie impossible : sélectionne l'adresse manuellement.");
     }
   });
 }
