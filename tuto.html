@@ -56,6 +56,12 @@
             height: auto;
             margin: 20px auto 0;
             border-radius: 8px;
+            cursor: zoom-in;
+            transition: transform 0.25s;
+        }
+
+        .step img:hover {
+            transform: scale(1.02);
         }
 
         .step p {
@@ -78,6 +84,60 @@
             padding: 25px;
             border-top: 1px solid #c9a227;
             color: #aaaaaa;
+        }
+
+        /* AGRANDISSEMENT DES IMAGES */
+
+        .image-modal {
+            display: none;
+            position: fixed;
+            z-index: 1000;
+            inset: 0;
+            background: rgba(0, 0, 0, 0.92);
+            justify-content: center;
+            align-items: center;
+            padding: 25px;
+        }
+
+        .image-modal.active {
+            display: flex;
+        }
+
+        .image-modal img {
+            max-width: 95%;
+            max-height: 90vh;
+            object-fit: contain;
+            border-radius: 10px;
+            cursor: zoom-out;
+        }
+
+        .close-modal {
+            position: absolute;
+            top: 20px;
+            right: 30px;
+            color: white;
+            font-size: 45px;
+            font-weight: bold;
+            cursor: pointer;
+            background: none;
+            border: none;
+        }
+
+        @media (max-width: 600px) {
+            .image-modal {
+                padding: 10px;
+            }
+
+            .image-modal img {
+                max-width: 100%;
+                max-height: 85vh;
+            }
+
+            .close-modal {
+                top: 10px;
+                right: 15px;
+                font-size: 38px;
+            }
         }
     </style>
 </head>
@@ -184,6 +244,43 @@
 <footer>
     © Curvexio — Tous droits réservés
 </footer>
+
+<!-- FENÊTRE D'AGRANDISSEMENT -->
+
+<div class="image-modal" id="imageModal" onclick="closeImage()">
+    <button class="close-modal" aria-label="Fermer" onclick="closeImage()">×</button>
+    <img id="modalImage" src="" alt="Image agrandie">
+</div>
+
+<script>
+    const modal = document.getElementById("imageModal");
+    const modalImage = document.getElementById("modalImage");
+
+    document.querySelectorAll(".step img").forEach(function(image) {
+        image.addEventListener("click", function(event) {
+            event.stopPropagation();
+            modalImage.src = this.src;
+            modalImage.alt = this.alt;
+            modal.classList.add("active");
+        });
+    });
+
+    function closeImage() {
+        modal.classList.remove("active");
+        modalImage.src = "";
+    }
+
+    modalImage.addEventListener("click", function(event) {
+        event.stopPropagation();
+        closeImage();
+    });
+
+    document.addEventListener("keydown", function(event) {
+        if (event.key === "Escape") {
+            closeImage();
+        }
+    });
+</script>
 
 </body>
 </html>
