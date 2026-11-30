@@ -8,6 +8,179 @@
   <link rel="stylesheet" href="style.css">
   <link rel="icon" type="image/x-icon" href="assets/favicon.ico">
   <script src="script.js" defer></script>
+
+  <!-- Présentation et fond adaptatif de la page d'accueil -->
+  <style>
+    /* Fond ordinateur */
+    .hero {
+      background-image:
+        linear-gradient(
+          90deg,
+          rgba(10, 17, 43, 0.30) 0%,
+          rgba(10, 17, 43, 0.12) 55%,
+          rgba(10, 17, 43, 0.02) 100%
+        ),
+        url("assets/fond-accueil-aube-1920x1080.png");
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+      min-height: 85vh;
+      display: flex;
+      align-items: center;
+    }
+
+    .hero-content {
+      width: min(100% - 40px, 1200px);
+      margin: 0 auto;
+      padding: 70px 0;
+      text-align: left;
+    }
+
+    .hero-content > p:not(.eyebrow) {
+      max-width: 560px;
+      line-height: 1.8;
+    }
+
+    .hero-content .main-button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      margin: 12px 10px 0 0;
+    }
+
+    /* Présentation de l'introduction */
+    .intro {
+      max-width: 950px;
+      margin-left: auto;
+      margin-right: auto;
+      text-align: center;
+    }
+
+    .intro > p:last-child {
+      max-width: 760px;
+      margin-left: auto;
+      margin-right: auto;
+      line-height: 1.8;
+    }
+
+    /* Cartes des univers */
+    .univers .cards {
+      align-items: stretch;
+    }
+
+    .univers .card {
+      display: flex;
+      flex-direction: column;
+      height: 100%;
+      overflow: hidden;
+    }
+
+    .univers .card img {
+      width: 100%;
+      display: block;
+      object-fit: cover;
+    }
+
+    .univers .card-content {
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+    }
+
+    .univers .card-content p {
+      line-height: 1.7;
+      flex: 1;
+    }
+
+    .univers .card-button {
+      align-self: flex-start;
+      margin-top: 15px;
+    }
+
+    /* Zone serveur */
+    .server-section {
+      text-align: center;
+    }
+
+    .server-section > p:not(.eyebrow) {
+      max-width: 700px;
+      margin-left: auto;
+      margin-right: auto;
+      line-height: 1.8;
+    }
+
+    .server-buttons {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .download-section {
+      width: 100%;
+      max-width: 650px;
+      margin: 30px auto 0;
+      text-align: center;
+    }
+
+    .download-buttons {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 14px;
+    }
+
+    /* Adaptation téléphone */
+    @media (max-width: 768px) {
+      .hero {
+        background-image:
+          linear-gradient(
+            180deg,
+            rgba(10, 17, 43, 0.10) 0%,
+            rgba(10, 17, 43, 0.18) 45%,
+            rgba(10, 17, 43, 0.42) 100%
+          ),
+          url("assets/fond-accueil-aube-mobile-1080x1920.png");
+        background-position: center;
+        background-size: cover;
+        min-height: 85vh;
+      }
+
+      .hero-content {
+        width: min(100% - 32px, 600px);
+        padding: 55px 0;
+        text-align: center;
+      }
+
+      .hero-content > p:not(.eyebrow) {
+        margin-left: auto;
+        margin-right: auto;
+      }
+
+      .hero-content .main-button {
+        margin: 8px 5px;
+      }
+
+      .server-buttons {
+        flex-direction: column;
+      }
+
+      .server-buttons > * {
+        max-width: 100%;
+      }
+
+      .download-buttons {
+        flex-direction: column;
+        align-items: center;
+      }
+
+      .download-buttons .main-button {
+        width: 100%;
+        max-width: 280px;
+      }
+    }
+  </style>
 </head>
 
 <body>
