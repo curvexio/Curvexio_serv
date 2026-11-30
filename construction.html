@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="fr">
 <head>
@@ -5,14 +6,107 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Construction & Communauté — Curvexio</title>
   <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/x-icon" href="assets/favicon.ico">
+
+  <style>
+    .detail-hero {
+      background-image:
+        linear-gradient(90deg, rgba(8,13,26,.38), rgba(8,13,26,.18)),
+        url("assets/fond-construction-miroir-1920x1080.png") !important;
+      background-size: cover !important;
+      background-position: center !important;
+      background-repeat: no-repeat !important;
+      min-height: 65vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 60px 24px;
+    }
+
+    .detail-hero > div {
+      width: min(100%, 900px);
+      margin: auto;
+    }
+
+    .detail-hero h1 {
+      line-height: 1.15;
+      margin: 15px 0;
+    }
+
+    .detail-hero p:last-child {
+      line-height: 1.7;
+    }
+
+    .detail-content {
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+
+    .detail-content > h2 {
+      text-align: center;
+      margin-bottom: 25px;
+    }
+
+    .detail-content > p {
+      max-width: 850px;
+      margin: 0 auto 20px;
+      line-height: 1.85;
+      text-align: center;
+    }
+
+    .gallery {
+      margin-top: 45px;
+      display: grid;
+      grid-template-columns: minmax(0, 1fr);
+      justify-items: center;
+    }
+
+    .gallery img {
+      width: 100%;
+      max-width: 900px;
+      max-height: 520px;
+      object-fit: cover;
+      display: block;
+      border-radius: 12px;
+    }
+
+    .back-button {
+      display: table;
+      margin: 45px auto 0;
+    }
+
+    @media (max-width: 768px) {
+      .detail-hero {
+        background-image:
+          linear-gradient(180deg, rgba(8,13,26,.15), rgba(8,13,26,.48)),
+          url("assets/fond-construction-miroir-mobile-1080x1920.png") !important;
+        min-height: 70vh;
+        padding: 50px 20px;
+      }
+
+      .detail-hero h1 {
+        font-size: clamp(1.8rem, 7vw, 2.5rem);
+      }
+
+      .gallery img {
+        max-height: 380px;
+      }
+    }
+  </style>
 </head>
+
 <body>
 
 <header class="header">
   <a href="index.html" class="brand">
     <img src="assets/logo-curvexio.png" alt="Logo Curvexio">
-    <span class="brand-name">CURVEXIO<sup>BY AXEL</sup><small>L'aventure prend de la hauteur</small></span>
+    <span class="brand-name">
+      CURVEXIO<sup>BY AXEL</sup>
+      <small>L'aventure prend de la hauteur</small>
+    </span>
   </a>
+
   <nav class="navigation">
     <a href="index.html">Accueil</a>
     <a href="index.html#univers">Nos univers</a>
@@ -20,7 +114,7 @@
   </nav>
 </header>
 
-<section class="detail-hero" style="background-image:linear-gradient(#080d1a88,#080d1add),url('assets/construction-communaute.png')">
+<section class="detail-hero">
   <div>
     <p class="eyebrow">04 — CRÉE ET PARTAGE</p>
     <h1>Construction & Communauté</h1>
@@ -53,7 +147,9 @@
 </main>
 
 <footer class="footer">
-  <a href="index.html" class="footer-brand">CURVEXIO <sup>BY AXEL</sup></a>
+  <a href="index.html" class="footer-brand">
+    CURVEXIO <sup>BY AXEL</sup>
+  </a>
   <p>L'aventure prend de la hauteur.</p>
   <p>© 2026 Curvexio — Tous droits réservés.</p>
 </footer>
