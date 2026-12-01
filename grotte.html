@@ -75,6 +75,19 @@
       margin: 45px auto 0;
     }
 
+    .page-buttons {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 15px;
+      margin-top: 45px;
+    }
+
+    .page-buttons .back-button {
+      margin: 0;
+    }
+
     @media (max-width: 768px) {
       .detail-hero {
         background-image:
@@ -102,6 +115,10 @@
       .gallery img {
         height: auto;
         max-height: 260px;
+      }
+
+      .page-buttons {
+        flex-direction: column;
       }
     }
   </style>
@@ -157,7 +174,10 @@
       <img src="assets/grotte-astrea-exploration.png" alt="Grotte Astréa">
     </div>
 
-    <a href="index.html" class="back-button">Retour à l'accueil</a>
+    <div class="page-buttons">
+      <a href="mini-jeux.html" class="back-button">Découvrir les mini-jeux</a>
+      <a href="index.html" class="back-button">Retour à l'accueil</a>
+    </div>
 
   </div>
 </main>
