@@ -11,13 +11,15 @@
   <style>
     .detail-hero {
       background:
-        linear-gradient(90deg, rgba(8,13,26,.88), rgba(8,13,26,.58));
+        linear-gradient(90deg, rgba(8,13,26,.58), rgba(8,13,26,.76)),
+        url("assets/fond-grotte-or-1920x1080.png") center / cover no-repeat;
       min-height: 55vh;
       display: flex;
       align-items: center;
       justify-content: center;
       text-align: center;
-      padding: 60px 24px;
+      padding: 70px 24px;
+      position: relative;
     }
 
     .detail-hero > div {
@@ -31,7 +33,10 @@
     }
 
     .detail-hero p:last-child {
-      line-height: 1.7;
+      line-height: 1.8;
+      max-width: 700px;
+      margin-left: auto;
+      margin-right: auto;
     }
 
     .detail-content {
@@ -39,23 +44,25 @@
       margin: 0 auto;
     }
 
-    .detail-content > h2 {
+    .intro-block {
+      max-width: 850px;
+      margin: 0 auto 42px;
       text-align: center;
-      margin-bottom: 25px;
     }
 
-    .detail-content > p {
-      max-width: 850px;
-      margin: 0 auto 20px;
-      line-height: 1.85;
-      text-align: center;
+    .intro-block h2 {
+      margin-bottom: 18px;
+    }
+
+    .intro-block p {
+      line-height: 1.9;
     }
 
     .game-grid {
       display: grid;
       grid-template-columns: repeat(2, minmax(0, 1fr));
       gap: 25px;
-      margin-top: 40px;
+      margin-top: 35px;
     }
 
     .game-card {
@@ -63,12 +70,13 @@
       border-radius: 14px;
       background: rgba(255,255,255,.04);
       border: 1px solid rgba(255,255,255,.10);
-      transition: transform .25s ease, border-color .25s ease;
+      transition: transform .25s ease, border-color .25s ease, background .25s ease;
     }
 
     .game-card:hover {
       transform: translateY(-5px);
       border-color: rgba(220,180,100,.45);
+      background: rgba(255,255,255,.06);
     }
 
     .game-card-image {
@@ -79,23 +87,23 @@
     }
 
     .game-card-content {
-      padding: 24px;
+      padding: 25px;
     }
 
     .game-number {
       display: inline-block;
-      margin-bottom: 10px;
+      margin-bottom: 11px;
       font-size: .78rem;
       letter-spacing: 2px;
       opacity: .7;
     }
 
     .game-card h3 {
-      margin: 0 0 13px;
+      margin: 0 0 14px;
     }
 
     .game-card p {
-      line-height: 1.75;
+      line-height: 1.8;
       margin-bottom: 12px;
     }
 
@@ -104,13 +112,13 @@
     }
 
     .game-challenge {
-      padding-top: 12px;
+      padding-top: 14px;
       border-top: 1px solid rgba(255,255,255,.10);
     }
 
     .info-panel {
       margin-top: 40px;
-      padding: 30px;
+      padding: 32px;
       border-radius: 14px;
       background: rgba(255,255,255,.04);
       border: 1px solid rgba(255,255,255,.10);
@@ -123,28 +131,38 @@
     }
 
     .info-panel p {
-      line-height: 1.8;
+      line-height: 1.85;
     }
 
     .reward-list {
       display: grid;
       grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 15px;
-      margin-top: 22px;
+      gap: 18px;
+      margin-top: 25px;
     }
 
     .reward-item {
-      padding: 18px;
-      border-radius: 10px;
+      padding: 22px;
+      border-radius: 12px;
       background: rgba(255,255,255,.035);
       border: 1px solid rgba(255,255,255,.08);
       line-height: 1.7;
+      transition: border-color .25s ease, transform .25s ease;
+    }
+
+    .reward-item:hover {
+      transform: translateY(-3px);
+      border-color: rgba(220,180,100,.35);
+    }
+
+    .reward-item p {
+      margin-bottom: 0;
     }
 
     .command-highlight {
       display: inline-block;
       margin: 12px 0;
-      padding: 12px 25px;
+      padding: 13px 28px;
       border-radius: 8px;
       border: 1px solid rgba(220,180,100,.35);
       background: rgba(220,180,100,.08);
@@ -167,21 +185,24 @@
 
     @media (max-width: 768px) {
       .detail-hero {
+        background:
+          linear-gradient(rgba(8,13,26,.58), rgba(8,13,26,.76)),
+          url("assets/fond-grotte-or-mobile-1080x1920.png") center / cover no-repeat;
         min-height: 50vh;
-        padding: 50px 20px;
+        padding: 55px 20px;
       }
 
       .game-grid {
         grid-template-columns: 1fr;
-        gap: 18px;
+        gap: 20px;
       }
 
       .game-card-content {
-        padding: 20px;
+        padding: 21px;
       }
 
       .info-panel {
-        padding: 23px 18px;
+        padding: 25px 19px;
       }
     }
 
@@ -197,6 +218,18 @@
       .page-buttons a {
         width: 100%;
         text-align: center;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .game-card,
+      .reward-item {
+        transition: none;
+      }
+
+      .game-card:hover,
+      .reward-item:hover {
+        transform: none;
       }
     }
   </style>
@@ -234,36 +267,32 @@
 <main class="section">
   <div class="detail-content">
 
-    <h2>Quatre jeux pour te lancer des défis</h2>
-
-    <p>
-      Sur Astréa, plusieurs activités t'attendent pour mettre
-      tes réflexes, ta mémoire et ton adresse à l'épreuve.
-      Joue seul, améliore tes performances et tente d'inscrire
-      ton nom parmi les meilleurs joueurs.
-    </p>
+    <div class="intro-block">
+      <h2>Quatre jeux pour te lancer des défis</h2>
+      <p>
+        Sur Astréa, plusieurs activités t'attendent pour mettre
+        tes réflexes, ta mémoire et ton adresse à l'épreuve.
+        Joue seul, améliore tes performances et tente d'inscrire
+        ton nom parmi les meilleurs joueurs.
+      </p>
+    </div>
 
     <div class="game-grid">
 
-      <!-- TOUR DES SAUTS -->
       <article class="game-card">
-        <img
-          class="game-card-image"
+        <img class="game-card-image"
           src="assets/tour_saut_jeu.png"
           alt="La Tour des Sauts"
-          loading="lazy"
-        >
+          loading="lazy">
 
         <div class="game-card-content">
           <span class="game-number">01 — PARCOURS</span>
           <h3>La Tour des Sauts</h3>
-
           <p>
             Grimpe jusqu'au sommet en réussissant une succession
             de 32 sauts. Des points de contrôle jalonnent ton
             parcours pour t'aider à progresser.
           </p>
-
           <p class="game-challenge">
             <strong>Défi :</strong> termine le parcours avec le
             meilleur résultat possible.
@@ -271,25 +300,20 @@
         </div>
       </article>
 
-      <!-- COURSE DES FORGES -->
       <article class="game-card">
-        <img
-          class="game-card-image"
+        <img class="game-card-image"
           src="assets/course_bateau_jeu.png"
           alt="La Course des Forges"
-          loading="lazy"
-        >
+          loading="lazy">
 
         <div class="game-card-content">
           <span class="game-number">02 — COURSE</span>
           <h3>La Course des Forges</h3>
-
           <p>
             Monte dans ton bateau et fonce sur une piste de glace
             suspendue au-dessus de la lave. Trois tours t'attendent
             dans cette course pleine de vitesse.
           </p>
-
           <p class="game-challenge">
             <strong>Défi :</strong> maîtrise tes trajectoires et
             améliore ton chronomètre.
@@ -297,19 +321,15 @@
         </div>
       </article>
 
-      <!-- MÉMOIRE DES LUMIÈRES -->
       <article class="game-card">
-        <img
-          class="game-card-image"
+        <img class="game-card-image"
           src="assets/mini_jeu_memoire.png"
           alt="Mémoire des Lumières"
-          loading="lazy"
-        >
+          loading="lazy">
 
         <div class="game-card-content">
           <span class="game-number">03 — MÉMOIRE</span>
           <h3>Mémoire des Lumières</h3>
-
           <p>
             Fais travailler ta mémoire avec ce jeu de lumières.
             Observe les séquences et retrouve leur ordre pour
@@ -318,19 +338,15 @@
         </div>
       </article>
 
-      <!-- TAPE-LANTERNE -->
       <article class="game-card">
-        <img
-          class="game-card-image"
+        <img class="game-card-image"
           src="assets/tape_lanterne_jeu.png"
           alt="Tape-Lanterne"
-          loading="lazy"
-        >
+          loading="lazy">
 
         <div class="game-card-content">
           <span class="game-number">04 — ADRESSE</span>
           <h3>Tape-Lanterne</h3>
-
           <p>
             Mets tes réflexes à l'épreuve dans cette activité
             d'adresse. Reste attentif et réalise le meilleur
@@ -358,23 +374,18 @@
       <div class="reward-list">
         <div class="reward-item">
           <strong>As du parcours</strong>
-          <p>
-            Obtenu en remportant l'or à la Tour des Sauts.
-          </p>
+          <p>Obtenu en remportant l'or à la Tour des Sauts.</p>
         </div>
 
         <div class="reward-item">
           <strong>Pilote de lave</strong>
-          <p>
-            Obtenu en remportant l'or à la Course des Forges.
-          </p>
+          <p>Obtenu en remportant l'or à la Course des Forges.</p>
         </div>
       </div>
     </div>
 
     <div class="info-panel">
       <h2>Comment rejoindre les mini-jeux ?</h2>
-
       <p>
         Retrouve les activités sur Astréa ou ouvre directement
         le menu des mini-jeux avec la commande :
