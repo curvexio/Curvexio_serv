@@ -1,1 +1,386 @@
 
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fonctionnalités — Curvexio</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/x-icon" href="assets/favicon.ico">
+
+  <style>
+    .detail-hero {
+      background:
+        linear-gradient(90deg, rgba(8,13,26,.88), rgba(8,13,26,.58));
+      min-height: 55vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 60px 24px;
+    }
+
+    .detail-hero > div {
+      width: min(100%, 900px);
+      margin: auto;
+    }
+
+    .detail-hero h1 {
+      line-height: 1.15;
+      margin: 15px 0;
+    }
+
+    .detail-hero p:last-child {
+      line-height: 1.7;
+    }
+
+    .detail-content {
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+
+    .detail-content > h2 {
+      text-align: center;
+      margin-bottom: 25px;
+    }
+
+    .detail-content > p {
+      max-width: 850px;
+      margin: 0 auto 20px;
+      line-height: 1.85;
+      text-align: center;
+    }
+
+    .feature-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 22px;
+      margin-top: 40px;
+    }
+
+    .feature-card {
+      padding: 25px;
+      border-radius: 12px;
+      background: rgba(255,255,255,.04);
+      border: 1px solid rgba(255,255,255,.10);
+    }
+
+    .feature-card h3 {
+      margin-top: 0;
+      margin-bottom: 12px;
+    }
+
+    .feature-card p,
+    .feature-card li {
+      line-height: 1.75;
+    }
+
+    .feature-card ul {
+      padding-left: 20px;
+      margin-bottom: 0;
+    }
+
+    .info-panel {
+      margin-top: 45px;
+      padding: 25px;
+      border-radius: 12px;
+      background: rgba(255,255,255,.04);
+      border: 1px solid rgba(255,255,255,.10);
+      text-align: center;
+    }
+
+    .info-panel p {
+      line-height: 1.8;
+    }
+
+    .page-buttons {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 15px;
+      margin-top: 45px;
+    }
+
+    .page-buttons a {
+      display: table;
+    }
+
+    @media (max-width: 768px) {
+      .detail-hero {
+        min-height: 50vh;
+        padding: 50px 20px;
+      }
+
+      .feature-grid {
+        grid-template-columns: 1fr;
+        gap: 15px;
+      }
+
+      .feature-card {
+        padding: 20px;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .page-buttons {
+        flex-direction: column;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<header class="header">
+  <a href="index.html" class="brand">
+    <img src="assets/logo-curvexio.png" alt="Logo Curvexio">
+    <span class="brand-name">
+      CURVEXIO<sup>BY AXEL</sup>
+      <small>L'aventure prend de la hauteur</small>
+    </span>
+  </a>
+
+  <nav class="navigation">
+    <a href="index.html">Accueil</a>
+    <a href="index.html#univers">Nos univers</a>
+    <a href="index.html#serveur">Le serveur</a>
+  </nav>
+</header>
+
+<section class="detail-hero">
+  <div>
+    <p class="eyebrow">10 — LES PLUS DE CURVEXIO</p>
+    <h1>Les fonctionnalités</h1>
+    <p>
+      Découvre les systèmes et les nouveautés qui rendent
+      ton aventure sur Curvexio unique.
+    </p>
+  </div>
+</section>
+
+<main class="section">
+  <div class="detail-content">
+
+    <h2>Un serveur plein de possibilités</h2>
+
+    <p>
+      Curvexio propose plusieurs fonctionnalités pour rendre
+      tes aventures plus pratiques, te récompenser pour ta
+      fidélité et te permettre de partager tes expériences
+      avec les autres joueurs.
+    </p>
+
+    <div class="feature-grid">
+
+      <article class="feature-card">
+        <h3>Le menu Curvexio</h3>
+        <p>
+          Retrouve les principales fonctions du serveur dans
+          une seule interface : voyages, mondes, amis, palmarès,
+          monnaie, marché, boutique, protection et aide.
+        </p>
+        <p>
+          Ouvre-le avec la touche <strong>U</strong>, le bouton
+          ☾ de l'inventaire ou la commande <strong>/menu</strong>.
+        </p>
+      </article>
+
+      <article class="feature-card">
+        <h3>L'Azur, la monnaie du serveur</h3>
+        <p>
+          L'Azur est la monnaie utilisée sur Curvexio. Chaque
+          joueur commence avec <strong>50 Azur</strong>.
+        </p>
+        <p>
+          Tu peux en gagner grâce aux connexions quotidiennes,
+          au tutoriel, au parcours, aux mini-jeux, aux quêtes,
+          au PvP et à la créature rare.
+        </p>
+        <p>
+          Consulte ton solde avec <strong>/monnaie</strong> et
+          envoie des Azur à un joueur avec
+          <strong>/payer</strong>.
+        </p>
+      </article>
+
+      <article class="feature-card">
+        <h3>La flamme et la série de connexions</h3>
+        <p>
+          Chaque jour où tu te connectes fait progresser ta
+          série. Une flamme et le nombre de jours apparaissent
+          à côté de ton pseudo.
+        </p>
+        <ul>
+          <li>Flamme orange au début.</li>
+          <li>Flamme bleue à partir de 100 jours.</li>
+          <li>Flamme violette à partir de 300 jours.</li>
+        </ul>
+        <p>
+          Des récompenses sont prévues aux paliers de 7, 30,
+          100 et 300 jours.
+        </p>
+      </article>
+
+      <article class="feature-card">
+        <h3>Le marché — Hôtel des ventes</h3>
+        <p>
+          Le marché permet d'acheter et de vendre des objets
+          entre joueurs en utilisant l'Azur.
+        </p>
+        <p>
+          Les objets mis en vente sont conservés par le serveur
+          pendant 48 heures. Une taxe de 5 % est prélevée sur
+          le prix de vente.
+        </p>
+        <p>
+          Ouvre le marché avec <strong>/hdv</strong>.
+        </p>
+      </article>
+
+      <article class="feature-card">
+        <h3>La boutique cosmétique</h3>
+        <p>
+          Personnalise ton apparence avec des éléments
+          cosmétiques :
+        </p>
+        <ul>
+          <li>Titres.</li>
+          <li>Couleurs de pseudo.</li>
+          <li>Traînées.</li>
+          <li>Skins.</li>
+        </ul>
+        <p>
+          La boutique ne donne aucun avantage en jeu.
+          Ouvre-la avec <strong>/boutique</strong>.
+        </p>
+      </article>
+
+      <article class="feature-card">
+        <h3>Profils et classements</h3>
+        <p>
+          Ton profil public permet de présenter tes séries,
+          ton temps de jeu, tes résultats aux mini-jeux,
+          tes titres et tes captures de créature rare.
+        </p>
+        <p>
+          Plusieurs classements permettent de comparer les
+          performances des joueurs : séries, records,
+          temps de jeu, Azur, PvP et mini-jeux.
+        </p>
+        <p>
+          Consulte ton profil avec <strong>/profil</strong>
+          et les classements avec <strong>/classement</strong>.
+        </p>
+        <p>
+          Ton solde d'Azur n'est pas affiché publiquement.
+        </p>
+      </article>
+
+      <article class="feature-card">
+        <h3>Le Voyageur d'Astréa</h3>
+        <p>
+          Une créature rare appelée le Voyageur d'Astréa
+          peut apparaître de jour dans le monde de survie,
+          près d'un joueur actif.
+        </p>
+        <p>
+          Elle reste environ 10 minutes et s'enfuit lorsqu'on
+          s'approche. Pour la capturer, donne-lui un coup ou
+          fais un clic droit tout près d'elle, à pied.
+        </p>
+        <p>
+          La capture rapporte <strong>400 Azur</strong>,
+          avec <strong>600 Azur supplémentaires</strong>
+          lors de la première capture, ainsi que le titre
+          « Attrape-lune ».
+        </p>
+      </article>
+
+      <article class="feature-card">
+        <h3>La cuisine de Curvexio</h3>
+        <p>
+          Prépare dix plats supplémentaires grâce aux recettes
+          propres au serveur :
+        </p>
+        <ul>
+          <li>Œuf au plat.</li>
+          <li>Pomme au four.</li>
+          <li>Pain grillé.</li>
+          <li>Frites.</li>
+          <li>Pain perdu.</li>
+          <li>Crêpe et gaufre.</li>
+          <li>Tarte aux pommes.</li>
+          <li>Lait chocolaté.</li>
+          <li>Chocolat chaud.</li>
+        </ul>
+        <p>
+          Le chocolat chaud permet notamment de réchauffer
+          ton personnage et de faire fondre le givre.
+        </p>
+      </article>
+
+      <article class="feature-card">
+        <h3>Des mécaniques pratiques</h3>
+        <ul>
+          <li>
+            Récolte les cultures mûres d'un clic droit avec
+            une houe ou la main vide : elles se replantent.
+          </li>
+          <li>
+            Utilise de la poudre d'os sur la canne à sucre
+            et les cactus.
+          </li>
+          <li>
+            Les bottes Chute amortie empêchent de piétiner
+            les champs.
+          </li>
+          <li>
+            Une torche en main permet d'allumer les bougies
+            et les feux de camp éteints avec un clic droit.
+          </li>
+          <li>
+            Les portes doubles s'ouvrent ensemble ; accroupi,
+            tu peux n'ouvrir qu'un seul battant.
+          </li>
+          <li>
+            Une horloge ou une boussole en main affiche
+            l'heure ou la direction à l'écran.
+          </li>
+        </ul>
+      </article>
+
+    </div>
+
+    <div class="info-panel">
+      <h2>Et ce n'est pas tout !</h2>
+      <p>
+        Curvexio continue d'évoluer. De nouvelles améliorations
+        sont prévues pour enrichir l'expérience du serveur.
+      </p>
+      <p>
+        La version 0.3.4 prévoit notamment des effets
+        spécifiques pour les plats et de nouvelles icônes.
+      </p>
+      <p><strong>Prochainement sur Curvexio !</strong></p>
+    </div>
+
+    <div class="page-buttons">
+      <a href="index.html" class="back-button">Retour à l'accueil</a>
+      <a href="commandes.html" class="back-button">Voir les commandes</a>
+    </div>
+
+  </div>
+</main>
+
+<footer class="footer">
+  <a href="index.html" class="footer-brand">
+    CURVEXIO <sup>BY AXEL</sup>
+  </a>
+  <p>L'aventure prend de la hauteur.</p>
+  <p>© 2026 Curvexio — Tous droits réservés.</p>
+</footer>
+
+</body>
+</html>
+
