@@ -11,13 +11,14 @@
   <style>
     .detail-hero {
       background:
-        linear-gradient(90deg, rgba(8,13,26,.88), rgba(8,13,26,.58));
+        linear-gradient(90deg, rgba(8,13,26,.55), rgba(8,13,26,.75)),
+        url("assets/fond-accueil-aube-1920x1080.png") center / cover no-repeat;
       min-height: 55vh;
       display: flex;
       align-items: center;
       justify-content: center;
       text-align: center;
-      padding: 60px 24px;
+      padding: 70px 24px;
     }
 
     .detail-hero > div {
@@ -31,7 +32,10 @@
     }
 
     .detail-hero p:last-child {
-      line-height: 1.7;
+      line-height: 1.8;
+      max-width: 700px;
+      margin-left: auto;
+      margin-right: auto;
     }
 
     .detail-content {
@@ -39,58 +43,97 @@
       margin: 0 auto;
     }
 
-    .detail-content > h2 {
+    .intro-block {
+      max-width: 850px;
+      margin: 0 auto 42px;
       text-align: center;
-      margin-bottom: 25px;
     }
 
-    .detail-content > p {
-      max-width: 850px;
-      margin: 0 auto 20px;
-      line-height: 1.85;
-      text-align: center;
+    .intro-block h2 {
+      margin-bottom: 18px;
+    }
+
+    .intro-block p {
+      line-height: 1.9;
     }
 
     .feature-grid {
       display: grid;
       grid-template-columns: repeat(2, minmax(0, 1fr));
       gap: 22px;
-      margin-top: 40px;
+      margin-top: 35px;
     }
 
     .feature-card {
-      padding: 25px;
-      border-radius: 12px;
+      padding: 27px;
+      border-radius: 14px;
       background: rgba(255,255,255,.04);
       border: 1px solid rgba(255,255,255,.10);
+      transition: transform .25s ease, border-color .25s ease, background .25s ease;
+    }
+
+    .feature-card:hover {
+      transform: translateY(-4px);
+      border-color: rgba(220,180,100,.4);
+      background: rgba(255,255,255,.055);
     }
 
     .feature-card h3 {
       margin-top: 0;
-      margin-bottom: 12px;
+      margin-bottom: 15px;
     }
 
     .feature-card p,
     .feature-card li {
-      line-height: 1.75;
+      line-height: 1.8;
     }
 
-    .feature-card ul {
-      padding-left: 20px;
+    .feature-card p:last-child {
       margin-bottom: 0;
     }
 
+    .feature-card ul {
+      padding-left: 21px;
+      margin: 14px 0;
+    }
+
+    .feature-card li {
+      margin-bottom: 7px;
+    }
+
+    .feature-card li:last-child {
+      margin-bottom: 0;
+    }
+
+    .feature-card strong {
+      font-weight: 700;
+    }
+
     .info-panel {
-      margin-top: 45px;
-      padding: 25px;
-      border-radius: 12px;
+      margin-top: 42px;
+      padding: 32px;
+      border-radius: 14px;
       background: rgba(255,255,255,.04);
       border: 1px solid rgba(255,255,255,.10);
       text-align: center;
     }
 
+    .info-panel h2 {
+      margin-top: 0;
+      margin-bottom: 18px;
+    }
+
     .info-panel p {
-      line-height: 1.8;
+      line-height: 1.85;
+    }
+
+    .coming-soon {
+      display: inline-block;
+      margin-top: 10px;
+      padding: 12px 24px;
+      border-radius: 8px;
+      background: rgba(220,180,100,.08);
+      border: 1px solid rgba(220,180,100,.35);
     }
 
     .page-buttons {
@@ -108,23 +151,45 @@
 
     @media (max-width: 768px) {
       .detail-hero {
+        background:
+          linear-gradient(rgba(8,13,26,.55), rgba(8,13,26,.75)),
+          url("assets/fond-accueil-aube-mobile-1080x1920.png") center / cover no-repeat;
         min-height: 50vh;
-        padding: 50px 20px;
+        padding: 55px 20px;
       }
 
       .feature-grid {
         grid-template-columns: 1fr;
-        gap: 15px;
+        gap: 18px;
       }
 
       .feature-card {
-        padding: 20px;
+        padding: 22px;
+      }
+
+      .info-panel {
+        padding: 25px 19px;
       }
     }
 
     @media (max-width: 480px) {
       .page-buttons {
         flex-direction: column;
+      }
+
+      .page-buttons a {
+        width: 100%;
+        text-align: center;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .feature-card {
+        transition: none;
+      }
+
+      .feature-card:hover {
+        transform: none;
       }
     }
   </style>
@@ -162,14 +227,15 @@
 <main class="section">
   <div class="detail-content">
 
-    <h2>Un serveur plein de possibilités</h2>
-
-    <p>
-      Curvexio propose plusieurs fonctionnalités pour rendre
-      tes aventures plus pratiques, te récompenser pour ta
-      fidélité et te permettre de partager tes expériences
-      avec les autres joueurs.
-    </p>
+    <div class="intro-block">
+      <h2>Un serveur plein de possibilités</h2>
+      <p>
+        Curvexio propose plusieurs fonctionnalités pour rendre
+        tes aventures plus pratiques, te récompenser pour ta
+        fidélité et te permettre de partager tes expériences
+        avec les autres joueurs.
+      </p>
+    </div>
 
     <div class="feature-grid">
 
@@ -362,7 +428,9 @@
         La version 0.3.4 prévoit notamment des effets
         spécifiques pour les plats et de nouvelles icônes.
       </p>
-      <p><strong>Prochainement sur Curvexio !</strong></p>
+      <div class="coming-soon">
+        <strong>Prochainement sur Curvexio !</strong>
+      </div>
     </div>
 
     <div class="page-buttons">
@@ -383,4 +451,3 @@
 
 </body>
 </html>
-
