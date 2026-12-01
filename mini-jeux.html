@@ -54,38 +54,102 @@
     .game-grid {
       display: grid;
       grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 22px;
+      gap: 25px;
       margin-top: 40px;
     }
 
     .game-card {
-      padding: 25px;
-      border-radius: 12px;
+      overflow: hidden;
+      border-radius: 14px;
       background: rgba(255,255,255,.04);
       border: 1px solid rgba(255,255,255,.10);
+      transition: transform .25s ease, border-color .25s ease;
+    }
+
+    .game-card:hover {
+      transform: translateY(-5px);
+      border-color: rgba(220,180,100,.45);
+    }
+
+    .game-card-image {
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      object-fit: cover;
+      display: block;
+    }
+
+    .game-card-content {
+      padding: 24px;
+    }
+
+    .game-number {
+      display: inline-block;
+      margin-bottom: 10px;
+      font-size: .78rem;
+      letter-spacing: 2px;
+      opacity: .7;
     }
 
     .game-card h3 {
-      margin-top: 0;
-      margin-bottom: 12px;
+      margin: 0 0 13px;
     }
 
     .game-card p {
       line-height: 1.75;
+      margin-bottom: 12px;
+    }
+
+    .game-card p:last-child {
       margin-bottom: 0;
     }
 
+    .game-challenge {
+      padding-top: 12px;
+      border-top: 1px solid rgba(255,255,255,.10);
+    }
+
     .info-panel {
-      margin-top: 45px;
-      padding: 25px;
-      border-radius: 12px;
+      margin-top: 40px;
+      padding: 30px;
+      border-radius: 14px;
       background: rgba(255,255,255,.04);
       border: 1px solid rgba(255,255,255,.10);
       text-align: center;
     }
 
+    .info-panel h2 {
+      margin-top: 0;
+      margin-bottom: 18px;
+    }
+
     .info-panel p {
       line-height: 1.8;
+    }
+
+    .reward-list {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 15px;
+      margin-top: 22px;
+    }
+
+    .reward-item {
+      padding: 18px;
+      border-radius: 10px;
+      background: rgba(255,255,255,.035);
+      border: 1px solid rgba(255,255,255,.08);
+      line-height: 1.7;
+    }
+
+    .command-highlight {
+      display: inline-block;
+      margin: 12px 0;
+      padding: 12px 25px;
+      border-radius: 8px;
+      border: 1px solid rgba(220,180,100,.35);
+      background: rgba(220,180,100,.08);
+      font-size: 1.15rem;
+      letter-spacing: 1px;
     }
 
     .page-buttons {
@@ -109,17 +173,30 @@
 
       .game-grid {
         grid-template-columns: 1fr;
-        gap: 15px;
+        gap: 18px;
       }
 
-      .game-card {
+      .game-card-content {
         padding: 20px;
+      }
+
+      .info-panel {
+        padding: 23px 18px;
       }
     }
 
     @media (max-width: 480px) {
+      .reward-list {
+        grid-template-columns: 1fr;
+      }
+
       .page-buttons {
         flex-direction: column;
+      }
+
+      .page-buttons a {
+        width: 100%;
+        text-align: center;
       }
     }
   </style>
@@ -168,48 +245,98 @@
 
     <div class="game-grid">
 
+      <!-- TOUR DES SAUTS -->
       <article class="game-card">
-        <h3>La Tour des Sauts</h3>
-        <p>
-          Grimpe jusqu'au sommet en réussissant une succession
-          de 32 sauts. Des points de contrôle jalonnent ton
-          parcours pour t'aider à progresser.
-        </p>
-        <p>
-          <strong>Défi :</strong> termine le parcours avec le
-          meilleur résultat possible.
-        </p>
+        <img
+          class="game-card-image"
+          src="assets/tour_saut_jeu.png"
+          alt="La Tour des Sauts"
+          loading="lazy"
+        >
+
+        <div class="game-card-content">
+          <span class="game-number">01 — PARCOURS</span>
+          <h3>La Tour des Sauts</h3>
+
+          <p>
+            Grimpe jusqu'au sommet en réussissant une succession
+            de 32 sauts. Des points de contrôle jalonnent ton
+            parcours pour t'aider à progresser.
+          </p>
+
+          <p class="game-challenge">
+            <strong>Défi :</strong> termine le parcours avec le
+            meilleur résultat possible.
+          </p>
+        </div>
       </article>
 
+      <!-- COURSE DES FORGES -->
       <article class="game-card">
-        <h3>La Course des Forges</h3>
-        <p>
-          Monte dans ton bateau et fonce sur une piste de glace
-          suspendue au-dessus de la lave. Trois tours t'attendent
-          dans cette course pleine de vitesse.
-        </p>
-        <p>
-          <strong>Défi :</strong> maîtrise tes trajectoires et
-          améliore ton chronomètre.
-        </p>
+        <img
+          class="game-card-image"
+          src="assets/course_bateau_jeu.png"
+          alt="La Course des Forges"
+          loading="lazy"
+        >
+
+        <div class="game-card-content">
+          <span class="game-number">02 — COURSE</span>
+          <h3>La Course des Forges</h3>
+
+          <p>
+            Monte dans ton bateau et fonce sur une piste de glace
+            suspendue au-dessus de la lave. Trois tours t'attendent
+            dans cette course pleine de vitesse.
+          </p>
+
+          <p class="game-challenge">
+            <strong>Défi :</strong> maîtrise tes trajectoires et
+            améliore ton chronomètre.
+          </p>
+        </div>
       </article>
 
+      <!-- MÉMOIRE DES LUMIÈRES -->
       <article class="game-card">
-        <h3>Mémoire des Lumières</h3>
-        <p>
-          Fais travailler ta mémoire avec ce jeu de lumières.
-          Observe les séquences et retrouve leur ordre pour
-          réussir le défi.
-        </p>
+        <img
+          class="game-card-image"
+          src="assets/mini_jeu_memoire.png"
+          alt="Mémoire des Lumières"
+          loading="lazy"
+        >
+
+        <div class="game-card-content">
+          <span class="game-number">03 — MÉMOIRE</span>
+          <h3>Mémoire des Lumières</h3>
+
+          <p>
+            Fais travailler ta mémoire avec ce jeu de lumières.
+            Observe les séquences et retrouve leur ordre pour
+            réussir le défi.
+          </p>
+        </div>
       </article>
 
+      <!-- TAPE-LANTERNE -->
       <article class="game-card">
-        <h3>Tape-Lanterne</h3>
-        <p>
-          Mets tes réflexes à l'épreuve dans cette activité
-          d'adresse. Reste attentif et réalise le meilleur
-          résultat possible.
-        </p>
+        <img
+          class="game-card-image"
+          src="assets/tape_lanterne_jeu.png"
+          alt="Tape-Lanterne"
+          loading="lazy"
+        >
+
+        <div class="game-card-content">
+          <span class="game-number">04 — ADRESSE</span>
+          <h3>Tape-Lanterne</h3>
+
+          <p>
+            Mets tes réflexes à l'épreuve dans cette activité
+            d'adresse. Reste attentif et réalise le meilleur
+            résultat possible.
+          </p>
+        </div>
       </article>
 
     </div>
@@ -228,15 +355,21 @@
         de débloquer des titres spéciaux :
       </p>
 
-      <p>
-        <strong>As du parcours</strong> — obtenu en remportant
-        l'or à la Tour des Sauts.
-      </p>
+      <div class="reward-list">
+        <div class="reward-item">
+          <strong>As du parcours</strong>
+          <p>
+            Obtenu en remportant l'or à la Tour des Sauts.
+          </p>
+        </div>
 
-      <p>
-        <strong>Pilote de lave</strong> — obtenu en remportant
-        l'or à la Course des Forges.
-      </p>
+        <div class="reward-item">
+          <strong>Pilote de lave</strong>
+          <p>
+            Obtenu en remportant l'or à la Course des Forges.
+          </p>
+        </div>
+      </div>
     </div>
 
     <div class="info-panel">
@@ -247,12 +380,9 @@
         le menu des mini-jeux avec la commande :
       </p>
 
-      <p><strong>/jeux</strong></p>
-
-      <p>
-        Pour quitter une partie en cours, utilise
-        <strong>/jeux quitter</strong>.
-      </p>
+      <div class="command-highlight">
+        <strong>/jeux</strong>
+      </div>
     </div>
 
     <div class="page-buttons">
