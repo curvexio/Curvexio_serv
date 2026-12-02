@@ -1,4 +1,5 @@
 <!DOCTYPE html>
+
 <html lang="fr">
 <head>
   <meta charset="UTF-8">
@@ -59,26 +60,87 @@
       margin-top: 35px;
       text-align: center;
     }
-    @media (max-width: 768px) {
-      .info-hero {
-        min-height: 340px;
-        padding: 65px 20px;
-        background-image: linear-gradient(rgba(5, 10, 28, .38), rgba(5, 10, 28, .72)), url("assets/fond-infos-aurore-mobile-1080x1920.png");
-        background-position: right bottom;
-      }
-      .info-content {
-        width: min(100% - 28px, 1000px);
-        padding-top: 35px;
-        padding-bottom: 45px;
-      }
-      .guide-step {
-        padding: 18px;
-        margin: 20px 0;
-      }
-    }
+
+/* Organisation des 38 astuces */
+.tips-intro {
+  margin: 45px 0 25px;
+  line-height: 1.8;
+}
+.tips-group {
+  margin: 18px 0;
+  border: 1px solid rgba(218, 174, 91, .25);
+  border-radius: 14px;
+  background: rgba(8, 15, 36, .48);
+  overflow: hidden;
+}
+.tips-group summary {
+  padding: 18px 22px;
+  cursor: pointer;
+  font-weight: 700;
+  line-height: 1.6;
+}
+.tips-group summary:hover {
+  background: rgba(218, 174, 91, .07);
+}
+.tips-group summary::marker {
+  color: #daae5b;
+}
+.tips-group-content {
+  padding: 0 22px 18px;
+}
+.tips-group-content ol {
+  padding-left: 25px;
+  margin: 0;
+  line-height: 1.8;
+}
+.tips-group-content li {
+  padding: 9px 0;
+  border-bottom: 1px solid rgba(218, 174, 91, .12);
+}
+.tips-group-content li:last-child {
+  border-bottom: 0;
+}
+.tips-count {
+  margin: 8px 0 25px;
+  opacity: .8;
+  font-size: .95rem;
+}
+.tips-note {
+  margin-top: 25px;
+  padding: 18px 22px;
+  border-left: 3px solid rgba(218, 174, 91, .7);
+  background: rgba(8, 15, 36, .4);
+  line-height: 1.8;
+}
+
+@media (max-width: 768px) {
+  .info-hero {
+    min-height: 340px;
+    padding: 65px 20px;
+    background-image: linear-gradient(rgba(5, 10, 28, .38), rgba(5, 10, 28, .72)), url("assets/fond-infos-aurore-mobile-1080x1920.png");
+    background-position: right bottom;
+  }
+  .info-content {
+    width: min(100% - 28px, 1000px);
+    padding-top: 35px;
+    padding-bottom: 45px;
+  }
+  .guide-step {
+    padding: 18px;
+    margin: 20px 0;
+  }
+  .tips-group summary {
+    padding: 16px;
+  }
+  .tips-group-content {
+    padding: 0 16px 15px;
+  }
+}
+
   </style>
 </head>
 <body>
+
 <header class="header">
   <a href="index.html" class="brand">
     <img src="assets/logo-curvexio.png" alt="Logo Curvexio">
@@ -104,50 +166,162 @@
   </section>
 
   <section class="section info-content">
-    <div class="guide-step">
-      <h2>1. Découvre Astréa</h2>
-      <p>À ton arrivée, tu apparais sur Astréa, l'île flottante d'accueil. Elle est protégée : tu ne peux ni y casser ni y construire. Il y fait toujours jour et aucun monstre n'y apparaît.</p>
-    </div>
 
-    <div class="guide-step">
-      <h2>2. Suis le tutoriel</h2>
-      <p>Le tutoriel te guide en cinq étapes : parler au guide dans son pavillon sur la Grand-Place, ouvrir le menu, consulter ton parcours, découvrir un lieu et franchir le portail. Le terminer rapporte <strong>50 Azur</strong>.</p>
-    </div>
+<div class="guide-step">
+  <h2>1. Découvre Astréa</h2>
+  <p>À ton arrivée, tu apparais sur Astréa, l'île flottante d'accueil. Elle est protégée : tu ne peux ni y casser ni y construire. Il y fait toujours jour et aucun monstre n'y apparaît.</p>
+</div>
 
-    <div class="guide-step">
-      <h2>3. Ouvre le menu Curvexio</h2>
-      <p>Appuie sur <strong>U</strong>, utilise le bouton ☾ de ton inventaire, tape <code>/menu</code> ou fais un clic droit sur le guide. Tu peux modifier la touche dans Options › Commandes, catégorie Curvexio.</p>
-    </div>
+<div class="guide-step">
+  <h2>2. Suis le tutoriel</h2>
+  <p>Le tutoriel te guide en cinq étapes : parler au guide dans son pavillon sur la Grand-Place, ouvrir le menu, consulter ton parcours, découvrir un lieu et franchir le portail. Le terminer rapporte <strong>50 Azur</strong>.</p>
+</div>
 
-    <div class="guide-step">
-      <h2>4. Fais le parcours de découverte</h2>
-      <p>Depuis le menu › Astréa › Parcours, ou avec <code>/quete</code>, visite les lieux importants de l'île. La fin du parcours rapporte <strong>100 Azur</strong>.</p>
-    </div>
+<div class="guide-step">
+  <h2>3. Ouvre le menu Curvexio</h2>
+  <p>Appuie sur <strong>U</strong>, utilise le bouton ☾ de ton inventaire, tape <code>/menu</code> ou fais un clic droit sur le guide. Tu peux modifier la touche dans Options › Commandes, catégorie Curvexio.</p>
+</div>
 
-    <div class="guide-step">
-      <h2>5. Pars en survie</h2>
-      <p>Le portail situé au nord d'Astréa mène au monde de survie. Lors de ton premier passage, il t'envoie dans un endroit sûr choisi au hasard. Les fois suivantes, il te ramène à ta dernière position de survie.</p>
-    </div>
+<div class="guide-step">
+  <h2>4. Fais le parcours de découverte</h2>
+  <p>Depuis le menu › Astréa › Parcours, ou avec <code>/quete</code>, visite les lieux importants de l'île. La fin du parcours rapporte <strong>100 Azur</strong>.</p>
+</div>
 
-    <div class="guide-step">
-      <h2>Revenir sur Astréa</h2>
-      <p>Utilise le bouton « Retour sur Astréa » dans ton inventaire ou la commande <code>/astrea</code>. Cela fonctionne depuis tous les mondes.</p>
-    </div>
+<div class="guide-step">
+  <h2>5. Pars en survie</h2>
+  <p>Le portail situé au nord d'Astréa mène au monde de survie. Lors de ton premier passage, il t'envoie dans un endroit sûr choisi au hasard. Les fois suivantes, il te ramène à ta dernière position de survie.</p>
+</div>
 
-    <h2>Quelques conseils utiles</h2>
-    <ul>
-      <li>Tu commences avec <strong>50 Azur</strong>. Le tutoriel et le parcours peuvent t'en rapporter 150 de plus.</li>
-      <li>Pose une maison avec <code>/sethome base</code>. Tu peux en avoir trois.</li>
-      <li><code>/tpa pseudo</code> permet de demander à rejoindre un ami.</li>
-      <li><code>/aide</code> ouvre un livret d'aide de huit pages.</li>
-      <li>Les téléportations partagent un délai de 1 min 30 s.</li>
-    </ul>
+<div class="guide-step">
+  <h2>Revenir sur Astréa</h2>
+  <p>Utilise le bouton « Retour sur Astréa » dans ton inventaire ou la commande <code>/astrea</code>. Cela fonctionne depuis tous les mondes.</p>
+</div>
 
-    <p>Pour installer le mod nécessaire à la connexion, consulte aussi le <a href="tuto.html">tutoriel d'installation</a>.</p>
+<h2>Quelques conseils utiles</h2>
+<ul>
+  <li>Tu commences avec <strong>50 Azur</strong>. Le tutoriel et le parcours peuvent t'en rapporter 150 de plus.</li>
+  <li>Pose une maison avec <code>/sethome base</code>. Tu peux en avoir trois.</li>
+  <li><code>/tpa pseudo</code> permet de demander à rejoindre un ami.</li>
+  <li><code>/aide</code> ouvre un livret d'aide de huit pages.</li>
+  <li>Les téléportations partagent un délai de 1 min 30 s.</li>
+</ul>
 
-    <div class="info-back">
-      <a href="index.html" class="main-button">Retour à l'accueil</a>
-    </div>
+<div class="tips-intro">
+  <h2>Les 38 trucs et astuces de Curvexio</h2>
+  <p>Tu connais les bases ? Voici une collection de conseils pour profiter pleinement du serveur, gagner du temps et découvrir quelques secrets. Ouvre les catégories qui t'intéressent pour consulter les astuces.</p>
+  <p class="tips-count">38 astuces réparties en 8 catégories.</p>
+</div>
+
+<details class="tips-group">
+  <summary>Bien démarrer — astuces 1 à 4</summary>
+  <div class="tips-group-content">
+    <ol>
+      <li>Fais le <strong>tutoriel</strong> (50 Azur) puis le <strong>parcours de découverte</strong> (100 Azur) avant de partir en survie : ça fait 150 Azur en plus de tes 50 de départ.</li>
+      <li>Tu as raté une étape du tutoriel ? <code>/tutoriel revoir</code> le relance. Tu veux le sauter ? <code>/tutoriel passer</code>.</li>
+      <li>La touche du menu se change dans Options › Commandes, catégorie « Curvexio ».</li>
+      <li><code>/aide</code> ouvre un livret de 8 pages : chaque page a des liens cliquables vers la suivante.</li>
+    </ol>
+  </div>
+</details>
+
+<details class="tips-group">
+  <summary>Voyager malin — astuces 5 à 10</summary>
+  <div class="tips-group-content">
+    <ol start="5">
+      <li>Pose ta première <strong>maison</strong> (<code>/sethome base</code>) dès que tu as trouvé un coin sympa. Tu en as 3.</li>
+      <li><code>/back</code> te ramène où tu étais avant ta dernière téléportation : pratique après un <code>/spawn</code>.</li>
+      <li><code>/rtp</code> t'envoie dans un lieu sûr, entre 300 et 2 500 blocs du spawn : idéal pour trouver un coin libre.</li>
+      <li>Le délai de 1 min 30 s est commun à <strong>toutes</strong> les téléportations : choisis bien laquelle tu utilises.</li>
+      <li>Le portail d'Astréa te ramène toujours à ta dernière position de survie : pas besoin de <code>/home</code> pour repartir.</li>
+      <li>Pour rejoindre un ami : <code>/tpa &lt;pseudo&gt;</code>. Il accepte avec <code>/tpaccept</code>, ou d'un clic dans son menu.</li>
+    </ol>
+  </div>
+</details>
+
+<details class="tips-group">
+  <summary>Gagner des Azur — astuces 11 à 15</summary>
+  <div class="tips-group-content">
+    <ol start="11">
+      <li>Connecte-toi <strong>chaque jour</strong> : la récompense monte de 20 à 50 Azur en une semaine de série.</li>
+      <li>Les paliers de série (7, 30, 100, 300 jours) donnent de gros bonus en une fois.</li>
+      <li>Les mini-jeux rapportent des Azur chaque jour (jusqu'à 300 Azur par jour).</li>
+      <li>Les quêtes d'Astréa et la créature rare donnent des récompenses uniques : ne les rate pas.</li>
+      <li>Au marché, pense à la taxe de 5 % quand tu fixes ton prix.</li>
+    </ol>
+  </div>
+</details>
+
+<details class="tips-group">
+  <summary>Survie — astuces 16 à 22</summary>
+  <div class="tips-group-content">
+    <ol start="16">
+      <li>Tu gèles dans la neige poudreuse ? Bois un <strong>chocolat chaud</strong> : il fait fondre le givre.</li>
+      <li>Un seau de neige poudreuse passé au four redonne un <strong>seau d'eau</strong>.</li>
+      <li>Pas de canne à sucre ? Une <strong>betterave</strong> à l'établi donne du <strong>sucre</strong>.</li>
+      <li>Récolte tes champs d'un clic droit : pas besoin de replanter.</li>
+      <li>La créature rare n'apparaît que <strong>de jour</strong>, près des joueurs actifs. Plus tu joues en survie, plus tu as de chances de la croiser.</li>
+      <li>Pour attraper la créature, cours ! Elle s'essouffle au bout d'un moment.</li>
+      <li>Les six structures de Curvexio se cachent dans les zones jamais explorées : pars loin.</li>
+    </ol>
+  </div>
+</details>
+
+<details class="tips-group">
+  <summary>Construire et protéger — astuces 23 à 26</summary>
+  <div class="tips-group-content">
+    <ol start="23">
+      <li>Crée ta <strong>zone protégée</strong> dès que ta base prend forme : <code>/zone creer 32</code> pour la plus grande.</li>
+      <li>Ajoute tes amis à ta zone avec <code>/zone ajouter &lt;pseudo&gt;</code>, sinon ils ne pourront rien y faire.</li>
+      <li>En créatif, entraîne-toi sur ta parcelle avant de construire en survie : les deux mondes ont des inventaires séparés.</li>
+      <li>En créatif, l'eau, la lave, le feu et les pistons s'arrêtent au bord de ta parcelle : pas de risque d'abîmer celle du voisin.</li>
+    </ol>
+  </div>
+</details>
+
+<details class="tips-group">
+  <summary>PvP et mini-jeux — astuces 27 à 31</summary>
+  <div class="tips-group-content">
+    <ol start="27">
+      <li>En PvP, tu ne perds rien en mourant : c'est le bon endroit pour t'entraîner.</li>
+      <li><code>/pvp kits</code> te montre les trois kits avant de choisir.</li>
+      <li>Un duel ne rapporte rien contre un ami, ni contre le même adversaire dans les 10 minutes : varie les adversaires.</li>
+      <li>Dans la Course des Forges, les bateaux se traversent : personne ne peut te bloquer.</li>
+      <li>Pour abandonner un mini-jeu en cours : <code>/jeux quitter</code>.</li>
+    </ol>
+  </div>
+</details>
+
+<details class="tips-group">
+  <summary>Explorer Astréa — astuces 32 à 35</summary>
+  <div class="tips-group-content">
+    <ol start="32">
+      <li>Lis les panneaux : chaque lieu de l'île a le sien.</li>
+      <li>Petit spoiler : observe de près la lunette de l'<strong>Observatoire</strong>… Un clic droit au bon endroit ouvre un passage secret.</li>
+      <li>Perdu sous l'île ? <code>/sortie</code> te remonte à la surface.</li>
+      <li>Huit éclats de lumière sont cachés sur l'île : ils forment une quête à part entière.</li>
+    </ol>
+  </div>
+</details>
+
+<details class="tips-group">
+  <summary>Confort — astuces 36 à 38</summary>
+  <div class="tips-group-content">
+    <ol start="36">
+      <li>Appuie sur <strong>F1</strong> pour une capture d'écran propre : les pseudos et les flammes au-dessus des têtes disparaissent aussi.</li>
+      <li>La liste des joueurs (touche <strong>Tab</strong>) montre ton solde, ta série et la touche du menu.</li>
+      <li>Si tu ne bouges pas pendant 5 minutes, tu passes « absent » automatiquement. <code>/afk</code> le fait tout de suite.</li>
+    </ol>
+  </div>
+</details>
+
+<p class="tips-note"><strong>Un doute sur une commande ou une fonctionnalité ?</strong> Consulte la page <a href="commandes.html">Commandes</a> ou le livret d'aide en jeu avec <code>/aide</code>.</p>
+
+<p>Pour installer le mod nécessaire à la connexion, consulte aussi le <a href="tuto.html">tutoriel d'installation</a>.</p>
+
+<div class="info-back">
+  <a href="index.html" class="main-button">Retour à l'accueil</a>
+</div>
+
   </section>
 </main>
 
@@ -156,5 +330,6 @@
   <p>L'aventure prend de la hauteur.</p>
   <p>© 2026 Curvexio — Tous droits réservés.</p>
 </footer>
+
 </body>
 </html>
