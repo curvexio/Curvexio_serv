@@ -54,6 +54,127 @@
       text-align: center;
     }
 
+    .pvp-section {
+      margin-top: 65px;
+    }
+
+    .pvp-section > h2 {
+      text-align: center;
+      margin-bottom: 15px;
+    }
+
+    .section-intro {
+      max-width: 800px;
+      margin: 0 auto 30px;
+      text-align: center;
+      line-height: 1.8;
+    }
+
+    .pvp-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 22px;
+      margin-top: 30px;
+    }
+
+    .pvp-card {
+      min-width: 0;
+      padding: 26px;
+      border: 1px solid rgba(212, 175, 91, .25);
+      border-radius: 14px;
+      background: rgba(8, 13, 26, .58);
+      transition: transform .25s ease, border-color .25s ease;
+    }
+
+    .pvp-card:hover {
+      transform: translateY(-4px);
+      border-color: rgba(212, 175, 91, .7);
+    }
+
+    .pvp-card h3 {
+      margin: 0 0 12px;
+    }
+
+    .pvp-card p {
+      line-height: 1.75;
+      margin: 0;
+    }
+
+    .pvp-number {
+      display: inline-block;
+      margin-bottom: 12px;
+      color: #d6b66e;
+      font-size: .9rem;
+      letter-spacing: 2px;
+    }
+
+    .pvp-image-placeholder {
+      min-height: 170px;
+      margin-bottom: 20px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      border: 1px dashed rgba(212, 175, 91, .35);
+      border-radius: 10px;
+      background: rgba(8, 13, 26, .35);
+      color: rgba(255,255,255,.55);
+      padding: 15px;
+    }
+
+    .pvp-image-placeholder span {
+      line-height: 1.6;
+    }
+
+    .pvp-image-placeholder small {
+      display: block;
+      margin-top: 6px;
+      opacity: .7;
+    }
+
+    .pvp-highlight {
+      margin-top: 35px;
+      padding: 28px;
+      border-left: 3px solid #d6b66e;
+      border-radius: 8px;
+      background: rgba(8, 13, 26, .55);
+      line-height: 1.8;
+    }
+
+    .pvp-highlight h3 {
+      margin-top: 0;
+      margin-bottom: 10px;
+    }
+
+    .pvp-commands {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 15px;
+      margin-top: 25px;
+    }
+
+    .pvp-command {
+      padding: 15px 22px;
+      border: 1px solid rgba(212, 175, 91, .35);
+      border-radius: 10px;
+      background: rgba(8, 13, 26, .65);
+      text-align: center;
+      min-width: 180px;
+    }
+
+    .pvp-command code {
+      display: block;
+      margin-bottom: 6px;
+      color: #d6b66e;
+      font-size: 1rem;
+    }
+
+    .pvp-command span {
+      font-size: .88rem;
+      opacity: .8;
+    }
+
     .gallery {
       margin-top: 45px;
       display: grid;
@@ -85,8 +206,47 @@
         padding: 50px 20px;
       }
 
+      .pvp-section {
+        margin-top: 48px;
+      }
+
+      .pvp-grid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+      }
+
+      .pvp-card {
+        padding: 21px;
+      }
+
+      .pvp-image-placeholder {
+        min-height: 145px;
+      }
+
+      .pvp-highlight {
+        padding: 22px;
+      }
+
+      .pvp-commands {
+        flex-direction: column;
+      }
+
+      .pvp-command {
+        width: 100%;
+      }
+
       .gallery img {
         max-height: 380px;
+      }
+    }
+
+    @media (max-width: 420px) {
+      .detail-hero {
+        padding: 40px 16px;
+      }
+
+      .pvp-card {
+        padding: 18px;
       }
     }
   </style>
@@ -120,6 +280,7 @@
 
 <main class="section">
   <div class="detail-content">
+
     <h2>Place au combat</h2>
 
     <p>
@@ -136,10 +297,219 @@
     </p>
 
     <div class="gallery">
-      <img src="assets/pvp.png" alt="Univers PvP">
+      <img src="assets/pvp.png" alt="Univers PvP de Curvexio">
     </div>
 
+    <!-- MÊLÉE GÉNÉRALE -->
+    <section class="pvp-section">
+      <h2>La mêlée générale</h2>
+
+      <p class="section-intro">
+        Entre dans l'arène et affronte les autres joueurs
+        dans un combat libre. Reste attentif, adapte ta stratégie
+        et donne le meilleur de toi-même.
+      </p>
+
+      <div class="pvp-grid">
+        <article class="pvp-card">
+          <div class="pvp-image-placeholder">
+            <span>
+              Image de la mêlée générale
+              <small>À ajouter ultérieurement</small>
+            </span>
+          </div>
+          <h3>Un combat ouvert</h3>
+          <p>
+            Affronte les autres participants et mets tes réflexes
+            à l'épreuve dans la mêlée générale.
+          </p>
+        </article>
+
+        <article class="pvp-card">
+          <div class="pvp-image-placeholder">
+            <span>
+              Image du lobby PvP
+              <small>À ajouter ultérieurement</small>
+            </span>
+          </div>
+          <h3>Le lobby PvP</h3>
+          <p>
+            Retrouve un espace protégé pour te préparer
+            avant de rejoindre les combats.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ARÈNES -->
+    <section class="pvp-section">
+      <h2>Les arènes de duel</h2>
+
+      <p class="section-intro">
+        Envie d'un affrontement face à un adversaire précis ?
+        Défie un autre joueur et mesure ton niveau dans l'une
+        des quatre arènes de duel.
+      </p>
+
+      <div class="pvp-grid">
+
+        <article class="pvp-card">
+          <div class="pvp-image-placeholder">
+            <span>Image de l'arène 1<small>À ajouter ultérieurement</small></span>
+          </div>
+          <span class="pvp-number">ARÈNE 01</span>
+          <h3>Première arène</h3>
+          <p>
+            Un espace de duel pour affronter un autre joueur.
+          </p>
+        </article>
+
+        <article class="pvp-card">
+          <div class="pvp-image-placeholder">
+            <span>Image de l'arène 2<small>À ajouter ultérieurement</small></span>
+          </div>
+          <span class="pvp-number">ARÈNE 02</span>
+          <h3>Deuxième arène</h3>
+          <p>
+            Prépare ton duel et tente de prendre l'avantage.
+          </p>
+        </article>
+
+        <article class="pvp-card">
+          <div class="pvp-image-placeholder">
+            <span>Image de l'arène 3<small>À ajouter ultérieurement</small></span>
+          </div>
+          <span class="pvp-number">ARÈNE 03</span>
+          <h3>Troisième arène</h3>
+          <p>
+            Relève un nouveau défi face à ton adversaire.
+          </p>
+        </article>
+
+        <article class="pvp-card">
+          <div class="pvp-image-placeholder">
+            <span>Image de l'arène 4<small>À ajouter ultérieurement</small></span>
+          </div>
+          <span class="pvp-number">ARÈNE 04</span>
+          <h3>Quatrième arène</h3>
+          <p>
+            Montre tes compétences dans un nouvel affrontement.
+          </p>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- KITS -->
+    <section class="pvp-section">
+      <h2>Choisis ton kit</h2>
+
+      <p class="section-intro">
+        Trois kits sont disponibles pour varier les styles
+        de combat. Choisis celui qui correspond le mieux
+        à ta façon de jouer.
+      </p>
+
+      <div class="pvp-grid">
+
+        <article class="pvp-card">
+          <div class="pvp-image-placeholder">
+            <span>Illustration du kit Guerrier<small>À ajouter ultérieurement</small></span>
+          </div>
+          <span class="pvp-number">KIT 01</span>
+          <h3>Guerrier</h3>
+          <p>
+            Découvre le kit Guerrier et prépare-toi
+            à affronter tes adversaires.
+          </p>
+        </article>
+
+        <article class="pvp-card">
+          <div class="pvp-image-placeholder">
+            <span>Illustration du kit Archer<small>À ajouter ultérieurement</small></span>
+          </div>
+          <span class="pvp-number">KIT 02</span>
+          <h3>Archer</h3>
+          <p>
+            Opte pour le kit Archer et relève tes défis
+            avec un style de combat différent.
+          </p>
+        </article>
+
+        <article class="pvp-card">
+          <div class="pvp-image-placeholder">
+            <span>Illustration du kit Colosse<small>À ajouter ultérieurement</small></span>
+          </div>
+          <span class="pvp-number">KIT 03</span>
+          <h3>Colosse</h3>
+          <p>
+            Essaie le kit Colosse et découvre une autre
+            manière de combattre.
+          </p>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- RÈGLES -->
+    <section class="pvp-section">
+      <h2>Quelques informations utiles</h2>
+
+      <div class="pvp-grid">
+
+        <article class="pvp-card">
+          <h3>Un lobby protégé</h3>
+          <p>
+            Le lobby PvP est un espace protégé dans lequel
+            tu peux te préparer avant de rejoindre les combats.
+          </p>
+        </article>
+
+        <article class="pvp-card">
+          <h3>Pas de perte d'inventaire</h3>
+          <p>
+            Une défaite en PvP ne te fait pas perdre
+            les objets de ton inventaire.
+          </p>
+        </article>
+
+      </div>
+
+      <div class="pvp-highlight">
+        <h3>Prêt à relever le défi ?</h3>
+        <p>
+          Rejoins le monde PvP, retrouve les autres joueurs
+          et lance-toi dans tes premiers affrontements.
+        </p>
+      </div>
+    </section>
+
+    <!-- COMMANDES -->
+    <section class="pvp-section">
+      <h2>Les commandes du PvP</h2>
+
+      <p class="section-intro">
+        Quelques commandes pour accéder au PvP
+        et défier directement un autre joueur.
+      </p>
+
+      <div class="pvp-commands">
+
+        <div class="pvp-command">
+          <code>/pvp</code>
+          <span>Accéder au PvP</span>
+        </div>
+
+        <div class="pvp-command">
+          <code>/duel &lt;joueur&gt;</code>
+          <span>Défier un joueur</span>
+        </div>
+
+      </div>
+    </section>
+
     <a href="index.html" class="back-button">Retour à l'accueil</a>
+
   </div>
 </main>
 
