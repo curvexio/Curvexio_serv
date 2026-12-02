@@ -1,4 +1,5 @@
 <!DOCTYPE html>
+
 <html lang="fr">
 <head>
   <meta charset="UTF-8">
@@ -81,289 +82,301 @@
       margin-top: 35px;
       text-align: center;
     }
-    @media (max-width: 768px) {
-      .info-hero {
-        min-height: 340px;
-        padding: 65px 20px;
-        background-image: linear-gradient(rgba(5, 10, 28, .38), rgba(5, 10, 28, .72)), url("assets/fond-infos-bordeaux-mobile-1080x1920.png");
-        background-position: right bottom;
-      }
-      .info-content {
-        width: min(100% - 28px, 1100px);
-        padding-top: 35px;
-        padding-bottom: 45px;
-      }
-      .command-group {
-        margin: 25px 0;
-      }
-    }
+
+/* Recherche des commandes */
+.command-search {
+  margin: 30px 0 38px;
+}
+.command-search label {
+  display: block;
+  margin-bottom: 10px;
+  font-weight: 600;
+}
+.command-search input {
+  display: block;
+  width: 100%;
+  min-height: 52px;
+  padding: 13px 17px;
+  border: 1px solid rgba(218, 174, 91, .45);
+  border-radius: 10px;
+  background: rgba(8, 15, 36, .75);
+  color: inherit;
+  font: inherit;
+  outline: none;
+  transition: border-color .2s, box-shadow .2s;
+}
+.command-search input:focus {
+  border-color: rgba(218, 174, 91, .9);
+  box-shadow: 0 0 0 3px rgba(218, 174, 91, .12);
+}
+.command-search input::placeholder {
+  color: rgba(255, 255, 255, .58);
+}
+.search-hint {
+  margin: 9px 0 0;
+  font-size: .9rem;
+  opacity: .8;
+}
+.search-results {
+  min-height: 24px;
+  margin: 0 0 20px;
+  line-height: 1.6;
+  opacity: .85;
+}
+.search-empty {
+  display: none;
+  margin: 30px 0;
+  padding: 24px;
+  text-align: center;
+  border: 1px solid rgba(218, 174, 91, .25);
+  border-radius: 12px;
+  background: rgba(8, 15, 36, .48);
+  line-height: 1.7;
+}
+.command-group[hidden],
+.command-group tr[hidden] {
+  display: none !important;
+}
+
+@media (max-width: 768px) {
+  .info-hero {
+    min-height: 340px;
+    padding: 65px 20px;
+    background-image: linear-gradient(rgba(5, 10, 28, .38), rgba(5, 10, 28, .72)), url("assets/fond-infos-bordeaux-mobile-1080x1920.png");
+    background-position: right bottom;
+  }
+  .info-content {
+    width: min(100% - 28px, 1100px);
+    padding-top: 35px;
+    padding-bottom: 45px;
+  }
+  .command-group {
+    margin: 25px 0;
+  }
+  .command-search {
+    margin: 25px 0 30px;
+  }
+}
+
   </style>
 </head>
 
 <body>
 
 <header class="header">
-
   <a href="index.html" class="brand">
-
     <img src="assets/logo-curvexio.png" alt="Logo Curvexio">
-
     <span class="brand-name">CURVEXIO<sup>BY AXEL</sup><small>L'aventure prend de la hauteur</small></span>
-
   </a>
 
   <nav class="navigation">
-
     <a href="astrea.html">Astréa — Le Lobby</a>
-
     <a href="index.html#univers">Nos univers</a>
-
     <a href="pvp.html">PvP</a>
-
     <a href="construction.html">Construction &amp; Communauté</a>
-
     <a href="grotte.html">Grotte Astréa</a>
-
     <a href="bien-debuter.html">Bien débuter</a>
-
     <a href="commandes.html">Commandes</a>
-
     <a href="faq.html">FAQ</a>
-
   </nav>
-
 </header>
-
-
 
 <main>
 
   <section class="info-hero">
-
     <p class="eyebrow">LE GUIDE DES COMMANDES</p>
-
     <h1>Commandes</h1>
-
     <p>Retrouve les commandes du serveur, classées par thème, pour accéder rapidement aux fonctionnalités de Curvexio.</p>
-
   </section>
-
-
 
   <section class="section info-content">
 
-    <p>Tu peux utiliser le menu Curvexio avec la touche <strong>U</strong> pour accéder aux fonctions du serveur sans retenir les commandes. Voici les commandes regroupées par thème.</p>
-
-
-
-    <div class="command-group">
-
-      <h2>Menu et aide</h2>
-
-      <div class="table-scroll"><table><thead><tr><th>Commande</th><th>Utilité</th></tr></thead><tbody>
-
-        <tr><td><code>/menu</code></td><td>Ouvrir le menu Curvexio</td></tr>
-
-        <tr><td><code>/aide [1-8]</code></td><td>Ouvrir le livret d'aide, page par page</td></tr>
-
-        <tr><td><code>/regles</code></td><td>Afficher les règles du serveur</td></tr>
-
-        <tr><td><code>/tutoriel revoir</code> · <code>/tutoriel passer</code></td><td>Relancer ou passer le tutoriel</td></tr>
-
-        <tr><td><code>/quete</code></td><td>Parcours de découverte et quêtes d'Astréa</td></tr>
-
-        <tr><td><code>/jeux</code> · <code>/jeux quitter</code></td><td>Mini-jeux et records ; quitter une partie</td></tr>
-
-        <tr><td><code>/sortie</code></td><td>Remonter à la surface d'Astréa</td></tr>
-
-        <tr><td><code>/astrea</code></td><td>Revenir sur Astréa depuis n'importe quel monde</td></tr>
-
-      </tbody></table></div>
-
-    </div>
-
-
-
-    <div class="command-group">
-
-      <h2>Survie et déplacements</h2>
-
-      <div class="table-scroll"><table><thead><tr><th>Commande</th><th>Utilité</th></tr></thead><tbody>
-
-        <tr><td><code>/survie</code></td><td>Aller dans le monde de survie</td></tr>
-
-        <tr><td><code>/spawn</code></td><td>Aller au spawn de survie</td></tr>
-
-        <tr><td><code>/rtp</code></td><td>Téléportation vers un lieu sûr au hasard en survie</td></tr>
-
-        <tr><td><code>/sethome [nom]</code> · <code>/home [nom]</code> · <code>/homes</code> · <code>/delhome &lt;nom&gt;</code></td><td>Gérer tes trois maisons</td></tr>
-
-        <tr><td><code>/warp [lieu]</code></td><td>Rejoindre un lieu public</td></tr>
-
-        <tr><td><code>/tpa &lt;joueur&gt;</code></td><td>Demander à rejoindre un joueur</td></tr>
-
-        <tr><td><code>/tpaccept</code> · <code>/tpdeny</code> · <code>/tpacancel</code></td><td>Accepter, refuser ou annuler une demande</td></tr>
-
-        <tr><td><code>/back</code></td><td>Revenir avant ta dernière téléportation</td></tr>
-
-      </tbody></table></div>
-
-    </div>
-
-
-
-    <div class="command-group">
-
-      <h2>Créatif</h2>
-
-      <div class="table-scroll"><table><thead><tr><th>Commande</th><th>Utilité</th></tr></thead><tbody>
-
-        <tr><td><code>/creatif</code></td><td>Accéder au monde créatif</td></tr>
-
-        <tr><td><code>/creatif reclamer</code></td><td>Réserver une parcelle</td></tr>
-
-        <tr><td><code>/creatif parcelle [n°]</code></td><td>Revenir sur une parcelle</td></tr>
-
-        <tr><td><code>/creatif confiance &lt;ami&gt;</code> · <code>/creatif retirer &lt;ami&gt;</code></td><td>Autoriser ou retirer l'accès d'un ami</td></tr>
-
-      </tbody></table></div>
-
-    </div>
-
-
-
-    <div class="command-group">
-
-      <h2>PvP et duels</h2>
-
-      <div class="table-scroll"><table><thead><tr><th>Commande</th><th>Utilité</th></tr></thead><tbody>
-
-        <tr><td><code>/pvp</code></td><td>Accéder au monde PvP</td></tr>
-
-        <tr><td><code>/pvp arene &lt;kit&gt;</code> · <code>/pvp kits</code></td><td>Entrer dans l'arène ou voir les kits</td></tr>
-
-        <tr><td><code>/duel &lt;joueur&gt; [kit]</code></td><td>Défier un joueur</td></tr>
-
-        <tr><td><code>/duel accepter</code> · <code>/duel refuser</code></td><td>Répondre à un défi</td></tr>
-
-        <tr><td><code>/pvp stats [joueur]</code></td><td>Consulter les statistiques PvP</td></tr>
-
-      </tbody></table></div>
-
-    </div>
-
-
-
-    <div class="command-group">
-
-      <h2>Monnaie et marché</h2>
-
-      <div class="table-scroll"><table><thead><tr><th>Commande</th><th>Utilité</th></tr></thead><tbody>
-
-        <tr><td><code>/monnaie</code> ou <code>/solde</code></td><td>Voir ton solde d'Azur</td></tr>
-
-        <tr><td><code>/payer &lt;joueur&gt; &lt;montant&gt;</code></td><td>Donner des Azur à un joueur</td></tr>
-
-        <tr><td><code>/hdv</code></td><td>Ouvrir le marché</td></tr>
-
-        <tr><td><code>/hdv vendre &lt;prix&gt;</code></td><td>Mettre en vente l'objet tenu en main</td></tr>
-
-        <tr><td><code>/hdv recuperer</code></td><td>Récupérer les objets invendus</td></tr>
-
-        <tr><td><code>/hdv mes-ventes</code> · <code>/hdv annuler &lt;n°&gt;</code></td><td>Voir ou annuler une vente</td></tr>
-
-      </tbody></table></div>
-
-    </div>
-
-
-
-    <div class="command-group">
-
-      <h2>Boutique, amis et messages</h2>
-
-      <div class="table-scroll"><table><thead><tr><th>Commande</th><th>Utilité</th></tr></thead><tbody>
-
-        <tr><td><code>/boutique</code></td><td>Ouvrir la boutique cosmétique</td></tr>
-
-        <tr><td><code>/ami</code> · <code>/ami ajouter &lt;joueur&gt;</code> · <code>/ami accepter &lt;joueur&gt;</code></td><td>Gérer tes amis et les demandes</td></tr>
-
-        <tr><td><code>/msg &lt;joueur&gt; &lt;message&gt;</code></td><td>Envoyer un message privé</td></tr>
-
-      </tbody></table></div>
-
-    </div>
-
-
-
-    <div class="command-group">
-
-      <h2>Protection des constructions</h2>
-
-      <div class="table-scroll"><table><thead><tr><th>Commande</th><th>Utilité</th></tr></thead><tbody>
-
-        <tr><td><code>/zone creer [côté]</code></td><td>Créer une zone protégée</td></tr>
-
-        <tr><td><code>/zone voir</code> · <code>/zone info</code></td><td>Voir les limites ou les informations de ta zone</td></tr>
-
-        <tr><td><code>/zone ajouter &lt;joueur&gt;</code> · <code>/zone retirer &lt;joueur&gt;</code></td><td>Gérer les joueurs autorisés dans ta zone</td></tr>
-
-      </tbody></table></div>
-
-    </div>
-
-
-
-    <div class="command-group">
-
-      <h2>Profils et informations</h2>
-
-      <div class="table-scroll"><table><thead><tr><th>Commande</th><th>Utilité</th></tr></thead><tbody>
-
-        <tr><td><code>/profil [joueur]</code></td><td>Voir un profil</td></tr>
-
-        <tr><td><code>/classement [type]</code></td><td>Afficher les classements</td></tr>
-
-        <tr><td><code>/tempsdejeu</code> · <code>/vu &lt;joueur&gt;</code></td><td>Voir ton temps de jeu ou la dernière visite d'un joueur</td></tr>
-
-        <tr><td><code>/afk</code></td><td>Te signaler absent</td></tr>
-
-        <tr><td><code>/signaler &lt;message&gt;</code></td><td>Prévenir l'équipe d'un problème</td></tr>
-
-        <tr><td><code>/curvexio statut</code></td><td>Voir ton statut, notamment le délai de téléportation restant</td></tr>
-
-      </tbody></table></div>
-
-    </div>
-
-
-
-    <p class="info-note"><em>Les commandes et leurs descriptions reprennent le document de contenu Curvexio version 0.3.3. Vérifie en jeu avec le menu ou <code>/aide</code> si une commande a évolué.</em></p>
-
-
-
-    <div class="info-back">
-
-      <a href="index.html" class="main-button">Retour à l'accueil</a>
-
-    </div>
+<p>Tu peux utiliser le menu Curvexio avec la touche <strong>U</strong> pour accéder aux fonctions du serveur sans retenir les commandes. Voici les commandes regroupées par thème.</p>
+
+<div class="command-search">
+  <label for="commandSearch">Rechercher une commande</label>
+  <input
+    type="search"
+    id="commandSearch"
+    placeholder="Ex. : /home, téléportation, monnaie, parcelle..."
+    autocomplete="off"
+    aria-describedby="searchHint searchResults"
+  >
+  <p class="search-hint" id="searchHint">Recherche par commande ou par fonctionnalité. Les résultats s'affichent pendant ta saisie.</p>
+</div>
+
+<p class="search-results" id="searchResults" aria-live="polite"></p>
+
+<div class="search-empty" id="searchEmpty" role="status">
+  <strong>Aucune commande trouvée.</strong>
+  <p>Essaie un autre mot-clé ou vérifie l'orthographe de ta recherche.</p>
+</div>
+
+<div class="command-group">
+  <h2>Menu et aide</h2>
+  <div class="table-scroll"><table><thead><tr><th>Commande</th><th>Utilité</th></tr></thead><tbody>
+    <tr><td><code>/menu</code></td><td>Ouvrir le menu Curvexio</td></tr>
+    <tr><td><code>/aide [1-8]</code></td><td>Ouvrir le livret d'aide, page par page</td></tr>
+    <tr><td><code>/regles</code></td><td>Afficher les règles du serveur</td></tr>
+    <tr><td><code>/tutoriel revoir</code> · <code>/tutoriel passer</code></td><td>Relancer ou passer le tutoriel</td></tr>
+    <tr><td><code>/quete</code></td><td>Parcours de découverte et quêtes d'Astréa</td></tr>
+    <tr><td><code>/jeux</code> · <code>/jeux quitter</code></td><td>Mini-jeux et records ; quitter une partie</td></tr>
+    <tr><td><code>/sortie</code></td><td>Remonter à la surface d'Astréa</td></tr>
+    <tr><td><code>/astrea</code></td><td>Revenir sur Astréa depuis n'importe quel monde</td></tr>
+  </tbody></table></div>
+</div>
+
+<div class="command-group">
+  <h2>Survie et déplacements</h2>
+  <div class="table-scroll"><table><thead><tr><th>Commande</th><th>Utilité</th></tr></thead><tbody>
+    <tr><td><code>/survie</code></td><td>Aller dans le monde de survie</td></tr>
+    <tr><td><code>/spawn</code></td><td>Aller au spawn de survie</td></tr>
+    <tr><td><code>/rtp</code></td><td>Téléportation vers un lieu sûr au hasard en survie</td></tr>
+    <tr><td><code>/sethome [nom]</code> · <code>/home [nom]</code> · <code>/homes</code> · <code>/delhome &lt;nom&gt;</code></td><td>Gérer tes trois maisons</td></tr>
+    <tr><td><code>/warp [lieu]</code></td><td>Rejoindre un lieu public</td></tr>
+    <tr><td><code>/tpa &lt;joueur&gt;</code></td><td>Demander à rejoindre un joueur</td></tr>
+    <tr><td><code>/tpaccept</code> · <code>/tpdeny</code> · <code>/tpacancel</code></td><td>Accepter, refuser ou annuler une demande</td></tr>
+    <tr><td><code>/back</code></td><td>Revenir avant ta dernière téléportation</td></tr>
+  </tbody></table></div>
+</div>
+
+<div class="command-group">
+  <h2>Créatif</h2>
+  <div class="table-scroll"><table><thead><tr><th>Commande</th><th>Utilité</th></tr></thead><tbody>
+    <tr><td><code>/creatif</code></td><td>Accéder au monde créatif</td></tr>
+    <tr><td><code>/creatif reclamer</code></td><td>Réserver une parcelle</td></tr>
+    <tr><td><code>/creatif parcelle [n°]</code></td><td>Revenir sur une parcelle</td></tr>
+    <tr><td><code>/creatif confiance &lt;ami&gt;</code> · <code>/creatif retirer &lt;ami&gt;</code></td><td>Autoriser ou retirer l'accès d'un ami</td></tr>
+  </tbody></table></div>
+</div>
+
+<div class="command-group">
+  <h2>PvP et duels</h2>
+  <div class="table-scroll"><table><thead><tr><th>Commande</th><th>Utilité</th></tr></thead><tbody>
+    <tr><td><code>/pvp</code></td><td>Accéder au monde PvP</td></tr>
+    <tr><td><code>/pvp arene &lt;kit&gt;</code> · <code>/pvp kits</code></td><td>Entrer dans l'arène ou voir les kits</td></tr>
+    <tr><td><code>/duel &lt;joueur&gt; [kit]</code></td><td>Défier un joueur</td></tr>
+    <tr><td><code>/duel accepter</code> · <code>/duel refuser</code></td><td>Répondre à un défi</td></tr>
+    <tr><td><code>/pvp stats [joueur]</code></td><td>Consulter les statistiques PvP</td></tr>
+  </tbody></table></div>
+</div>
+
+<div class="command-group">
+  <h2>Monnaie et marché</h2>
+  <div class="table-scroll"><table><thead><tr><th>Commande</th><th>Utilité</th></tr></thead><tbody>
+    <tr><td><code>/monnaie</code> ou <code>/solde</code></td><td>Voir ton solde d'Azur</td></tr>
+    <tr><td><code>/payer &lt;joueur&gt; &lt;montant&gt;</code></td><td>Donner des Azur à un joueur</td></tr>
+    <tr><td><code>/hdv</code></td><td>Ouvrir le marché</td></tr>
+    <tr><td><code>/hdv vendre &lt;prix&gt;</code></td><td>Mettre en vente l'objet tenu en main</td></tr>
+    <tr><td><code>/hdv recuperer</code></td><td>Récupérer les objets invendus</td></tr>
+    <tr><td><code>/hdv mes-ventes</code> · <code>/hdv annuler &lt;n°&gt;</code></td><td>Voir ou annuler une vente</td></tr>
+  </tbody></table></div>
+</div>
+
+<div class="command-group">
+  <h2>Boutique, amis et messages</h2>
+  <div class="table-scroll"><table><thead><tr><th>Commande</th><th>Utilité</th></tr></thead><tbody>
+    <tr><td><code>/boutique</code></td><td>Ouvrir la boutique cosmétique</td></tr>
+    <tr><td><code>/ami</code> · <code>/ami ajouter &lt;joueur&gt;</code> · <code>/ami accepter &lt;joueur&gt;</code></td><td>Gérer tes amis et les demandes</td></tr>
+    <tr><td><code>/msg &lt;joueur&gt; &lt;message&gt;</code></td><td>Envoyer un message privé</td></tr>
+  </tbody></table></div>
+</div>
+
+<div class="command-group">
+  <h2>Protection des constructions</h2>
+  <div class="table-scroll"><table><thead><tr><th>Commande</th><th>Utilité</th></tr></thead><tbody>
+    <tr><td><code>/zone creer [côté]</code></td><td>Créer une zone protégée</td></tr>
+    <tr><td><code>/zone voir</code> · <code>/zone info</code></td><td>Voir les limites ou les informations de ta zone</td></tr>
+    <tr><td><code>/zone ajouter &lt;joueur&gt;</code> · <code>/zone retirer &lt;joueur&gt;</code></td><td>Gérer les joueurs autorisés dans ta zone</td></tr>
+  </tbody></table></div>
+</div>
+
+<div class="command-group">
+  <h2>Profils et informations</h2>
+  <div class="table-scroll"><table><thead><tr><th>Commande</th><th>Utilité</th></tr></thead><tbody>
+    <tr><td><code>/profil [joueur]</code></td><td>Voir un profil</td></tr>
+    <tr><td><code>/classement [type]</code></td><td>Afficher les classements</td></tr>
+    <tr><td><code>/tempsdejeu</code> · <code>/vu &lt;joueur&gt;</code></td><td>Voir ton temps de jeu ou la dernière visite d'un joueur</td></tr>
+    <tr><td><code>/afk</code></td><td>Te signaler absent</td></tr>
+    <tr><td><code>/signaler &lt;message&gt;</code></td><td>Prévenir l'équipe d'un problème</td></tr>
+    <tr><td><code>/curvexio statut</code></td><td>Voir ton statut, notamment le délai de téléportation restant</td></tr>
+  </tbody></table></div>
+</div>
+
+<p class="info-note"><em>Les commandes et leurs descriptions reprennent le document de contenu Curvexio version 0.3.3. Vérifie en jeu avec le menu ou <code>/aide</code> si une commande a évolué.</em></p>
+
+<div class="info-back">
+  <a href="index.html" class="main-button">Retour à l'accueil</a>
+</div>
 
   </section>
-
 </main>
 
-
-
 <footer class="footer">
-
   <a href="index.html" class="footer-brand">CURVEXIO <sup>BY AXEL</sup></a>
-
   <p>L'aventure prend de la hauteur.</p>
-
   <p>© 2026 Curvexio — Tous droits réservés.</p>
-
 </footer>
 
-</body>
+<script>
+  document.addEventListener("DOMContentLoaded", function () {
+    const searchInput = document.getElementById("commandSearch");
+    const resultText = document.getElementById("searchResults");
+    const emptyMessage = document.getElementById("searchEmpty");
+    const groups = document.querySelectorAll(".command-group");
 
+    function normalizeText(text) {
+      return text
+        .toLocaleLowerCase("fr")
+        .normalize("NFD")
+        .replace(/[\u0300-\u036f]/g, "");
+    }
+
+    function filterCommands() {
+      const query = normalizeText(searchInput.value.trim());
+      let visibleCommands = 0;
+      let totalCommands = 0;
+
+      groups.forEach(function (group) {
+        const rows = group.querySelectorAll("tbody tr");
+        let groupVisible = 0;
+
+        rows.forEach(function (row) {
+          totalCommands++;
+
+          const searchableText = normalizeText(row.textContent);
+          const matches = query === "" || searchableText.includes(query);
+
+          row.hidden = !matches;
+
+          if (matches) {
+            groupVisible++;
+            visibleCommands++;
+          }
+        });
+
+        group.hidden = groupVisible === 0;
+      });
+
+      emptyMessage.style.display =
+        visibleCommands === 0 ? "block" : "none";
+
+      if (query === "") {
+        resultText.textContent =
+          totalCommands + " commandes disponibles dans " +
+          groups.length + " catégories.";
+      } else if (visibleCommands === 1) {
+        resultText.textContent = "1 commande trouvée.";
+      } else {
+        resultText.textContent =
+          visibleCommands + " commandes trouvées.";
+      }
+    }
+
+    searchInput.addEventListener("input", filterCommands);
+    filterCommands();
+  });
+</script>
+
+</body>
 </html>
