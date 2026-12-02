@@ -108,28 +108,25 @@
       letter-spacing: 2px;
     }
 
-    .pvp-image-placeholder {
-      min-height: 170px;
-      margin-bottom: 20px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      text-align: center;
-      border: 1px dashed rgba(212, 175, 91, .35);
-      border-radius: 10px;
-      background: rgba(8, 13, 26, .35);
-      color: rgba(255,255,255,.55);
-      padding: 15px;
-    }
-
-    .pvp-image-placeholder span {
-      line-height: 1.6;
-    }
-
-    .pvp-image-placeholder small {
+    .pvp-image {
+      width: 100%;
+      height: auto;
+      max-height: 360px;
+      object-fit: cover;
       display: block;
-      margin-top: 6px;
-      opacity: .7;
+      margin-bottom: 20px;
+      border-radius: 10px;
+    }
+
+    .pvp-image-wide {
+      width: 100%;
+      max-width: 950px;
+      max-height: 520px;
+      height: auto;
+      object-fit: contain;
+      display: block;
+      margin: 30px auto;
+      border-radius: 12px;
     }
 
     .pvp-highlight {
@@ -173,6 +170,10 @@
     .pvp-command span {
       font-size: .88rem;
       opacity: .8;
+    }
+
+    .arena-description {
+      line-height: 1.85 !important;
     }
 
     .gallery {
@@ -219,8 +220,12 @@
         padding: 21px;
       }
 
-      .pvp-image-placeholder {
-        min-height: 145px;
+      .pvp-image {
+        max-height: 300px;
+      }
+
+      .pvp-image-wide {
+        max-height: 380px;
       }
 
       .pvp-highlight {
@@ -312,32 +317,53 @@
 
       <div class="pvp-grid">
         <article class="pvp-card">
-          <div class="pvp-image-placeholder">
-            <span>
-              Image de la mêlée générale
-              <small>À ajouter ultérieurement</small>
-            </span>
-          </div>
           <h3>Un combat ouvert</h3>
           <p>
             Affronte les autres participants et mets tes réflexes
-            à l'épreuve dans la mêlée générale.
+            à l'épreuve dans la mêlée générale. Observe les mouvements
+            autour de toi et reste prêt à réagir. Chaque rencontre
+            te permet de tester tes capacités et de progresser.
+            À toi de trouver ta manière d'aborder les affrontements.
           </p>
         </article>
 
         <article class="pvp-card">
-          <div class="pvp-image-placeholder">
-            <span>
-              Image du lobby PvP
-              <small>À ajouter ultérieurement</small>
-            </span>
-          </div>
+          <img class="pvp-image" src="assets/lobby_pvp.png" alt="Lobby PvP de Curvexio">
           <h3>Le lobby PvP</h3>
           <p>
-            Retrouve un espace protégé pour te préparer
-            avant de rejoindre les combats.
+            Retrouve un espace protégé pour te préparer avant les combats.
+            Le lobby te permet de rejoindre l'univers PvP et de choisir
+            comment tu souhaites participer. Tu peux y retrouver
+            les autres joueurs avant de te lancer dans un affrontement.
+            C'est ton point de départ pour les activités PvP.
           </p>
         </article>
+      </div>
+    </section>
+
+    <!-- INTERFACE PVP -->
+    <section class="pvp-section">
+      <h2>L'interface PvP</h2>
+
+      <p class="section-intro">
+        Découvre l'interface dédiée à l'univers PvP de Curvexio.
+        Elle accompagne ton expérience de combat et te permet
+        de retrouver les éléments propres à cet univers.
+      </p>
+
+      <img class="pvp-image-wide"
+           src="assets/pvp_interface.png"
+           alt="Interface PvP de Curvexio">
+
+      <div class="pvp-highlight">
+        <h3>Prépare tes affrontements</h3>
+        <p>
+          Prends le temps de découvrir l'interface avant de commencer.
+          Familiarise-toi avec les différentes possibilités proposées
+          dans l'univers PvP. Tu pourras ensuite rejoindre les combats
+          et retrouver les autres joueurs. L'interface complète
+          ton expérience au sein de cet univers.
+        </p>
       </div>
     </section>
 
@@ -354,46 +380,50 @@
       <div class="pvp-grid">
 
         <article class="pvp-card">
-          <div class="pvp-image-placeholder">
-            <span>Image de l'arène 1<small>À ajouter ultérieurement</small></span>
-          </div>
           <span class="pvp-number">ARÈNE 01</span>
           <h3>Première arène</h3>
-          <p>
-            Un espace de duel pour affronter un autre joueur.
+          <p class="arena-description">
+            Cette première arène accueille les duels entre joueurs.
+            Elle fait partie des quatre espaces prévus pour les affrontements.
+            Tu peux y retrouver ton adversaire et te préparer au combat.
+            Choisis ton kit avant de relever le défi.
+            Le but est de mesurer tes compétences face à un autre joueur.
           </p>
         </article>
 
         <article class="pvp-card">
-          <div class="pvp-image-placeholder">
-            <span>Image de l'arène 2<small>À ajouter ultérieurement</small></span>
-          </div>
           <span class="pvp-number">ARÈNE 02</span>
           <h3>Deuxième arène</h3>
-          <p>
-            Prépare ton duel et tente de prendre l'avantage.
+          <p class="arena-description">
+            La deuxième arène est un autre espace consacré aux duels.
+            Elle permet de varier les lieux d'affrontement au sein du PvP.
+            Prépare-toi à rencontrer ton adversaire et à défendre tes chances.
+            Chaque duel est une occasion de tester tes réflexes.
+            Retrouve les autres joueurs et relève le défi.
           </p>
         </article>
 
         <article class="pvp-card">
-          <div class="pvp-image-placeholder">
-            <span>Image de l'arène 3<small>À ajouter ultérieurement</small></span>
-          </div>
           <span class="pvp-number">ARÈNE 03</span>
           <h3>Troisième arène</h3>
-          <p>
-            Relève un nouveau défi face à ton adversaire.
+          <p class="arena-description">
+            Cette troisième arène complète les espaces de duel disponibles.
+            Elle est destinée aux affrontements entre deux joueurs.
+            Tu peux y mettre en pratique les techniques que tu as apprises.
+            Choisis ton kit et prépare ton prochain combat.
+            À toi de montrer ce dont tu es capable.
           </p>
         </article>
 
         <article class="pvp-card">
-          <div class="pvp-image-placeholder">
-            <span>Image de l'arène 4<small>À ajouter ultérieurement</small></span>
-          </div>
           <span class="pvp-number">ARÈNE 04</span>
           <h3>Quatrième arène</h3>
-          <p>
-            Montre tes compétences dans un nouvel affrontement.
+          <p class="arena-description">
+            La quatrième arène vient compléter les possibilités de duel.
+            Elle offre un espace supplémentaire pour affronter un joueur.
+            Prépare ton équipement et concentre-toi sur ton adversaire.
+            Chaque affrontement te permet de mettre tes compétences à l'épreuve.
+            Rejoins l'arène et relève ton prochain défi.
           </p>
         </article>
 
@@ -410,41 +440,51 @@
         à ta façon de jouer.
       </p>
 
+      <img class="pvp-image-wide"
+           src="assets/diffrent_kit_interface.png"
+           alt="Interface de sélection des kits PvP">
+
       <div class="pvp-grid">
 
         <article class="pvp-card">
-          <div class="pvp-image-placeholder">
-            <span>Illustration du kit Guerrier<small>À ajouter ultérieurement</small></span>
-          </div>
+          <img class="pvp-image"
+               src="assets/kit_guerrier.png"
+               alt="Kit Guerrier">
           <span class="pvp-number">KIT 01</span>
           <h3>Guerrier</h3>
           <p>
-            Découvre le kit Guerrier et prépare-toi
-            à affronter tes adversaires.
+            Découvre le kit Guerrier et prépare-toi à affronter
+            tes adversaires. Choisis ce kit pour participer aux combats
+            et mettre tes réflexes à l'épreuve. Apprends à maîtriser
+            ton équipement au fil des affrontements.
           </p>
         </article>
 
         <article class="pvp-card">
-          <div class="pvp-image-placeholder">
-            <span>Illustration du kit Archer<small>À ajouter ultérieurement</small></span>
-          </div>
+          <img class="pvp-image"
+               src="assets/kit_archer.png"
+               alt="Kit Archer">
           <span class="pvp-number">KIT 02</span>
           <h3>Archer</h3>
           <p>
-            Opte pour le kit Archer et relève tes défis
-            avec un style de combat différent.
+            Opte pour le kit Archer et découvre une autre manière
+            de participer aux affrontements. Prends le temps
+            de te familiariser avec ce kit et son équipement.
+            Entraîne-toi et développe ta façon de jouer.
           </p>
         </article>
 
         <article class="pvp-card">
-          <div class="pvp-image-placeholder">
-            <span>Illustration du kit Colosse<small>À ajouter ultérieurement</small></span>
-          </div>
+          <img class="pvp-image"
+               src="assets/kit_colose.png"
+               alt="Kit Colosse">
           <span class="pvp-number">KIT 03</span>
           <h3>Colosse</h3>
           <p>
-            Essaie le kit Colosse et découvre une autre
-            manière de combattre.
+            Essaie le kit Colosse et découvre le troisième choix
+            disponible dans l'univers PvP. Prépare ton équipement
+            et prends le temps de maîtriser ce kit.
+            Tu pourras ainsi varier tes affrontements.
           </p>
         </article>
 
@@ -462,14 +502,20 @@
           <p>
             Le lobby PvP est un espace protégé dans lequel
             tu peux te préparer avant de rejoindre les combats.
+            Tu peux y retrouver les autres joueurs et accéder
+            à l'univers PvP. C'est un espace de préparation
+            avant de te lancer dans les affrontements.
           </p>
         </article>
 
         <article class="pvp-card">
           <h3>Pas de perte d'inventaire</h3>
           <p>
-            Une défaite en PvP ne te fait pas perdre
-            les objets de ton inventaire.
+            Une défaite en PvP ne te fait pas perdre les objets
+            de ton inventaire. Tu peux donc participer aux combats
+            sans risquer de perdre tes affaires à la suite d'une défaite.
+            Cette règle concerne les affrontements dans l'univers PvP.
+            Tu peux ainsi te concentrer sur ton duel.
           </p>
         </article>
 
@@ -480,6 +526,7 @@
         <p>
           Rejoins le monde PvP, retrouve les autres joueurs
           et lance-toi dans tes premiers affrontements.
+          Choisis ton kit, découvre les arènes et teste tes compétences.
         </p>
       </div>
     </section>
