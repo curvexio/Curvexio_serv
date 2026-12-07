@@ -1,650 +1,1300 @@
+
 <!DOCTYPE html>
+
 <html lang="fr">
+
 <head>
+
   <meta charset="UTF-8">
+
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>PvP — Curvexio</title>
+
+  <title>PvP — AXOR</title>
+
   <link rel="stylesheet" href="style.css">
+
   <link rel="icon" type="image/x-icon" href="assets/favicon.ico">
 
+
+
   <style>
+
     .detail-hero {
+
       background-image:
+
         linear-gradient(90deg, rgba(8,13,26,.38), rgba(8,13,26,.18)),
+
         url("assets/fond-pvp-miroir-1920x1080.png") !important;
+
       background-size: cover !important;
+
       background-position: left bottom !important;
+
       background-repeat: no-repeat !important;
+
       min-height: 65vh;
+
       display: flex;
+
       align-items: center;
+
       justify-content: center;
+
       text-align: center;
+
       padding: 60px 24px;
+
     }
+
+
 
     .detail-hero > div {
+
       width: min(100%, 900px);
+
       margin: auto;
+
     }
+
+
 
     .detail-hero h1 {
+
       line-height: 1.15;
+
       margin: 15px 0;
+
     }
+
+
 
     .detail-hero p:last-child {
+
       line-height: 1.7;
+
     }
+
+
 
     .detail-content {
+
       max-width: 1100px;
+
       margin: 0 auto;
+
     }
+
+
 
     .detail-content > h2 {
+
       text-align: center;
+
       margin-bottom: 25px;
+
     }
+
+
 
     .detail-content > p {
+
       max-width: 850px;
+
       margin: 0 auto 20px;
+
       line-height: 1.85;
+
       text-align: center;
+
     }
+
+
 
     .pvp-section {
+
       margin-top: 75px;
+
     }
+
+
 
     .pvp-section > h2 {
+
       text-align: center;
+
       margin-bottom: 18px;
+
     }
+
+
 
     .section-intro {
+
       max-width: 800px;
+
       margin: 0 auto 32px;
+
       text-align: center;
+
       line-height: 1.8;
+
     }
+
+
 
     .pvp-grid {
+
       display: grid;
+
       grid-template-columns: repeat(2, minmax(0, 1fr));
+
       gap: 24px;
+
       margin-top: 30px;
+
     }
+
+
 
     .pvp-card {
+
       min-width: 0;
+
       padding: 26px;
+
       border: 1px solid rgba(212, 175, 91, .25);
+
       border-radius: 14px;
+
       background: rgba(8, 13, 26, .58);
+
       transition: transform .25s ease, border-color .25s ease;
+
     }
+
+
 
     .pvp-card:hover {
+
       transform: translateY(-4px);
+
       border-color: rgba(212, 175, 91, .7);
+
     }
+
+
 
     .pvp-card h3 {
+
       margin: 0 0 14px;
+
     }
+
+
 
     .pvp-card p {
+
       line-height: 1.85;
+
       margin: 0;
+
     }
+
+
 
     .pvp-number {
+
       display: inline-block;
+
       margin-bottom: 12px;
+
       color: #d6b66e;
+
       font-size: .9rem;
+
       letter-spacing: 2px;
+
     }
+
+
 
     .pvp-image {
+
       width: 100%;
+
       height: auto;
+
       max-height: 380px;
+
       object-fit: contain;
+
       display: block;
+
       margin-bottom: 22px;
+
       border-radius: 10px;
+
     }
+
+
 
     .pvp-image-wide {
+
       width: 100%;
+
       max-width: 950px;
+
       max-height: 550px;
+
       height: auto;
+
       object-fit: contain;
+
       display: block;
+
       margin: 35px auto;
+
       border-radius: 12px;
+
     }
+
+
 
     .pvp-feature {
+
       display: grid;
+
       grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+
       gap: 35px;
+
       align-items: center;
+
       margin-top: 30px;
+
       padding: 28px;
+
       border: 1px solid rgba(212, 175, 91, .25);
+
       border-radius: 14px;
+
       background: rgba(8, 13, 26, .58);
+
     }
+
+
 
     .pvp-feature img {
+
       width: 100%;
+
       max-height: 420px;
+
       object-fit: contain;
+
       display: block;
+
       border-radius: 10px;
+
     }
+
+
 
     .pvp-feature h3 {
+
       margin-top: 0;
+
       margin-bottom: 15px;
+
     }
+
+
 
     .pvp-feature p {
+
       line-height: 1.85;
+
       margin: 0;
+
     }
+
+
 
     .pvp-highlight {
+
       margin-top: 35px;
+
       padding: 28px;
+
       border-left: 3px solid #d6b66e;
+
       border-radius: 8px;
+
       background: rgba(8, 13, 26, .55);
+
       line-height: 1.85;
+
     }
+
+
 
     .pvp-highlight h3 {
+
       margin-top: 0;
+
       margin-bottom: 10px;
+
     }
+
+
 
     .pvp-commands {
+
       display: flex;
+
       flex-wrap: wrap;
+
       justify-content: center;
+
       gap: 15px;
+
       margin-top: 25px;
+
     }
+
+
 
     .pvp-command {
+
       padding: 16px 24px;
+
       border: 1px solid rgba(212, 175, 91, .35);
+
       border-radius: 10px;
+
       background: rgba(8, 13, 26, .65);
+
       text-align: center;
+
       min-width: 200px;
+
     }
+
+
 
     .pvp-command code {
+
       display: block;
+
       margin-bottom: 7px;
+
       color: #d6b66e;
+
       font-size: 1rem;
+
     }
+
+
 
     .pvp-command span {
+
       font-size: .88rem;
+
       opacity: .8;
+
     }
+
+
 
     .arena-description {
+
       line-height: 1.85 !important;
+
     }
+
+
 
     .gallery {
+
       margin-top: 45px;
+
       display: grid;
+
       grid-template-columns: minmax(0, 1fr);
+
       justify-items: center;
+
     }
+
+
 
     .gallery img {
+
       width: 100%;
+
       max-width: 900px;
+
       max-height: 520px;
+
       object-fit: contain;
+
       display: block;
+
       border-radius: 12px;
+
     }
+
+
 
     .back-button {
+
       display: table;
+
       margin: 50px auto 0;
+
     }
+
+
 
     @media (max-width: 768px) {
+
       .detail-hero {
+
         background-image:
+
           linear-gradient(180deg, rgba(8,13,26,.15), rgba(8,13,26,.48)),
+
           url("assets/fond-pvp-miroir-mobile-1080x1920.png") !important;
+
         background-position: left bottom !important;
+
         min-height: 70vh;
+
         padding: 50px 20px;
+
       }
+
+
 
       .pvp-section {
+
         margin-top: 52px;
+
       }
+
+
 
       .pvp-grid {
+
         grid-template-columns: 1fr;
+
         gap: 18px;
+
       }
 
+
+
       .pvp-card {
+
         padding: 21px;
+
       }
+
+
 
       .pvp-image {
+
         max-height: 330px;
+
       }
+
+
 
       .pvp-image-wide {
+
         max-height: 400px;
+
         margin: 25px auto;
+
       }
 
+
+
       .pvp-feature {
+
         grid-template-columns: 1fr;
+
         gap: 22px;
+
         padding: 21px;
+
       }
+
+
 
       .pvp-feature img {
+
         max-height: 330px;
+
       }
+
+
 
       .pvp-highlight {
+
         padding: 22px;
+
       }
+
+
 
       .pvp-commands {
+
         flex-direction: column;
+
       }
+
+
 
       .pvp-command {
+
         width: 100%;
+
       }
+
+
 
       .gallery img {
+
         max-height: 380px;
+
       }
+
     }
+
+
 
     @media (max-width: 420px) {
+
       .detail-hero {
+
         padding: 40px 16px;
+
       }
+
+
 
       .pvp-card {
+
         padding: 18px;
+
       }
 
+
+
       .pvp-feature {
+
         padding: 18px;
+
       }
+
     }
+
   </style>
+
 </head>
+
+
 
 <body>
 
+
+
 <header class="header">
+
   <a href="index.html" class="brand">
-    <img src="assets/logo-curvexio.png" alt="Logo Curvexio">
+
+    <img src="assets/logo-curvexio.png" alt="Logo AXOR">
+
     <span class="brand-name">
-      CURVEXIO<sup>BY AXEL</sup>
+
+      AXOR<sup>BY AXEL</sup>
+
       <small>L'aventure prend de la hauteur</small>
+
     </span>
+
   </a>
 
+
+
   <nav class="navigation">
+
     <a href="index.html">Accueil</a>
+
     <a href="index.html#univers">Nos univers</a>
+
     <a href="index.html#serveur">Le serveur</a>
+
   </nav>
+
 </header>
 
+
+
 <section class="detail-hero">
+
   <div>
+
     <p class="eyebrow">03 — RELÈVE LE DÉFI</p>
+
     <h1>PvP</h1>
+
     <p>Montre tes compétences et affronte les autres joueurs.</p>
+
   </div>
+
 </section>
 
+
+
 <main class="section">
+
   <div class="detail-content">
 
+
+
     <!-- PRÉSENTATION -->
+
     <section>
+
       <h2>Place au combat</h2>
 
-      <p>
-        Le PvP est l'univers dédié aux joueurs qui aiment
-        se mesurer aux autres. Prépare ton équipement,
-        développe tes techniques et apprends à maîtriser
-        chaque affrontement.
-      </p>
+
 
       <p>
-        Que tu sois débutant ou joueur expérimenté,
-        chaque combat est une occasion de progresser,
-        de relever un défi et de montrer ce dont tu es capable.
+
+        Le PvP est l'univers dédié aux joueurs qui aiment
+
+        se mesurer aux autres. Prépare ton équipement,
+
+        développe tes techniques et apprends à maîtriser
+
+        chaque affrontement.
+
       </p>
+
+
+
+      <p>
+
+        Que tu sois débutant ou joueur expérimenté,
+
+        chaque combat est une occasion de progresser,
+
+        de relever un défi et de montrer ce dont tu es capable.
+
+      </p>
+
+
 
       <div class="gallery">
-        <img src="assets/pvp.png" alt="Univers PvP de Curvexio">
+
+        <img src="assets/pvp.png" alt="Univers PvP de AXOR">
+
       </div>
+
     </section>
+
+
 
     <!-- LOBBY -->
+
     <section class="pvp-section">
+
       <h2>Bienvenue dans le lobby PvP</h2>
 
+
+
       <p class="section-intro">
+
         Avant de rejoindre les affrontements, découvre le point
-        de départ de l'univers PvP de Curvexio.
+
+        de départ de l'univers PvP de AXOR.
+
       </p>
+
+
 
       <div class="pvp-feature">
-        <img src="assets/lobby_pvp.png" alt="Lobby PvP de Curvexio">
+
+        <img src="assets/lobby_pvp.png" alt="Lobby PvP de AXOR">
+
+
 
         <div>
+
           <h3>Un espace pour te préparer</h3>
+
           <p>
+
             Le lobby PvP est un espace protégé dans lequel tu peux
+
             te préparer avant de rejoindre les combats. Tu peux y
+
             retrouver les autres joueurs et prendre connaissance
+
             de l'univers qui t'attend. C'est ton point de départ
+
             avant de participer aux affrontements. Prends le temps
+
             de te préparer, puis lance-toi dans le défi.
+
           </p>
+
         </div>
+
       </div>
+
     </section>
+
+
 
     <!-- MÊLÉE GÉNÉRALE -->
+
     <section class="pvp-section">
+
       <h2>La mêlée générale</h2>
 
+
+
       <p class="section-intro">
+
         Entre dans le combat libre et mesure tes compétences
+
         face aux autres participants.
+
       </p>
+
+
 
       <div class="pvp-card">
+
         <h3>Un affrontement ouvert à tous</h3>
+
         <p>
+
           La mêlée générale te permet de participer à des combats
+
           contre les autres joueurs présents dans l'univers PvP.
+
           Reste attentif aux mouvements de tes adversaires et
+
           apprends à réagir aux différentes situations. Chaque
+
           affrontement est une occasion de mettre tes réflexes
+
           à l'épreuve. Entraîne-toi, trouve ton rythme et donne
+
           le meilleur de toi-même pendant les combats.
+
         </p>
+
       </div>
+
     </section>
+
+
 
     <!-- INTERFACE PVP -->
+
     <section class="pvp-section">
+
       <h2>Découvre l'interface PvP</h2>
 
+
+
       <p class="section-intro">
+
         Voici un aperçu de l'interface liée à l'univers PvP.
+
         Elle te permet de retrouver les éléments de cet univers
+
         directement en jeu.
+
       </p>
 
+
+
       <img class="pvp-image-wide"
+
            src="assets/pvp_interface.png"
-           alt="Interface PvP de Curvexio">
+
+           alt="Interface PvP de AXOR">
+
+
 
       <div class="pvp-highlight">
+
         <h3>Retrouve les informations du PvP</h3>
+
         <p>
+
           Cette interface fait partie de l'expérience PvP proposée
-          sur Curvexio. Elle accompagne les joueurs dans leur
+
+          sur AXOR. Elle accompagne les joueurs dans leur
+
           découverte de cet univers. Prends le temps de repérer
+
           les différents éléments visibles sur ton écran et
+
           familiarise-toi avec leur présentation avant de
+
           poursuivre tes affrontements.
+
         </p>
+
       </div>
+
     </section>
+
+
 
     <!-- ARÈNES -->
+
     <section class="pvp-section">
+
       <h2>Les quatre arènes de duel</h2>
 
+
+
       <p class="section-intro">
+
         Tu préfères affronter un joueur en particulier ?
+
         Défie-le et retrouve-le dans l'une des quatre arènes
+
         prévues pour les duels.
+
       </p>
+
+
 
       <div class="pvp-grid">
 
+
+
         <article class="pvp-card">
+
           <span class="pvp-number">ARÈNE 01</span>
+
           <h3>Première arène</h3>
+
           <p class="arena-description">
+
             Cette première arène fait partie des quatre espaces
-            consacrés aux duels sur Curvexio. Elle permet à deux
+
+            consacrés aux duels sur AXOR. Elle permet à deux
+
             joueurs de se retrouver pour un affrontement.
+
             Prépare ton kit avant de commencer le combat.
+
             Observe ton adversaire et essaie de prendre l'avantage.
+
             À toi de montrer tes compétences dans cette arène.
+
           </p>
+
         </article>
 
+
+
         <article class="pvp-card">
+
           <span class="pvp-number">ARÈNE 02</span>
+
           <h3>Deuxième arène</h3>
+
           <p class="arena-description">
+
             La deuxième arène offre un autre espace pour organiser
+
             un duel entre joueurs. Elle complète les possibilités
+
             de combat disponibles dans l'univers PvP.
+
             Retrouve ton adversaire et prépare-toi à l'affrontement.
+
             Choisis ton équipement et reste concentré.
+
             Chaque duel est une nouvelle occasion de progresser.
+
           </p>
+
         </article>
 
+
+
         <article class="pvp-card">
+
           <span class="pvp-number">ARÈNE 03</span>
+
           <h3>Troisième arène</h3>
+
           <p class="arena-description">
+
             Cette troisième arène accueille elle aussi les duels
+
             entre joueurs. Elle fait partie des quatre espaces
+
             mis à disposition dans l'univers PvP.
+
             Tu peux y affronter un adversaire et tester tes réflexes.
+
             Prépare ton kit et adapte-toi au déroulement du combat.
+
             Relève le défi et défends tes chances jusqu'au bout.
+
           </p>
+
         </article>
 
+
+
         <article class="pvp-card">
+
           <span class="pvp-number">ARÈNE 04</span>
+
           <h3>Quatrième arène</h3>
+
           <p class="arena-description">
+
             La quatrième arène complète les espaces disponibles
+
             pour les affrontements en duel. Elle te permet de
+
             retrouver un autre joueur pour un combat.
+
             Prépare-toi avant de rejoindre ton adversaire.
+
             Mets en pratique les techniques que tu as apprises.
+
             Profite de ce nouvel espace pour relever un défi.
+
           </p>
+
         </article>
+
+
 
       </div>
+
     </section>
+
+
 
     <!-- KITS -->
+
     <section class="pvp-section">
+
       <h2>Choisis ton kit de combat</h2>
 
+
+
       <p class="section-intro">
+
         Trois kits sont disponibles dans l'univers PvP :
+
         Guerrier, Archer et Colosse. Découvre leur interface
+
         et les différentes possibilités proposées.
+
       </p>
+
+
 
       <img class="pvp-image-wide"
+
            src="assets/diffrent_kit_interface.png"
+
            alt="Interface de sélection des différents kits PvP">
 
+
+
       <div class="pvp-grid">
 
+
+
         <article class="pvp-card">
+
           <img class="pvp-image"
+
                src="assets/kit_guerrier.png"
-               alt="Kit Guerrier de Curvexio">
+
+               alt="Kit Guerrier de AXOR">
+
+
 
           <span class="pvp-number">KIT 01</span>
+
           <h3>Guerrier</h3>
 
+
+
           <p>
+
             Le kit Guerrier est l'un des trois choix disponibles
+
             dans l'univers PvP. Sélectionne-le pour rejoindre
+
             les affrontements avec cet équipement.
+
             Prends le temps de découvrir les objets qui le composent.
+
             Familiarise-toi avec ce kit et apprends à l'utiliser
+
             au fil de tes combats.
+
           </p>
+
         </article>
 
+
+
         <article class="pvp-card">
+
           <img class="pvp-image"
+
                src="assets/kit_archer.png"
-               alt="Kit Archer de Curvexio">
+
+               alt="Kit Archer de AXOR">
+
+
 
           <span class="pvp-number">KIT 02</span>
+
           <h3>Archer</h3>
 
+
+
           <p>
+
             Le kit Archer constitue le deuxième choix proposé
+
             aux joueurs dans l'univers PvP. Il te permet de
+
             découvrir une autre configuration d'équipement.
+
             Observe les objets disponibles dans ce kit.
+
             Apprends à les utiliser et trouve ta façon de jouer.
+
           </p>
+
         </article>
+
+
 
         <article class="pvp-card">
+
           <img class="pvp-image"
+
                src="assets/kit_colose.png"
-               alt="Kit Colosse de Curvexio">
+
+               alt="Kit Colosse de AXOR">
+
+
 
           <span class="pvp-number">KIT 03</span>
+
           <h3>Colosse</h3>
 
+
+
           <p>
+
             Le kit Colosse complète les trois choix disponibles
+
             dans l'univers PvP. Découvre son équipement et
+
             familiarise-toi avec les objets qui le composent.
+
             Essaie ce kit lors de tes affrontements.
+
             Tu pourras ainsi découvrir les différentes possibilités
-            de combat proposées sur Curvexio.
+
+            de combat proposées sur AXOR.
+
           </p>
+
         </article>
 
+
+
       </div>
+
     </section>
 
+
+
     <!-- RÈGLES -->
+
     <section class="pvp-section">
+
       <h2>À savoir avant de combattre</h2>
+
+
 
       <div class="pvp-grid">
 
-        <article class="pvp-card">
-          <h3>Un espace de préparation protégé</h3>
-          <p>
-            Le lobby PvP est protégé pour te permettre de te préparer
-            avant les affrontements. Tu peux y retrouver les autres
-            joueurs sans être au milieu des combats. Profite de cet
-            espace pour prendre tes repères et découvrir l'univers.
-            Lorsque tu es prêt, tu peux rejoindre les activités PvP.
-          </p>
-        </article>
+
 
         <article class="pvp-card">
-          <h3>Ton inventaire est conservé</h3>
+
+          <h3>Un espace de préparation protégé</h3>
+
           <p>
-            Une défaite en PvP ne te fait pas perdre les objets
-            de ton inventaire. Tu peux donc participer aux combats
-            sans craindre de perdre tes affaires à la suite d'une
-            défaite. Cette règle te permet de te concentrer sur
-            ton affrontement et de profiter de l'expérience PvP.
+
+            Le lobby PvP est protégé pour te permettre de te préparer
+
+            avant les affrontements. Tu peux y retrouver les autres
+
+            joueurs sans être au milieu des combats. Profite de cet
+
+            espace pour prendre tes repères et découvrir l'univers.
+
+            Lorsque tu es prêt, tu peux rejoindre les activités PvP.
+
           </p>
+
         </article>
+
+
+
+        <article class="pvp-card">
+
+          <h3>Ton inventaire est conservé</h3>
+
+          <p>
+
+            Une défaite en PvP ne te fait pas perdre les objets
+
+            de ton inventaire. Tu peux donc participer aux combats
+
+            sans craindre de perdre tes affaires à la suite d'une
+
+            défaite. Cette règle te permet de te concentrer sur
+
+            ton affrontement et de profiter de l'expérience PvP.
+
+          </p>
+
+        </article>
+
+
 
       </div>
+
+
 
       <div class="pvp-highlight">
+
         <h3>Prêt à relever le défi ?</h3>
+
         <p>
+
           Rejoins le monde PvP, retrouve les autres joueurs,
+
           découvre les trois kits et essaie les différentes arènes.
+
           Que tu choisisses la mêlée générale ou un duel,
+
           prépare-toi à mettre tes compétences à l'épreuve.
+
         </p>
+
       </div>
+
     </section>
 
+
+
     <!-- COMMANDES -->
+
     <section class="pvp-section">
+
       <h2>Les commandes du PvP</h2>
 
+
+
       <p class="section-intro">
+
         Utilise ces commandes pour rejoindre le PvP
+
         ou défier directement un autre joueur.
+
       </p>
+
+
 
       <div class="pvp-commands">
 
-        <div class="pvp-command">
-          <code>/pvp</code>
-          <span>Accéder au PvP</span>
-        </div>
+
 
         <div class="pvp-command">
-          <code>/duel &lt;joueur&gt;</code>
-          <span>Défier un joueur</span>
+
+          <code>/pvp</code>
+
+          <span>Accéder au PvP</span>
+
         </div>
+
+
+
+        <div class="pvp-command">
+
+          <code>/duel &lt;joueur&gt;</code>
+
+          <span>Défier un joueur</span>
+
+        </div>
+
+
 
       </div>
+
     </section>
+
+
 
     <a href="index.html" class="back-button">Retour à l'accueil</a>
 
+
+
   </div>
+
 </main>
 
+
+
 <footer class="footer">
+
   <a href="index.html" class="footer-brand">
-    CURVEXIO <sup>BY AXEL</sup>
+
+    AXOR <sup>BY AXEL</sup>
+
   </a>
+
   <p>L'aventure prend de la hauteur.</p>
-  <p>© 2026 Curvexio — Tous droits réservés.</p>
+
+  <p>© 2026 AXOR — Tous droits réservés.</p>
+
 </footer>
 
+
+
 </body>
+
 </html>
