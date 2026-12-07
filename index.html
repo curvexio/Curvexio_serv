@@ -29,23 +29,34 @@
       align-items: center;
     }
 
-    .hero-content {
+    .hero .hero-content {
       width: min(100% - 40px, 1200px);
       margin: 0 auto;
       padding: 70px 0;
-      text-align: left;
+      text-align: left !important;
       transform: translateX(-100px);
     }
 
-    .hero-content > p:not(.eyebrow) {
+    /* Force l'alignement à gauche de tous les textes */
+    .hero .hero-content .eyebrow,
+    .hero .hero-content h1,
+    .hero .hero-content h2,
+    .hero .hero-content > p:not(.eyebrow) {
+      text-align: left !important;
+      margin-left: 0;
+      margin-right: 0;
+    }
+
+    .hero .hero-content > p:not(.eyebrow) {
       max-width: 560px;
       line-height: 1.8;
     }
 
-    .hero-content .main-button {
+    .hero .hero-content .main-button {
       display: inline-flex;
       align-items: center;
       justify-content: center;
+      text-align: center;
       margin: 12px 10px 0 0;
     }
 
@@ -148,19 +159,28 @@
         min-height: 85vh;
       }
 
-      .hero-content {
+      .hero .hero-content {
         width: min(100% - 32px, 600px);
         padding: 55px 0;
-        text-align: center;
+        text-align: center !important;
         transform: none;
       }
 
-      .hero-content > p:not(.eyebrow) {
+      /* Sur mobile, le contenu reste centré */
+      .hero .hero-content .eyebrow,
+      .hero .hero-content h1,
+      .hero .hero-content h2,
+      .hero .hero-content > p:not(.eyebrow) {
+        text-align: center !important;
         margin-left: auto;
         margin-right: auto;
       }
 
-      .hero-content .main-button {
+      .hero .hero-content > p:not(.eyebrow) {
+        max-width: 560px;
+      }
+
+      .hero .hero-content .main-button {
         margin: 8px 5px;
       }
 
