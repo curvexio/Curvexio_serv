@@ -3,15 +3,23 @@
 <html lang="fr">
 <head>
   <meta property="og:type" content="website">
-<meta property="og:title" content="AXOR — L'aventure prend de la hauteur">
-<meta property="og:description" content="Découvre AXOR, un serveur Minecraft français : exploration, PvP, construction et mini-jeux.">
-<meta property="og:image" content="https://curvexio-servmc.duckdns.org/assets/logo-curvexio.png">
-<meta property="og:url" content="https://curvexio-servmc.duckdns.org/">
+  <meta property="og:title" content="AXOR — L'aventure prend de la hauteur">
+  <meta property="og:description" content="Découvre AXOR, un serveur Minecraft français : exploration, PvP, construction et mini-jeux.">
+  <meta property="og:image" content="https://curvexio-servmc.duckdns.org/assets/logo-curvexio.png">
+  <meta property="og:url" content="https://curvexio-servmc.duckdns.org/">
+
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
   <title>AXOR — L'aventure prend de la hauteur</title>
+
   <link rel="stylesheet" href="style.css">
   <link rel="icon" type="image/x-icon" href="assets/favicon.ico">
+
+  <!-- Application installable AXOR -->
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#0a112b">
+
   <script src="script.js" defer></script>
 
   <!-- Présentation et fond adaptatif de la page d'accueil -->
@@ -511,6 +519,16 @@
   >
 
 </footer>
+
+<!-- Activation de l'application installable AXOR -->
+<script>
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", () => {
+    navigator.serviceWorker.register("/service-worker.js")
+      .catch(error => console.error("Erreur AXOR :", error));
+  });
+}
+</script>
 
 </body>
 </html>
