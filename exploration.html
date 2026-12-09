@@ -1,10 +1,9 @@
-
 <!DOCTYPE html>
 <html lang="fr">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Exploration — AXOR</title>
+  <title>Nos univers — AXOR</title>
   <link rel="stylesheet" href="style.css">
   <link rel="icon" type="image/x-icon" href="assets/favicon.ico">
 
@@ -43,32 +42,119 @@
       margin: 0 auto;
     }
 
-    .detail-content > h2 {
-      text-align: center;
-      margin-bottom: 25px;
-    }
-
-    .detail-content > p {
+    .intro {
       max-width: 850px;
-      margin: 0 auto 20px;
-      line-height: 1.85;
+      margin: 0 auto;
       text-align: center;
     }
 
-    .gallery {
-      margin-top: 45px;
-      display: grid;
-      grid-template-columns: minmax(0, 1fr);
-      justify-items: center;
+    .intro h2 {
+      margin-bottom: 20px;
     }
 
-    .gallery img {
+    .intro p {
+      color: var(--muted);
+      line-height: 1.85;
+    }
+
+    .universe-card {
+      margin-top: 55px;
+      text-align: left;
+      overflow: hidden;
+      border-radius: 20px;
+      background: #0a1120;
+      border: 1px solid rgba(217, 173, 91, 0.18);
+    }
+
+    .universe-card > img {
       width: 100%;
-      max-width: 900px;
-      max-height: 520px;
+      height: 380px;
       object-fit: cover;
       display: block;
-      border-radius: 12px;
+    }
+
+    .universe-content {
+      padding: 30px;
+    }
+
+    .universe-content .eyebrow {
+      margin-bottom: 10px;
+    }
+
+    .universe-content h2 {
+      text-align: left;
+      margin-bottom: 14px;
+    }
+
+    .universe-content > p {
+      color: var(--muted);
+      line-height: 1.85;
+      margin-bottom: 20px;
+    }
+
+    .universe-content > p code {
+      color: var(--gold-light);
+      font-family: inherit;
+      font-weight: 700;
+    }
+
+    .universe-content h3 {
+      margin: 22px 0 12px;
+      font-size: 1rem;
+      color: var(--gold-light);
+    }
+
+    .universe-content ul {
+      list-style: none;
+      display: grid;
+      gap: 10px;
+      margin: 0;
+      padding: 0;
+    }
+
+    .universe-content li {
+      color: var(--muted);
+      font-size: 0.92rem;
+      line-height: 1.7;
+      padding-left: 22px;
+      position: relative;
+    }
+
+    .universe-content li::before {
+      content: "◆";
+      position: absolute;
+      left: 0;
+      color: var(--gold);
+      font-size: 0.7rem;
+      line-height: 1.7;
+    }
+
+    .universe-content li strong {
+      color: var(--white);
+    }
+
+    .universe-content .card-button {
+      margin-top: 24px;
+    }
+
+    .join-section {
+      margin-top: 70px;
+      text-align: center;
+      padding: 40px 24px;
+      border: 1px solid rgba(217, 173, 91, 0.25);
+      border-radius: 18px;
+      background: rgba(16, 26, 45, 0.85);
+    }
+
+    .join-section h2 {
+      margin-bottom: 12px;
+    }
+
+    .join-section p {
+      color: var(--muted);
+      max-width: 650px;
+      margin: 0 auto 25px;
+      line-height: 1.85;
     }
 
     .back-button {
@@ -85,8 +171,12 @@
         padding: 50px 20px;
       }
 
-      .gallery img {
-        max-height: 380px;
+      .universe-card > img {
+        height: 240px;
+      }
+
+      .universe-content {
+        padding: 22px;
       }
     }
   </style>
@@ -112,33 +202,204 @@
 
 <section class="detail-hero">
   <div>
-    <p class="eyebrow">02 — PARS À L'AVENTURE</p>
-    <h1>Exploration</h1>
-    <p>De nouveaux horizons t'attendent.</p>
+    <p class="eyebrow">02 — NOS UNIVERS</p>
+    <h1>Nos univers</h1>
+    <p>Trois univers, trois façons de jouer.</p>
   </div>
 </section>
 
 <main class="section">
   <div class="detail-content">
 
-    <h2>Un monde à parcourir</h2>
-
-    <p>
-      L'exploration est une invitation à partir à l'aventure,
-      à découvrir des paysages variés et à parcourir le monde
-      d'AXOR.
-    </p>
-
-    <p>
-      Avance à ton rythme, observe ton environnement et pars
-      à la recherche de lieux intéressants. Chaque excursion
-      peut devenir une nouvelle aventure à partager avec
-      les autres joueurs.
-    </p>
-
-    <div class="gallery">
-      <img src="assets/exploration.png" alt="Univers Exploration">
+    <div class="intro">
+      <h2>Trois univers, trois façons de jouer</h2>
+      <p>
+        Sur AXOR, tu choisis ton aventure : explorer un grand monde de survie,
+        construire sans limites en créatif, ou te mesurer aux autres en PvP.
+        Chaque monde a son propre inventaire : rien ne passe de l'un à l'autre.
+      </p>
     </div>
+
+    <!-- 1. Survie -->
+    <article class="universe-card" id="survie">
+      <!-- Remplacer par une vraie capture d'écran du serveur -->
+      <img src="assets/exploration.png" alt="Monde Survie d'AXOR">
+      <div class="universe-content">
+        <p class="eyebrow">01 — SURVIE</p>
+        <h2>Survie — Explore, construis, survis</h2>
+        <p>
+          Pars explorer un vaste monde de survie de 8 000 × 8 000 blocs.
+          Récolte tes ressources, construis ta base, découvre des lieux
+          mystérieux et pars à l'aventure dans le Nether et l'End.
+          C'est le monde principal d'AXOR : on y vit sa survie, on y
+          construit sa base et on y part à l'aventure entre amis.
+        </p>
+
+        <p>
+          On y accède par le portail d'Astréa, au nord de l'île, ou avec
+          <code>/survie</code>. La première fois, le portail t'envoie dans
+          un endroit sûr choisi au hasard. Les fois suivantes, il te ramène
+          là où tu étais. Après une mort, tu réapparais à ton lit, sinon
+          au spawn de survie. Si tu te reconnectes dans les 12 heures,
+          tu reprends là où tu étais.
+        </p>
+
+        <p>
+          Le monde cache aussi six structures propres à AXOR : le moulin
+          flamand, un fragment d'Astréa — un îlot flottant, très rare —,
+          la tour de guet en ruine, l'observatoire abandonné, l'estaminet,
+          avec son jeu de fléchettes qui marche, et le cratère de météorite.
+          Elles n'apparaissent que dans les zones jamais explorées : pour
+          en trouver, éloigne-toi des endroits déjà visités.
+        </p>
+
+        <p>
+          Une fois ta base trouvée, protège-la : une zone protégée de 5 à
+          32 blocs de côté, une par joueur, loin du spawn. Personne d'autre
+          n'y casse, n'y pose ni n'y utilise rien. Mets-toi au centre de ta
+          base et tape <code>/zone creer [côté]</code>. Tu peux aussi définir
+          jusqu'à 3 maisons avec <code>/sethome</code>, et te déplacer avec
+          <code>/home</code>, <code>/warp</code>, <code>/spawn</code>,
+          <code>/rtp</code> ou <code>/back</code>.
+        </p>
+
+        <p>
+          Garde aussi l'œil ouvert pour la créature rare, le Voyageur
+          d'Astréa : il apparaît parfois de jour, près d'un joueur actif,
+          reste 10 minutes et s'enfuit quand on approche. Un coup ou un
+          clic droit tout près de lui, à pied, permet de l'attraper.
+          Il rapporte 400 Azur, plus 600 Azur la première fois, et le
+          titre « Attrape-lune ».
+        </p>
+
+        <h3>À mettre en avant</h3>
+        <ul>
+          <li>Un monde de <strong>8 000 × 8 000 blocs</strong>.</li>
+          <li>Le <strong>Nether</strong> et l'<strong>End</strong>.</li>
+          <li><strong>Six structures uniques</strong> à découvrir : moulin flamand, fragment d'Astréa, tour de guet en ruine, observatoire abandonné, estaminet et cratère de météorite.</li>
+          <li>Des <strong>zones à protéger</strong> et des <strong>maisons à définir</strong>.</li>
+          <li>Une <strong>créature rare</strong> à trouver et à attraper.</li>
+        </ul>
+      </div>
+    </article>
+
+    <!-- 2. Créatif -->
+    <article class="universe-card" id="creatif">
+      <!-- Remplacer par une vraie capture d'écran du serveur -->
+      <img src="assets/construction-communaute.png" alt="Monde Créatif d'AXOR">
+      <div class="universe-content">
+        <p class="eyebrow">02 — CRÉATIF</p>
+        <h2>Créatif — Imagine sans limites</h2>
+        <p>
+          Laisse libre cours à ton imagination dans un monde entièrement
+          dédié à la construction. Construis tes projets, teste tes idées
+          et crée avec tes amis sur tes propres parcelles.
+          C'est l'endroit idéal pour essayer un bâtiment, préparer une
+          construction, ou juste construire pour le plaisir, sans
+          avoir à récolter des ressources ni à te soucier des monstres.
+        </p>
+
+        <p>
+          Le monde créatif est un monde plat, toujours de jour, sans
+          monstres, en mode Créatif. Pour y aller, tape
+          <code>/creatif</code>, puis <code>/creatif reclamer</code>
+          pour réserver ta parcelle. Chaque joueur peut avoir
+          2 parcelles de 40 × 40 blocs.
+        </p>
+
+        <p>
+          Tu peux construire avec un ami sur ta parcelle :
+          <code>/creatif confiance &lt;ami&gt;</code> lui permet de
+          construire avec toi. L'eau, la lave, le feu et les pistons
+          s'arrêtent au bord de ta parcelle : pas de risque d'abîmer
+          celle du voisin.
+        </p>
+
+        <p>
+          Entraîne-toi sur ta parcelle avant de construire en survie :
+          les deux mondes ont des inventaires séparés, et rien du
+          créatif ne peut passer en survie. Tu peux donc tester une
+          idée en grand, puis la refaire pour de vrai dans ton monde
+          de survie.
+        </p>
+
+        <h3>À mettre en avant</h3>
+        <ul>
+          <li>Un monde <strong>plat, toujours de jour</strong>.</li>
+          <li><strong>Aucun monstre</strong>.</li>
+          <li><strong>Deux parcelles de 40 × 40 blocs</strong> par joueur.</li>
+          <li>La possibilité de <strong>construire avec un ami</strong> sur ta parcelle.</li>
+          <li>Des <strong>inventaires séparés</strong> du monde Survie.</li>
+        </ul>
+
+        <a href="construction.html" class="card-button">Découvrir la construction</a>
+      </div>
+    </article>
+
+    <!-- 3. PvP -->
+    <article class="universe-card" id="pvp">
+      <!-- Remplacer par une vraie capture d'écran du serveur -->
+      <img src="assets/pvp.png" alt="Monde PvP d'AXOR">
+      <div class="universe-content">
+        <p class="eyebrow">03 — PVP</p>
+        <h2>PvP — Affronte les autres joueurs</h2>
+        <p>
+          Entre dans l'arène et mesure-toi aux autres joueurs !
+          Entraîne-toi, maîtrise les différents kits et participe
+          à des combats en mêlée générale ou en duel.
+          C'est l'univers dédié à ceux qui aiment se mesurer aux
+          autres, que tu sois débutant ou joueur expérimenté.
+        </p>
+
+        <p>
+          Tout commence dans un lobby protégé, où tu peux te préparer
+          avant de rejoindre les combats, et retrouver les autres
+          joueurs. Pour y aller, tape <code>/pvp</code>. De là, tu
+          peux entrer dans la mêlée générale, un combat libre ouvert
+          à tous, ou défier un joueur en duel dans l'une des quatre
+          arènes prévues pour ça.
+        </p>
+
+        <p>
+          Trois kits sont disponibles : <strong>Guerrier</strong>,
+          <strong>Archer</strong> et <strong>Colosse</strong>.
+          Tape <code>/pvp kits</code> pour les voir avant de choisir.
+          Pour défier quelqu'un, tape <code>/duel &lt;joueur&gt;</code>.
+          Un duel ne rapporte rien contre un ami, ni contre le même
+          adversaire dans les 10 minutes : varie les adversaires.
+        </p>
+
+        <p>
+          En PvP, tu ne perds rien en mourant : tu reviens au lobby,
+          et ton inventaire de survie reste à l'abri. C'est donc le
+          bon endroit pour t'entraîner sans risque. Tu peux aussi
+          suivre tes résultats avec <code>/pvp stats [joueur]</code>
+          et les classements PvP.
+        </p>
+
+        <h3>À mettre en avant</h3>
+        <ul>
+          <li>Un <strong>lobby protégé</strong>.</li>
+          <li>Une <strong>arène de mêlée générale</strong>.</li>
+          <li><strong>Quatre arènes de duel</strong>.</li>
+          <li><strong>Trois kits</strong> : Guerrier, Archer et Colosse.</li>
+          <li><strong>Aucune perte d'équipement</strong> à la mort.</li>
+          <li>Des <strong>statistiques PvP</strong> et des <strong>duels</strong> entre joueurs.</li>
+        </ul>
+
+        <a href="pvp.html" class="card-button">Découvrir le PvP</a>
+      </div>
+    </article>
+
+    <!-- Rejoindre -->
+    <section class="join-section">
+      <h2>Prêt à rejoindre AXOR ?</h2>
+      <p>
+        Choisis ton univers, et retrouve la communauté sur le serveur.
+        L'aventure prend de la hauteur.
+      </p>
+      <a href="index.html#serveur" class="main-button">Rejoindre AXOR</a>
+    </section>
 
     <a href="index.html" class="back-button">Retour à l'accueil</a>
 
