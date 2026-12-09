@@ -1,4 +1,3 @@
-
 @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap');
 
 :root {
@@ -482,4 +481,24 @@ a {
     width: 100%;
     max-width: 280px;
   }
+}
+
+/* LIEN RETOUR SERVEURS-MINECRAFT.ORG */
+
+.directory-link {
+  margin-top: 15px;
+  font-size: 13px;
+  text-align: center;
+  color: var(--muted);
+}
+
+.directory-link a {
+  color: var(--gold);
+  text-decoration: underline;
+  font-weight: 700;
+  transition: color 0.25s;
+}
+
+.directory-link a:hover {
+  color: var(--gold-light);
 }
