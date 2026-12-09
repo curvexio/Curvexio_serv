@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="fr">
 <head>
@@ -43,16 +42,58 @@
       margin: 0 auto;
     }
 
-    .detail-content > h2 {
+    .detail-section {
+      margin-top: 65px;
       text-align: center;
-      margin-bottom: 25px;
     }
 
-    .detail-content > p {
+    .detail-section:first-child {
+      margin-top: 0;
+    }
+
+    .detail-section .eyebrow {
+      margin-bottom: 10px;
+    }
+
+    .detail-section > h2 {
+      margin-bottom: 20px;
+    }
+
+    .detail-section > p {
       max-width: 850px;
-      margin: 0 auto 20px;
+      margin: 0 auto 16px;
       line-height: 1.85;
       text-align: center;
+      color: var(--muted);
+    }
+
+    .detail-section ul {
+      max-width: 850px;
+      margin: 25px auto 0;
+      list-style: none;
+      display: grid;
+      gap: 12px;
+      text-align: left;
+    }
+
+    .detail-section li {
+      background: rgba(16, 26, 45, 0.85);
+      border: 1px solid rgba(217, 173, 91, 0.18);
+      border-radius: 12px;
+      padding: 14px 16px;
+      color: var(--muted);
+      font-size: 0.92rem;
+      line-height: 1.7;
+    }
+
+    .detail-section li strong {
+      color: var(--white);
+    }
+
+    .detail-section li code {
+      color: var(--gold-light);
+      font-family: inherit;
+      font-weight: 700;
     }
 
     .gallery {
@@ -68,6 +109,19 @@
       object-fit: cover;
       display: block;
       border-radius: 12px;
+    }
+
+    .page-buttons {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 15px;
+      margin-top: 45px;
+    }
+
+    .page-buttons .back-button {
+      margin: 0;
     }
 
     .back-button {
@@ -103,6 +157,10 @@
         height: auto;
         max-height: 260px;
       }
+
+      .page-buttons {
+        flex-direction: column;
+      }
     }
   </style>
 </head>
@@ -136,32 +194,133 @@
 <main class="section">
   <div class="detail-content">
 
-    <h2>Bienvenue à Astréa</h2>
+    <!-- 1. Bienvenue sur Astréa -->
+    <section class="detail-section" id="bienvenue">
+      <p class="eyebrow">01 — BIENVENUE</p>
+      <h2>Bienvenue sur Astréa</h2>
 
-    <p>
-      Astréa est le point de départ de ton aventure sur AXOR.
-      C'est un espace pensé pour accueillir les joueurs, leur
-      permettre de se retrouver et de découvrir les différentes
-      possibilités proposées par le serveur.
-    </p>
+      <p>
+        Tout commence sur <strong>Astréa</strong>, une île flottante suspendue
+        dans le ciel, au-dessus du monde de survie. C'est le point d'accueil
+        d'AXOR : tu la visites à pied, tu découvres ses lieux, ses secrets
+        et ses mini-jeux, puis tu franchis le portail pour partir à l'aventure.
+      </p>
 
-    <p>
-      Prends le temps de parcourir le lobby, découvre ses différents
-      espaces et prépare-toi à partir vers les autres univers.
-      Astréa est aussi un lieu de rencontre où tu peux échanger
-      avec les autres membres de la communauté.
-    </p>
+      <p>
+        L'île est protégée : on ne peut rien y casser ni rien y construire,
+        et il y fait toujours jour, sans pluie et sans monstres.
+        Une balustrade et un sauvetage t'empêchent de tomber.
+        Prends le temps de la parcourir, de te retrouver avec les autres
+        joueurs et de préparer ton départ vers les autres univers.
+      </p>
 
-    <div class="gallery">
-      <img src="assets/astrea-lobby.png" alt="Astréa">
-      <img src="assets/astrea-vue-generale.png" alt="Astréa">
-      <img src="assets/astrea-portail.png" alt="Astréa">
-      <img src="assets/astrea-architecture.png" alt="Astréa">
-      <img src="assets/astrea-zone-rencontre.png" alt="Astréa">
-      <img src="assets/astrea-marché.png" alt="Astréa">
-    </div>
+      <div class="gallery">
+        <img src="assets/astrea-lobby.png" alt="Astréa">
+        <img src="assets/astrea-vue-generale.png" alt="Astréa">
+        <img src="assets/astrea-portail.png" alt="Astréa">
+        <img src="assets/astrea-architecture.png" alt="Astréa">
+        <img src="assets/astrea-zone-rencontre.png" alt="Astréa">
+        <img src="assets/astrea-marché.png" alt="Astréa">
+      </div>
+    </section>
 
-    <a href="index.html" class="back-button">Retour à l'accueil</a>
+    <!-- 2. Les lieux à découvrir -->
+    <section class="detail-section" id="lieux">
+      <p class="eyebrow">02 — À DÉCOUVRIR</p>
+      <h2>Les lieux à découvrir</h2>
+
+      <p>
+        Astréa se visite à pied. Lis les panneaux : chaque lieu de l'île
+        a le sien.
+      </p>
+
+      <ul>
+        <li><strong>Grand-Place</strong> — le cœur de l'île, avec son pavillon sur la Grand-Place.</li>
+        <li><strong>Beffroi</strong> — sa cloche sonne les vraies heures, à l'heure de Paris.</li>
+        <li><strong>Maison d'Accueil</strong> — pour prendre tes repères à ton arrivée sur l'île.</li>
+        <li><strong>Halle</strong> — un lieu de passage et de rencontre sur Astréa.</li>
+        <li><strong>Rue des Guildes</strong> — on y trouve notamment la Maison du Parcours.</li>
+        <li><strong>Jardins</strong> — un coin plus calme pour flâner sur l'île.</li>
+        <li><strong>Observatoire</strong> — regarde de près sa lunette… un clic droit au bon endroit ouvre un passage secret.</li>
+        <li><strong>Belvédère</strong> — une vue large sur toute l'île.</li>
+      </ul>
+    </section>
+
+    <!-- 3. Le Cœur d'Astréa -->
+    <section class="detail-section" id="coeur">
+      <p class="eyebrow">03 — SOUS L'ÎLE</p>
+      <h2>Le Cœur d'Astréa</h2>
+
+      <p>
+        L'île est creuse. Sous la rue des Guildes s'ouvre le
+        <strong>Cœur d'Astréa</strong>, une immense grotte luxuriante.
+        On y accède par le porche au coin sud-est de la Grand-Place,
+        tout à pied.
+      </p>
+
+      <p>
+        Au fond de la doline, la grotte s'ouvre sur le ciel.
+        Chaque grotte a son ambiance, et il y a de quoi explorer
+        longtemps sous tes pieds.
+      </p>
+
+      <ul>
+        <li><strong>Lac à stalactites</strong> — un lac souterrain, sous la lumière qui tombe de la doline.</li>
+        <li><strong>Grotte aux champignons géants</strong> — une grotte peuplée de champignons immenses.</li>
+        <li><strong>Géode d'améthyste</strong> — une géode violette, cachée sous l'île.</li>
+        <li><strong>Grotte gelée</strong> — une grotte froide, bien différente des autres.</li>
+      </ul>
+
+      <p>
+        Perdu sous l'île ? <code>/sortie</code> te remonte à la surface.
+      </p>
+
+      <div class="page-buttons">
+        <a href="grotte.html" class="back-button">Découvrir la grotte</a>
+      </div>
+    </section>
+
+    <!-- 4. Les quêtes et secrets -->
+    <section class="detail-section" id="quetes">
+      <p class="eyebrow">04 — QUÊTES ET SECRETS</p>
+      <h2>Les quêtes et secrets</h2>
+
+      <p>
+        Astréa ne se visite pas seulement : elle se joue aussi.
+        Suis tes quêtes avec <code>/quete</code>, et garde l'œil ouvert,
+        huit éclats de lumière sont cachés sur l'île.
+      </p>
+
+      <ul>
+        <li><strong>Parcours de découverte</strong> — il te fait visiter les lieux importants de l'île et te donne <strong>100 Azur</strong> à la fin. Une énigme t'attend à la Maison du Parcours, rue des Guildes…</li>
+        <li><strong>Le Passage des Lueurs</strong> — une quête d'Astréa, à découvrir en explorant l'île.</li>
+        <li><strong>Le Maître des Jeux</strong> — réussir les quatre jeux d'Astréa.</li>
+        <li><strong>Éclats de lumière</strong> — huit éclats cachés sur l'île, une quête à part entière.</li>
+      </ul>
+    </section>
+
+    <!-- 5. Partir à l'aventure -->
+    <section class="detail-section" id="aventure">
+      <p class="eyebrow">05 — PARTIR À L'AVENTURE</p>
+      <h2>Partir à l'aventure</h2>
+
+      <p>
+        Au nord de l'île, le portail est le seul passage vers le monde
+        de survie. La première fois, il t'envoie dans un endroit sûr
+        choisi au hasard. Les fois suivantes, il te ramène là où tu étais.
+      </p>
+
+      <p>
+        Pour revenir sur Astréa, utilise le bouton « Retour sur Astréa »
+        de l'inventaire, ou <code>/astrea</code>. Ça marche depuis tous
+        les mondes.
+      </p>
+
+      <div class="page-buttons">
+        <a href="exploration.html" class="back-button">Découvrir les univers</a>
+        <a href="index.html" class="back-button">Retour à l'accueil</a>
+      </div>
+    </section>
 
   </div>
 </main>
