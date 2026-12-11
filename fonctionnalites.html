@@ -129,13 +129,22 @@
       line-height: 1.85;
     }
 
-    .coming-soon {
+    .coming-soon-button {
       display: inline-block;
       margin-top: 10px;
       padding: 12px 24px;
       border-radius: 8px;
       background: rgba(220,180,100,.08);
       border: 1px solid rgba(220,180,100,.35);
+      color: var(--gold-light);
+      font-weight: 700;
+      text-decoration: none;
+      transition: background .2s ease, border-color .2s ease;
+    }
+
+    .coming-soon-button:hover {
+      background: rgba(220,180,100,.16);
+      border-color: rgba(220,180,100,.6);
     }
 
     .page-buttons {
@@ -436,9 +445,7 @@
         La version 0.3.4 prévoit notamment des effets
         spécifiques pour les plats et de nouvelles icônes.
       </p>
-      <div class="coming-soon">
-        <strong>Prochainement sur AXOR !</strong>
-      </div>
+      <a href="mise-a-jour-0-4-0.html" class="coming-soon-button">Prochainement sur AXOR</a>
     </div>
 
     <div class="page-buttons">
