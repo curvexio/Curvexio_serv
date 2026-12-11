@@ -254,7 +254,8 @@ a {
 .server-section {
   background:
     linear-gradient(rgba(8, 13, 26, 0.75), rgba(8, 13, 26, 0.88)),
-    url("assets/banniere-accueil.png") center / cover no-repeat;
+    url("assets/banniere-accueil.png") center / contain no-repeat;
+  background-color: #080d1a;
 }
 
 .server-section > p:not(.eyebrow) {
