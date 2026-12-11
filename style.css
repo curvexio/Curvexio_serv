@@ -393,6 +393,14 @@ a {
   transform: translateY(-3px);
 }
 
+/* Sur mobile, la bannière est trop large : on retire l'image de fond
+   de la section Rejoins-nous pour garder un fond sombre propre. */
+@media (max-width: 768px) {
+  .server-section {
+    background: linear-gradient(rgba(8, 13, 26, 0.75), rgba(8, 13, 26, 0.88));
+  }
+}
+
 /* VERSION MOBILE */
 
 @media (max-width: 750px) {
