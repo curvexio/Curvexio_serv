@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mise à jour 0.4.0 — AXOR</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/x-icon" href="assets/favicon.ico">
+
+  <style>
+    .detail-hero {
+      background:
+        linear-gradient(90deg, rgba(8,13,26,.55), rgba(8,13,26,.75)),
+        url("assets/fond-accueil-aube-1920x1080.png") center / cover no-repeat;
+      min-height: 55vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 70px 24px;
+    }
+
+    .detail-hero > div {
+      width: min(100%, 900px);
+      margin: auto;
+    }
+
+    .detail-hero h1 {
+      line-height: 1.15;
+      margin: 15px 0;
+    }
+
+    .detail-hero p:last-child {
+      line-height: 1.8;
+      max-width: 700px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    .detail-content {
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+
+    .intro-block {
+      max-width: 850px;
+      margin: 0 auto 42px;
+      text-align: center;
+    }
+
+    .intro-block h2 {
+      margin-bottom: 18px;
+    }
+
+    .intro-block p {
+      line-height: 1.9;
+    }
+
+    .feature-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 22px;
+      margin-top: 35px;
+    }
+
+    .feature-card {
+      padding: 27px;
+      border-radius: 14px;
+      background: rgba(255,255,255,.04);
+      border: 1px solid rgba(255,255,255,.10);
+      transition: transform .25s ease, border-color .25s ease, background .25s ease;
+    }
+
+    .feature-card:hover {
+      transform: translateY(-4px);
+      border-color: rgba(220,180,100,.4);
+      background: rgba(255,255,255,.055);
+    }
+
+    .feature-card h3 {
+      margin-top: 0;
+      margin-bottom: 15px;
+    }
+
+    .feature-card p,
+    .feature-card li {
+      line-height: 1.8;
+    }
+
+    .feature-card p:last-child {
+      margin-bottom: 0;
+    }
+
+    .feature-card ul {
+      width: fit-content;
+      margin: 14px auto;
+      padding-left: 21px;
+      text-align: left;
+    }
+
+    .feature-card li {
+      margin-bottom: 7px;
+    }
+
+    .feature-card li:last-child {
+      margin-bottom: 0;
+    }
+
+    .feature-card strong {
+      font-weight: 700;
+    }
+
+    .info-panel {
+      margin-top: 42px;
+      padding: 32px;
+      border-radius: 14px;
+      background: rgba(255,255,255,.04);
+      border: 1px solid rgba(255,255,255,.10);
+      text-align: center;
+    }
+
+    .info-panel h2 {
+      margin-top: 0;
+      margin-bottom: 18px;
+    }
+
+    .info-panel p {
+      line-height: 1.85;
+    }
+
+    .info-panel a {
+      color: var(--gold-light);
+      font-weight: 700;
+    }
+
+    .disclaimer {
+      margin-top: 22px;
+      font-size: .85rem;
+      opacity: .7;
+    }
+
+    .page-buttons {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 15px;
+      margin-top: 45px;
+    }
+
+    .page-buttons a {
+      display: table;
+    }
+
+    @media (max-width: 768px) {
+      .detail-hero {
+        background:
+          linear-gradient(rgba(8,13,26,.55), rgba(8,13,26,.75)),
+          url("assets/fond-accueil-aube-mobile-1080x1920.png") center / cover no-repeat;
+        min-height: 50vh;
+        padding: 55px 20px;
+      }
+
+      .feature-grid {
+        grid-template-columns: 1fr;
+        gap: 18px;
+      }
+
+      .feature-card {
+        padding: 22px;
+      }
+
+      .info-panel {
+        padding: 25px 19px;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .page-buttons {
+        flex-direction: column;
+      }
+
+      .page-buttons a {
+        width: 100%;
+        text-align: center;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .feature-card {
+        transition: none;
+      }
+
+      .feature-card:hover {
+        transform: none;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<header class="header">
+  <a href="index.html" class="brand">
+    <img src="assets/logo-AXOR.png" alt="Logo AXOR">
+    <span class="brand-name">
+      AXOR<sup>BY AXEL</sup>
+      <small>L'aventure prend de la hauteur</small>
+    </span>
+  </a>
+
+  <nav class="navigation">
+    <a href="index.html">Accueil</a>
+    <a href="index.html#univers">Nos univers</a>
+    <a href="index.html#serveur">Le serveur</a>
+  </nav>
+</header>
+
+<section class="detail-hero">
+  <div>
+    <p class="eyebrow">MISE À JOUR — BIENTÔT</p>
+    <h1>La mise à jour 0.4.0</h1>
+    <p>
+      La 0.4.0 est en préparation : voici ce qui est prévu.
+      Certains détails peuvent encore changer d'ici la sortie.
+    </p>
+  </div>
+</section>
+
+<main class="section">
+  <div class="detail-content">
+
+    <div class="intro-block">
+      <h2>Ce qui arrive sur AXOR</h2>
+      <p>
+        Une île plus grande, des dizaines de mini-jeux, de
+        nouvelles quêtes, de nouveaux minerais et plein
+        d'autres nouveautés.
+      </p>
+    </div>
+
+    <div class="feature-grid">
+
+      <article class="feature-card">
+        <h3>🏝️ Astréa, en beaucoup plus grand</h3>
+        <ul>
+          <li>
+            L'île devient <strong>4 fois plus grande</strong>, avec
+            <strong>8 nouveaux quartiers</strong> au style flamand, chacun
+            avec son monument : jardins, cité des astronomes,
+            béguinage, moulins, crique et phare, port et canaux,
+            fête foraine, bois des brumes.
+          </li>
+          <li>
+            Au centre, une immense <strong>tour-parcours en spirale</strong>
+            qui monte au-dessus des nuages, avec ses paliers,
+            son record et sa récompense au sommet.
+          </li>
+          <li>
+            Une <strong>nouvelle grotte</strong> sous l'île, avec
+            <strong>4 parcours</strong> du plus facile au plus dur et de
+            nouvelles salles d'énigmes.
+          </li>
+          <li>
+            Des cascades qui tombent dans le vide, des îlots
+            flottants et des lumières sous l'île.
+          </li>
+        </ul>
+      </article>
+
+      <article class="feature-card">
+        <h3>🎮 Des dizaines de mini-jeux</h3>
+        <ul>
+          <li>
+            <strong>Plus de 20 nouveaux mini-jeux</strong> répartis dans
+            les quartiers : course de bateaux dans les canaux,
+            labyrinthe de haies, chute dans des puits, jeu des
+            couleurs à plusieurs, stand de tir, pêche, jeux
+            d'adresse et de réflexion…
+          </li>
+          <li>
+            Certains jeux s'ouvrent ou se terminent en résolvant
+            une <strong>énigme</strong>.
+          </li>
+          <li>
+            Un <strong>classement</strong> et une <strong>prime</strong> pour la
+            première réussite de chaque jeu.
+          </li>
+        </ul>
+      </article>
+
+      <article class="feature-card">
+        <h3>📜 Quêtes et histoire</h3>
+        <ul>
+          <li>
+            <strong>34 sortes de quêtes</strong> du jour et de la semaine
+            au lieu de 10, qui se répètent beaucoup moins.
+          </li>
+          <li>
+            Une page <strong>Quêtes</strong> dans le menu, un podium
+            chaque semaine, et un « Gel de série » pour protéger
+            ta série de connexions.
+          </li>
+          <li>
+            <strong>« La Chronique des Lueurs »</strong> : une histoire à
+            suivre sur l'île, chapitre par chapitre, avec les
+            habitants d'Astréa.
+          </li>
+        </ul>
+      </article>
+
+      <article class="feature-card">
+        <h3>⚔️ Équipement et minerais</h3>
+        <ul>
+          <li>
+            <strong>5 nouveaux minerais</strong>, dont le
+            <strong>Curvex</strong> et le <strong>Noyau</strong>.
+          </li>
+          <li>
+            L'<strong>armure et l'épée en Curvex</strong> (entre le fer
+            et le diamant, +5 % de vitesse avec l'armure complète).
+          </li>
+          <li>
+            L'<strong>équipement en Noyau</strong>, le plus puissant du
+            serveur, avec des pouvoirs spéciaux.
+          </li>
+          <li>
+            De nouveaux objets à tenir en main gauche.
+          </li>
+        </ul>
+      </article>
+
+      <article class="feature-card">
+        <h3>🍲 Cuisine</h3>
+        <ul>
+          <li>
+            <strong>10 nouveaux plats</strong>, chacun avec son effet,
+            et une page « Cuisine » pour retrouver les recettes.
+          </li>
+        </ul>
+      </article>
+
+      <article class="feature-card">
+        <h3>💰 Économie</h3>
+        <ul>
+          <li>
+            Des <strong>valeurs de référence</strong> pour l'Azur et un
+            <strong>prix minimum</strong> à l'hôtel des ventes, pour une
+            monnaie plus stable.
+          </li>
+        </ul>
+      </article>
+
+      <article class="feature-card">
+        <h3>✨ Cosmétiques et titres</h3>
+        <ul>
+          <li>
+            De <strong>nouveaux titres</strong> à gagner en jouant, de
+            <strong>nouvelles couleurs de pseudo</strong> et
+            <strong>7 traînées</strong>.
+          </li>
+          <li>
+            Le titre <strong>Pionnier / Pionnière</strong>, offert à tous
+            les joueurs connectés au moins une fois avant le
+            18 janvier.
+          </li>
+          <li>
+            Un <strong>album d'autocollants</strong> à collectionner.
+          </li>
+        </ul>
+      </article>
+
+      <article class="feature-card">
+        <h3>🧱 Monde créatif</h3>
+        <ul>
+          <li>
+            Chacun construit <strong>uniquement sur sa parcelle</strong> :
+            plus rien ne déborde chez le voisin.
+          </li>
+          <li>
+            Des <strong>parcelles libres toujours prêtes</strong>.
+          </li>
+        </ul>
+      </article>
+
+      <article class="feature-card">
+        <h3>💬 Chat et confort</h3>
+        <ul>
+          <li>
+            Des <strong>messages automatiques</strong> dans le chat :
+            règles, annonces et astuces.
+          </li>
+          <li>
+            Un menu plus clair, avec de nouvelles icônes, et un
+            message « Nouveautés » à la première connexion.
+          </li>
+          <li>
+            De nombreuses corrections.
+          </li>
+        </ul>
+      </article>
+
+    </div>
+
+    <div class="info-panel">
+      <h2>Pour jouer à la 0.4.0</h2>
+      <p>
+        Pour jouer, il faudra le <strong>mod Curvexio 0.4.0</strong>
+        (Minecraft Java 26.3 avec Fabric) :
+        <a href="https://github.com/curvexio/Curvexio_serv/releases/">github.com/curvexio/Curvexio_serv/releases/</a>
+      </p>
+      <p>
+        Discord : <a href="https://discord.gg/AhS5Zhm4cR">discord.gg/AhS5Zhm4cR</a>
+      </p>
+      <p class="disclaimer">
+        PAS UN SERVEUR MINECRAFT OFFICIEL. NON APPROUVÉ OU
+        ASSOCIÉ À MOJANG OU MICROSOFT.
+      </p>
+    </div>
+
+    <div class="page-buttons">
+      <a href="index.html" class="back-button">Retour à l'accueil</a>
+      <a href="fonctionnalites.html" class="back-button">Voir les fonctionnalités</a>
+    </div>
+
+  </div>
+</main>
+
+<footer class="footer">
+  <a href="index.html" class="footer-brand">
+    AXOR <sup>BY AXEL</sup>
+  </a>
+  <p>L'aventure prend de la hauteur.</p>
+  <p>© 2026 AXOR — Tous droits réservés.</p>
+</footer>
+
+</body>
+</html>
