@@ -502,3 +502,61 @@ a {
 .directory-link a:hover {
   color: var(--gold-light);
 }
+
+/* AGRANDISSEMENT DES IMAGES AU CLIC (sauf accueil) */
+
+body:not(.home) main img {
+  border-radius: 18px;
+  cursor: zoom-in;
+  transition: transform 0.25s;
+}
+
+body:not(.home) main img:hover {
+  transform: scale(1.02);
+}
+
+.image-modal {
+  display: none;
+  position: fixed;
+  z-index: 1000;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.92);
+  justify-content: center;
+  align-items: center;
+  padding: 25px;
+}
+
+.image-modal.active {
+  display: flex;
+}
+
+.image-modal img {
+  max-width: 95%;
+  max-height: 90vh;
+  object-fit: contain;
+  border-radius: 10px;
+  cursor: zoom-out;
+}
+
+.close-modal {
+  position: absolute;
+  top: 20px;
+  right: 30px;
+  color: white;
+  font-size: 45px;
+  font-weight: bold;
+  cursor: pointer;
+  background: none;
+  border: none;
+}
+
+@media (max-width: 600px) {
+  .image-modal {
+    padding: 10px;
+  }
+
+  .image-modal img {
+    max-width: 100%;
+    max-height: 85vh;
+  }
+}
