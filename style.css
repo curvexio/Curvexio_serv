@@ -252,10 +252,34 @@ a {
 /* SECTION REJOINDRE LE SERVEUR */
 
 .server-section {
+  position: relative;
+  background: linear-gradient(rgba(8, 13, 26, 0.75), rgba(8, 13, 26, 0.88));
+  background-color: #080d1a;
+}
+
+/* L'image de fond est dans un calque séparé dont les bords s'estompent
+   (fondu) pour se fondre dans le décor sombre, sans rectangle visible. */
+.server-section::before {
+  content: "";
+  position: absolute;
+  inset: 0;
   background:
     linear-gradient(rgba(8, 13, 26, 0.75), rgba(8, 13, 26, 0.88)),
     url("assets/banniere-accueil.png") center / contain no-repeat;
-  background-color: #080d1a;
+  -webkit-mask-image:
+    linear-gradient(to right, transparent, #000 8%, #000 92%, transparent),
+    linear-gradient(to bottom, transparent, #000 20%, #000 80%, transparent);
+  -webkit-mask-composite: source-in;
+  mask-image:
+    linear-gradient(to right, transparent, #000 8%, #000 92%, transparent),
+    linear-gradient(to bottom, transparent, #000 20%, #000 80%, transparent);
+  mask-composite: intersect;
+  pointer-events: none;
+}
+
+.server-section > * {
+  position: relative;
+  z-index: 1;
 }
 
 .server-section > p:not(.eyebrow) {
@@ -394,13 +418,17 @@ a {
 }
 
 /* Sur mobile, la bannière est trop large : on utilise l'image
-   verticale faite pour mobile, affichée en entier (contain) et centrée. */
+   verticale faite pour mobile, affichée en entier (contain) et centrée,
+   avec le même fondu dans le décor. */
 @media (max-width: 768px) {
   .server-section {
+    background: linear-gradient(rgba(8, 13, 26, 0.55), rgba(8, 13, 26, 0.7));
+  }
+
+  .server-section::before {
     background:
       linear-gradient(rgba(8, 13, 26, 0.55), rgba(8, 13, 26, 0.7)),
       url("assets/logo%20arriere%20plan%20mobile.webp") center / contain no-repeat;
-    background-color: #080d1a;
   }
 }
 
