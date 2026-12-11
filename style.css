@@ -258,14 +258,16 @@ a {
 }
 
 /* L'image de fond est dans un calque séparé dont les bords s'estompent
-   (fondu) pour se fondre dans le décor sombre, sans rectangle visible. */
+   (fondu) pour se fondre dans le décor sombre, sans rectangle visible.
+   Sur ordinateur, la bannière remplit toute la section (cover) en
+   cadrant sur la droite (texte AXOR) plutôt que sur la gauche. */
 .server-section::before {
   content: "";
   position: absolute;
   inset: 0;
   background:
     linear-gradient(rgba(8, 13, 26, 0.75), rgba(8, 13, 26, 0.88)),
-    url("assets/banniere-accueil.png") center / contain no-repeat;
+    url("assets/banniere-accueil.png") right center / cover no-repeat;
   -webkit-mask-image:
     linear-gradient(to right, transparent, #000 8%, #000 92%, transparent),
     linear-gradient(to bottom, transparent, #000 20%, #000 80%, transparent);
