@@ -346,6 +346,15 @@ a {
   font-size: 0.8rem;
 }
 
+.footer a {
+  color: var(--gold);
+  text-decoration: underline;
+}
+
+.footer a:hover {
+  color: var(--gold-light);
+}
+
 .footer-brand {
   display: inline-block;
   color: var(--white);
