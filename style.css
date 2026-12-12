@@ -355,6 +355,11 @@ a {
   color: var(--gold-light);
 }
 
+.footer a.footer-brand {
+  color: var(--white);
+  text-decoration: none;
+}
+
 .footer-brand {
   display: inline-block;
   color: var(--white);
