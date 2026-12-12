@@ -432,7 +432,7 @@ a {
   .server-section::before {
     background:
       linear-gradient(rgba(8, 13, 26, 0.6), rgba(8, 13, 26, 0.75)),
-      url("assets/logo%20arriere%20plan%20mobile.webp") 62% center / cover no-repeat;
+      url("assets/logo-arriere-plan-mobile.webp") 62% center / cover no-repeat;
   }
 }
 
