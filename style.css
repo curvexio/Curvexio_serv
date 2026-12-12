@@ -19,6 +19,11 @@ html {
   scroll-behavior: smooth;
 }
 
+img {
+  max-width: 100%;
+  height: auto;
+}
+
 body {
   background: var(--background);
   color: var(--white);
@@ -164,7 +169,7 @@ a {
 /* SECTIONS */
 
 .section {
-  padding: 90px 8%;
+  padding: 60px 8%;
   text-align: center;
 }
 
@@ -461,7 +466,7 @@ a {
   }
 
   .section {
-    padding: 65px 6%;
+    padding: 45px 6%;
   }
 
 }
