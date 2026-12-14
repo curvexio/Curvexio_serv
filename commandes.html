@@ -399,6 +399,8 @@
     }
 
     searchInput.addEventListener("input", filterCommands);
+    const parametre = new URLSearchParams(window.location.search).get("q");
+    if (parametre) { searchInput.value = parametre; }
     filterCommands();
   });
 </script>
