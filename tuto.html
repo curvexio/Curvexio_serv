@@ -1,30 +1,10 @@
-
 <!DOCTYPE html>
 <html lang="fr">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Tutoriel - AXOR</title>
-  <meta name="description" content="Tutoriel AXOR : apprends à installer Minecraft Java, Fabric et le mod Curvexio pour rejoindre le serveur.">
-
-  <!-- Aperçu Discord / réseaux sociaux -->
-  <meta property="og:type" content="website">
-  <meta property="og:site_name" content="AXOR">
-  <meta property="og:title" content="Tutoriel - AXOR">
-  <meta property="og:description" content="Tutoriel AXOR : apprends à installer Minecraft Java, Fabric et le mod Curvexio pour rejoindre le serveur.">
-  <meta property="og:image" content="https://curvexio-servmc.duckdns.org/assets/lancement-du-jeu.png">
-  <meta property="og:url" content="https://curvexio-servmc.duckdns.org/tuto.html">
-
-  <!-- Aperçu X / Twitter -->
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Tutoriel - AXOR">
-  <meta name="twitter:description" content="Tutoriel AXOR : apprends à installer Minecraft Java, Fabric et le mod Curvexio pour rejoindre le serveur.">
-  <meta name="twitter:image" content="https://curvexio-servmc.duckdns.org/assets/lancement-du-jeu.png">
     <link rel="icon" type="image/x-icon" href="assets/favicon.ico">
-  <link rel="icon" type="image/png" sizes="192x192" href="assets/icon-192.png">
-  <link rel="icon" type="image/png" sizes="512x512" href="assets/icon-512.png">
-  <link rel="apple-touch-icon" href="assets/icon-192.png">
-  <meta name="robots" content="max-image-preview:large">
 
     <style>
         body {
@@ -98,6 +78,33 @@
             border-radius: 8px;
         }
 
+        .download-button {
+            display: inline-block;
+            margin: 15px 0 5px;
+            padding: 14px 28px;
+            background: #c9a227;
+            color: #080d1b;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 8px;
+        }
+
+        .server-address {
+            display: inline-block;
+            margin: 10px 0 5px;
+            padding: 10px 20px;
+            background: #080d1b;
+            border: 1px solid #c9a227;
+            border-radius: 8px;
+            font-family: monospace;
+            font-size: 1.15em;
+            color: #d6ad36;
+        }
+
+        .step a {
+            color: #d6ad36;
+        }
+
         footer {
             text-align: center;
             padding: 25px;
@@ -165,8 +172,9 @@
 
 <header>
     <img src="assets/logo-AXOR.png" alt="Logo AXOR">
-    <h1 id="installation-du-mod-axor">Installation du mod AXOR</h1>
+    <h1>Installation du mod AXOR</h1>
     <p>Suivez les étapes pour rejoindre le serveur.</p>
+    <p>Minecraft Java 26.3 · comptes Premium uniquement · mod AXOR 0.3.4 (Fabric) requis</p>
 </header>
 
 <main>
@@ -174,151 +182,95 @@
     <a href="index.html" class="back-button">← Retour à l'accueil</a>
 
     <section class="step">
-        <h2 id="etape-1-ouvrez-votre-launcher">Étape 1 — Ouvrez votre launcher</h2>
+        <h2>Étape 1 — Ouvrez votre launcher Modrinth</h2>
         <p>
-            Lancez votre launcher préféré, comme Modrinth, CurseForge, Prism Launcher ou ATLauncher, pour commencer l'installation.
+            Lancez Modrinth depuis votre ordinateur pour commencer l'installation.
         </p>
-        <img src="assets/ouvrez-votre-laucher.png" alt="Ouvrir le launcher Modrinth">
+        <img src="assets/Ouvrez%20votre%20laucher.png" alt="Ouvrir le launcher Modrinth">
     </section>
 
     <section class="step">
-        <h2 id="etape-2-creez-une-instance-en-26-3">Étape 2 — Créez une instance en 26.3</h2>
+        <h2>Étape 2 — Créez une instance en 26.3</h2>
         <p>
             Cliquez sur le bouton « + » pour créer une nouvelle instance,
-            puis choisissez la version Minecraft 26.3, celle utilisée par le serveur AXOR.
+            puis choisissez la version Minecraft 26.3.
         </p>
-        <img src="assets/creation-instance-26-3.png" alt="Création d'une instance en 26.3">
+        <img src="assets/création instance 26.3.png" alt="Création d'une instance en 26.3">
     </section>
 
     <section class="step">
-        <h2 id="etape-3-personnalisez-votre-instance">Étape 3 — Personnalisez votre instance</h2>
+        <h2>Étape 3 — Personnalisez votre instance</h2>
         <p>
-            Donnez un nom à votre instance, par exemple « AXOR », et choisissez
-            une image pour la personnaliser. Sélectionnez ensuite « Fabric »
-            comme mod loader, la version du jeu 26.3 et la version stable
-            de Fabric, puis cliquez sur « Create Instance » (Créer l'instance).
+            Donnez le nom que vous souhaitez à votre instance et choisissez
+            une image pour la personnaliser. Sélectionnez ensuite Fabric,
+            la version du jeu 26.3 et la version stable, puis cliquez sur
+            « Créer l'instance ».
         </p>
-        <img src="assets/creation-de-l-instance.png" alt="Création de l'instance">
+        <img src="assets/creation de l'instance.png" alt="Création de l'instance">
     </section>
 
     <section class="step">
-        <h2 id="etape-4-choisissez-le-setup-personnalise">Étape 4 — Choisissez le setup personnalisé</h2>
+        <h2>Étape 4 — Choisissez le setup personnalisé</h2>
         <p>
-            Sélectionnez l'option « Custom setup » (Setup personnalisé) pour
-            préparer votre instance selon les étapes du tutoriel.
+            Sélectionnez l'option « Setup personnalisé » pour préparer
+            votre instance selon les étapes du tutoriel.
         </p>
-        <img src="assets/setup-personalise.png" alt="Setup personnalisé">
+        <img src="assets/setup personalisé.png" alt="Setup personnalisé">
     </section>
 
     <section class="step">
-        <h2 id="etape-5-installez-les-mods-et-lancez-le-jeu">Étape 5 — Installez les mods et lancez le jeu</h2>
+        <h2>Étape 5 — Installez les mods et lancez le jeu</h2>
         <p>
-            Dans « Browse content » (Parcourir le contenu), recherchez
-            « Fabric API » et installez-le : il est indispensable pour faire
-            fonctionner le mod AXOR. Si vous voulez parler en vocal avec
-            les autres joueurs, installez aussi « Simple Voice Chat »
-            (facultatif, seulement pour le vocal). À votre première connexion,
-            le jeu vous demandera de régler votre microphone : suivez le guide,
-            choisissez « Push to Talk » (maintenir une touche pour parler) ou
-            « Voice Activation » (micro automatique). En jeu, la touche V
-            ouvre le menu du vocal.
-            Glissez ensuite le mod AXOR, téléchargé
-            depuis notre site, dans votre instance.
+            Dans « Parcourir le contenu », recherchez Fabric API et installez-le.
+            Téléchargez ensuite le mod AXOR 0.3.4 ci-dessous, puis glissez-le
+            dans votre instance.
         </p>
         <p>
-            Vous pouvez aussi ajouter d'autres mods et shaders selon vos
-            envies. Une fois terminé, cliquez sur « Play » (Jouer) pour
-            lancer le jeu.
+            <a href="downloads/curvexio-0.3.4.jar" class="download-button" download>Télécharger le mod AXOR 0.3.4</a>
         </p>
-        <img src="assets/lancement-du-jeu.png" alt="Lancement du jeu">
+        <p>
+            Vous pouvez également ajouter d'autres mods et shaders selon
+            vos envies. Une fois terminé, cliquez sur « Jouer ».
+        </p>
+        <img src="assets/Lancement du jeu.png" alt="Lancement du jeu">
     </section>
 
     <section class="step">
-        <h2 id="etape-6-accedez-au-multijoueur">Étape 6 — Accédez au multijoueur</h2>
+        <h2>Étape 6 — Accédez au multijoueur</h2>
         <p>
-            Une fois dans Minecraft, cliquez sur « Multiplayer »
-            (Multijoueur), puis sur « Add Server » (Ajouter un serveur)
-            pour enregistrer le serveur AXOR.
+            Dans Minecraft, cliquez sur « Multijoueur », puis sur
+            « Ajouter un serveur » pour enregistrer le serveur AXOR.
         </p>
         <img src="assets/Multijouer.png" alt="Menu multijoueur">
     </section>
 
     <section class="step">
-        <h2 id="etape-7-configurez-le-serveur-axor">Étape 7 — Configurez le serveur AXOR</h2>
+        <h2>Étape 7 — Configurez le serveur AXOR</h2>
         <p>
-            Dans « Server Name », donnez un nom au serveur, par exemple
-            « AXOR » (facultatif). Dans « Server Address », entrez l'adresse
-            du serveur, que vous trouverez sur notre site. Cliquez ensuite
-            sur « Done » (Terminé) pour enregistrer.
+            Renseignez le nom du serveur (facultatif), puis entrez
+            l'adresse du serveur :
         </p>
-        <img src="assets/reseigner-information-serveur.png" alt="Renseigner les informations du serveur">
+        <p>
+            <span class="server-address">curvexio.duckdns.org</span>
+        </p>
+        <p>
+            Cliquez ensuite sur « Done » pour enregistrer.
+        </p>
+        <img src="assets/reseigner information serveur.png" alt="Renseigner les informations du serveur">
     </section>
 
     <section class="step">
-        <h2 id="etape-8-bienvenue-sur-axor">Étape 8 — Bienvenue sur AXOR !</h2>
+        <h2>Étape 8 — Bienvenue sur AXOR !</h2>
         <p>
-            Et voilà, vous êtes prêt à rejoindre notre serveur !
-            Double-cliquez sur AXOR dans la liste pour vous connecter.
+            Et voilà, vous êtes prêts à rejoindre notre serveur !
             Profitez pleinement de l'aventure, explorez nos univers
             et amusez-vous avec la communauté.
         </p>
         <p>
-            Si vous rencontrez le moindre problème, n'hésitez pas à nous le signaler !
+            Si vous rencontrez le moindre problème, n'hésitez pas à nous le signaler
+            sur notre <a href="https://discord.gg/AhS5Zhm4cR">Discord</a> !
         </p>
-        <img src="assets/et-puis-profitez-et-laisszee-vous-guider.png" alt="Profiter du serveur AXOR">
-    </section>
-
-    <section class="step">
-        <h2 id="un-probleme-les-erreurs-les-plus-courantes">Un problème ? Les erreurs les plus courantes</h2>
-        <p>
-            Si le jeu ou le serveur refuse de démarrer, regarde d'abord
-            dans cette liste : la solution y est presque toujours.
-        </p>
-        <ul>
-            <li>
-                <strong>Écran en anglais du genre « Incompatible mods found! »
-                au lancement :</strong> Fabric API n'est pas installé.
-                Ajoute <strong>Fabric API</strong> (version 26.3) dans ton
-                dossier <strong>mods</strong>.
-            </li>
-            <li>
-                <strong>Le serveur te refuse et te liste ce qu'il faut</strong>
-                (Fabric Loader 0.19.5 ou plus récent, Fabric API, le mod AXOR) :
-                tu n'as pas le mod AXOR, ou tu n'as pas lancé le profil
-                <strong>Fabric</strong>. Installe le mod et lance bien ce profil.
-            </li>
-            <li>
-                <strong>« Ton mod AXOR est trop ancien » ou « n'est pas à jour » :</strong>
-                le serveur a été mis à jour. Télécharge la nouvelle version
-                du mod et remplace l'ancienne, en gardant un seul fichier
-                AXOR dans <strong>mods</strong>.
-            </li>
-            <li>
-                <strong>« Connexion refusée par l'anti-triche. Mod non autorisé » :</strong>
-                un de tes mods n'est pas accepté sur le serveur. Retire le mod
-                indiqué de ton dossier <strong>mods</strong>, puis reconnecte-toi.
-                Si tu penses que c'est une erreur, contacte l'équipe sur Discord.
-            </li>
-            <li>
-                <strong>« Le contrôle de connexion n'a pas reçu de réponse
-                de ton jeu » :</strong> ta connexion a coupé pendant l'arrivée.
-                Reconnecte-toi ; si ça continue, réinstalle le mod.
-            </li>
-            <li>
-                <strong>Des carrés à la place des icônes, ou un vieux menu :</strong>
-                ton mod n'est pas à jour. Mets-le à jour, le serveur te prévient
-                en clair quelques secondes après ton arrivée.
-            </li>
-            <li>
-                <strong>Le jeu ne veut pas se lancer du tout :</strong> mauvaise
-                version de Minecraft. Vérifie que ton profil Fabric est bien
-                en <strong>26.3</strong>.
-            </li>
-        </ul>
-        <p>
-            Toujours bloqué ? Viens demander de l'aide sur notre
-            <a href="https://discord.gg/AhS5Zhm4cR" target="_blank" rel="noopener noreferrer">Discord</a>.
-        </p>
+        <img src="assets/Et puis profitez et laisszee vous guider.png" alt="Profiter du serveur AXOR">
     </section>
 
     <a href="index.html" class="back-button">← Retour à l'accueil</a>
@@ -366,6 +318,5 @@
     });
 </script>
 
-<script src="recherche.js" defer></script>
 </body>
 </html>
