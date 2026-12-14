@@ -21,9 +21,14 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
   <title>AXOR — L'aventure prend de la hauteur</title>
+  <meta name="description" content="Découvre AXOR, un serveur Minecraft français : exploration, PvP, construction et mini-jeux. Rejoins l'aventure sur Astréa !">
 
   <link rel="stylesheet" href="style.css">
   <link rel="icon" type="image/x-icon" href="assets/favicon.ico">
+  <link rel="icon" type="image/png" sizes="192x192" href="assets/icon-192.png">
+  <link rel="icon" type="image/png" sizes="512x512" href="assets/icon-512.png">
+  <link rel="apple-touch-icon" href="assets/icon-192.png">
+  <meta name="robots" content="max-image-preview:large">
 
   <!-- Application installable AXOR -->
   <link rel="manifest" href="manifest.json">
@@ -113,6 +118,11 @@
       width: 100%;
       display: block;
       object-fit: cover;
+    }
+
+    .univers .card img.contain {
+      object-fit: contain;
+      background: #0a1120;
     }
 
     .univers .card-content {
@@ -225,9 +235,18 @@
       }
     }
   </style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "AXOR",
+    "alternateName": "AXOR — L'aventure prend de la hauteur",
+    "url": "https://curvexio-servmc.duckdns.org/"
+  }
+  </script>
 </head>
 
-<body>
+<body class="home">
 
 <header class="header">
   <a href="index.html" class="brand">
@@ -255,8 +274,8 @@
 <section class="hero" id="accueil">
   <div class="hero-content">
     <p class="eyebrow">BIENVENUE SUR NOTRE SERVEUR MINECRAFT</p>
-    <h1>AXOR</h1>
-    <h2>L'aventure prend de la hauteur.</h2>
+    <h1 id="axor">AXOR</h1>
+    <h2 id="l-aventure-prend-de-la-hauteur">L'aventure prend de la hauteur.</h2>
 
     <p>
       Explore un univers unique, rencontre une communauté,
@@ -270,7 +289,7 @@
 
 <section class="intro section">
   <p class="eyebrow">UN UNIVERS À DÉCOUVRIR</p>
-  <h2>Bienvenue dans l'aventure</h2>
+  <h2 id="bienvenue-dans-l-aventure">Bienvenue dans l'aventure</h2>
 
   <p>
     AXOR est un serveur Minecraft imaginé pour rassembler
@@ -281,7 +300,7 @@
 
 <section class="section univers" id="univers">
   <p class="eyebrow">EXPLORE NOS DIFFÉRENTS MONDES</p>
-  <h2>Les univers d'AXOR</h2>
+  <h2 id="les-univers-d-axor">Les univers d'AXOR</h2>
 
   <div class="cards">
 
@@ -289,7 +308,7 @@
       <img src="assets/astrea-lobby.png" alt="Astréa">
       <div class="card-content">
         <span class="number">01</span>
-        <h3>Astréa — Le Lobby</h3>
+        <h3 id="astrea-le-lobby">Astréa — Le Lobby</h3>
         <p>
           Découvre le cœur d'AXOR, un lieu de rencontre
           pour préparer tes prochaines aventures.
@@ -302,7 +321,7 @@
       <img src="assets/exploration.png" alt="Nos univers">
       <div class="card-content">
         <span class="number">02</span>
-        <h3>Nos univers</h3>
+        <h3 id="nos-univers">Nos univers</h3>
         <p>
           Pars à la découverte de nouveaux paysages,
           de lieux mystérieux et de secrets cachés.
@@ -315,7 +334,7 @@
       <img src="assets/pvp.png" alt="PvP">
       <div class="card-content">
         <span class="number">03</span>
-        <h3>PvP</h3>
+        <h3 id="pvp">PvP</h3>
         <p>
           Affronte d'autres joueurs, développe tes compétences
           et prouve ta valeur dans les combats.
@@ -328,7 +347,7 @@
       <img src="assets/construction-communaute.png" alt="Construction et communauté">
       <div class="card-content">
         <span class="number">04</span>
-        <h3>Construction & Communauté</h3>
+        <h3 id="construction-communaute">Construction & Communauté</h3>
         <p>
           Construis, partage tes créations et participe
           à la vie de la communauté.
@@ -341,7 +360,7 @@
       <img src="assets/grotte-astrea.png" alt="La Grotte Astréa">
       <div class="card-content">
         <span class="number">05</span>
-        <h3>La Grotte Astréa</h3>
+        <h3 id="la-grotte-astrea">La Grotte Astréa</h3>
         <p>
           Découvre un espace rempli de mini-jeux,
           d'activités et de lieux à explorer.
@@ -355,7 +374,7 @@
       <img src="assets/astrea-zone-rencontre.png" alt="Bien débuter sur AXOR">
       <div class="card-content">
         <span class="number">06</span>
-        <h3>Bien débuter</h3>
+        <h3 id="bien-debuter">Bien débuter</h3>
         <p>
           Découvre les premières étapes de ton aventure,
           apprends à utiliser le serveur et prends tes repères sur AXOR.
@@ -369,7 +388,7 @@
       <img src="assets/Impulse_Command_Block.png" alt="Commandes du serveur">
       <div class="card-content">
         <span class="number">07</span>
-        <h3>Commandes</h3>
+        <h3 id="commandes">Commandes</h3>
         <p>
           Retrouve toutes les commandes utiles du serveur,
           classées par thème pour trouver rapidement celle qu'il te faut.
@@ -380,10 +399,10 @@
 
     <!-- FAQ -->
     <article class="card">
-      <img src="assets/lucky_block.png" alt="Questions fréquentes sur AXOR">
+      <img src="assets/lucky_block.png" class="contain" alt="Questions fréquentes sur AXOR">
       <div class="card-content">
         <span class="number">08</span>
-        <h3>FAQ</h3>
+        <h3 id="faq">FAQ</h3>
         <p>
           Retrouve les réponses aux questions fréquentes
           sur le serveur, son fonctionnement et ses fonctionnalités.
@@ -397,7 +416,7 @@
       <img src="assets/mini_jeu_acceuil.png" alt="Les mini-jeux d'AXOR">
       <div class="card-content">
         <span class="number">09</span>
-        <h3>Mini-jeux</h3>
+        <h3 id="mini-jeux">Mini-jeux</h3>
         <p>
           Relève des défis, teste tes réflexes et ta mémoire,
           bats tes records et gagne des récompenses en Azur.
@@ -408,10 +427,10 @@
 
     <!-- Fonctionnalités -->
     <article class="card">
-      <img src="assets/fonctionnaliter_acceuil.png" alt="Les fonctionnalités d'AXOR">
+      <img src="assets/fonctionnaliter_acceuil.png" class="contain" alt="Les fonctionnalités d'AXOR">
       <div class="card-content">
         <span class="number">10</span>
-        <h3>Fonctionnalités</h3>
+        <h3 id="fonctionnalites">Fonctionnalités</h3>
         <p>
           Découvre les systèmes d'AXOR : monnaie, marché,
           boutique, récompenses et bien d'autres surprises.
@@ -425,7 +444,7 @@
 
 <section class="server-section section" id="serveur">
   <p class="eyebrow">REJOINS-NOUS</p>
-  <h2>Prêt à nous rejoindre ?</h2>
+  <h2 id="pret-a-nous-rejoindre">Prêt à nous rejoindre ?</h2>
 
   <p>
     L'aventure AXOR n'attend plus que toi.
@@ -484,14 +503,15 @@
 
     <!-- Téléchargement du mod -->
     <div class="download-section">
-      <h3>Télécharger le mod AXOR</h3>
+      <h3 id="telecharger-le-mod-axor">Télécharger le mod AXOR</h3>
       <p class="mod-version">Version 0.3.4</p>
 
       <div class="download-buttons">
         <a
-          href="downloads/curvexio-0.3.4.jar"
+          href="https://github.com/curvexio/Curvexio_serv/releases/latest"
           class="main-button"
-          download>
+          target="_blank"
+          rel="noopener noreferrer">
           Télécharger le mod
         </a>
 
@@ -517,14 +537,14 @@
 
   <p>L'aventure prend de la hauteur.</p>
 
-  <p><a href="histoire.html">Notre histoire</a> · <a href="tuto.html">Tutoriel</a></p>
-
   <p>© 2026 AXOR — Tous droits réservés.</p>
+
+  <p><a href="privacy.html">Confidentialité</a></p>
 
     <!-- Lien retour Serveurs-Minecraft.org -->
   <p class="directory-link">
     Référencement :
-    <a href="http://www.serveurs-minecraft.org/" target="_blank" rel="noopener noreferrer">
+    <a href="https://www.serveurs-minecraft.org/" target="_blank" rel="noopener noreferrer">
       Serveur Minecraft
     </a>
   </p>
@@ -548,6 +568,7 @@ if ("serviceWorker" in navigator) {
 }
 </script>
 
+<script src="recherche.js" defer></script>
 </body>
 </html>
     
