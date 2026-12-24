@@ -1,87 +1,95 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Partenaires — NEON BAR | AXOR</title>
-  <meta name="description" content="Découvrez NEON BAR, notre partenaire : un hub gaming gratuit pour PC qui rassemble votre bibliothèque de jeux, votre profil, vos badges et vos outils de stream.">
-  <link rel="stylesheet" href="style.css">
-  <link rel="icon" href="favicon.ico">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Découvrez NEON BAR, partenaire d'AXOR : un hub gaming gratuit pour PC avec bibliothèque automatique, profil et badges, manettes Xbox et PS5, OBS et RGB.">
+    <title>Partenaires — NEON BAR | AXOR</title>
+    <link rel="icon" type="image/x-icon" href="assets/favicon.ico">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+    <style>
+        .info-hero { text-align: center; max-width: 1100px; margin: 0 auto; padding: 56px 20px 10px; }
+        .info-hero h1 { font-size: clamp(42px, 7vw, 72px); margin: 10px 0 14px; line-height: 1; }
+        .info-hero p { max-width: 760px; margin: 0 auto; color: var(--text-muted); font-size: 18px; line-height: 1.6; }
+        .info-content { padding-top: 28px; }
+        .info-content .faq-list { max-width: 860px; margin: 0 auto; }
+        .info-back { text-align: center; padding: 10px 20px 44px; }
+    </style>
 </head>
 <body>
 
 <header class="header">
-  <a class="brand" href="index.html">
-    <span class="brand-mark">A</span>
-    <span class="brand-text">AXOR <sup>BY AXEL</sup></span>
-  </a>
-  <nav class="navigation">
-    <a href="partenaires.html" aria-current="page">Partenaires</a>
-    <a href="index.html">Accueil</a>
-    <a href="fonctionnalites.html">Fonctionnalités</a>
-    <a href="astrea.html">Astréa</a>
-    <a href="exploration.html">Exploration</a>
-    <a href="construction.html">Construction</a>
-    <a href="grotte.html">Grotte</a>
-    <a href="pvp.html">PvP</a>
-    <a href="mini-jeux.html">Mini-jeux</a>
-    <a href="commandes.html">Commandes</a>
-    <a href="bien-debuter.html">Bien débuter</a>
-    <a href="faq.html">FAQ</a>
-  </nav>
+    <a class="brand" href="index.html" aria-label="Retour à l'accueil AXOR">
+        <img src="assets/axor-logo.png" alt="" class="brand-logo">
+        <span>AXOR <small>BY AXEL</small></span>
+    </a>
+    <nav class="navigation">
+        <a href="partenaires.html" aria-current="page">Partenaires</a>
+        <a href="astrea.html">Astréa — Le Lobby</a>
+        <a href="index.html#univers">Les univers</a>
+        <a href="pvp.html">PvP</a>
+        <a href="construction.html">Construction</a>
+        <a href="grotte.html">Grotte</a>
+        <a href="bien-debuter.html">Bien débuter</a>
+        <a href="commandes.html">Commandes</a>
+        <a href="faq.html">FAQ</a>
+    </nav>
 </header>
 
-<main class="info-page">
-  <section class="info-hero">
-    <p class="eyebrow">Nos partenaires</p>
-    <h1>NEON BAR</h1>
-    <p>NEON BAR est un hub gaming gratuit pour PC : un seul endroit pour lancer vos jeux, suivre votre profil de joueur et préparer vos sessions, du solo au stream.</p>
-    <p>
-      <a class="main-button" href="https://neonbar.duckdns.org" target="_blank" rel="noopener noreferrer">Découvrir NEON BAR</a>
-    </p>
-  </section>
+<main>
+    <section class="info-hero">
+        <p class="eyebrow">Nos partenaires</p>
+        <h1>NEON BAR</h1>
+        <p>NEON BAR est un hub gaming gratuit pour PC : un seul endroit pour lancer vos jeux, suivre votre profil de joueur et préparer vos sessions, du solo au stream.</p>
+        <p style="margin-top: 22px;">
+            <a class="main-button" href="https://neonbar.duckdns.org" target="_blank" rel="noopener noreferrer">Découvrir NEON BAR</a>
+        </p>
+    </section>
 
-  <section class="faq-list">
-    <div class="faq-item">
-      <h2 id="bibliotheque-automatique">🎮 Bibliothèque automatique</h2>
-      <p>Vos jeux PC sont rassemblés automatiquement dans une bibliothèque unique : plus besoin de chercher dans quel lanceur se trouve chaque titre, tout est à portée de clic.</p>
+    <section class="section info-content">
+        <div class="faq-list">
+            <div class="faq-item">
+                <h2 id="bibliotheque-automatique">🎮 Bibliothèque automatique</h2>
+                <p>Vos jeux PC sont rassemblés automatiquement dans une bibliothèque unique : plus besoin de chercher dans quel lanceur se trouve chaque titre, tout est à portée de clic.</p>
+            </div>
+
+            <div class="faq-item">
+                <h2 id="profil-et-badges">🏅 Profil et badges</h2>
+                <p>Créez votre profil de joueur et collectionnez des badges au fil de vos parties pour afficher votre parcours et vos réussites.</p>
+            </div>
+
+            <div class="faq-item">
+                <h2 id="manettes">🕹️ Manette Xbox et PS5</h2>
+                <p>NEON BAR prend en charge les manettes Xbox et PlayStation 5 pour naviguer et jouer confortablement, comme sur console.</p>
+            </div>
+
+            <div class="faq-item">
+                <h2 id="obs-et-rgb">🎥 OBS et RGB</h2>
+                <p>Préparez vos lives avec l'intégration OBS et personnalisez l'ambiance de votre setup grâce au RGB : votre espace de jeu à vos couleurs, prêt à streamer.</p>
+            </div>
+
+            <div class="faq-item">
+                <h2 id="rejoindre-neon-bar">🚀 Rejoindre NEON BAR</h2>
+                <p>NEON BAR est gratuit sur PC. Retrouvez le projet et sa communauté :</p>
+                <ul>
+                    <li><a href="https://neonbar.duckdns.org" target="_blank" rel="noopener noreferrer">Site officiel : neonbar.duckdns.org</a></li>
+                    <li><a href="https://discord.gg/52ZbPaBHjc" target="_blank" rel="noopener noreferrer">Serveur Discord</a></li>
+                    <li><a href="https://www.youtube.com/@neonbar_officiel" target="_blank" rel="noopener noreferrer">Chaîne YouTube @neonbar_officiel</a></li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <div class="info-back">
+        <a href="index.html" class="main-button">Retour à l'accueil</a>
     </div>
-
-    <div class="faq-item">
-      <h2 id="profil-et-badges">🏅 Profil et badges</h2>
-      <p>Créez votre profil de joueur et collectionnez des badges au fil de vos parties pour afficher votre parcours et vos réussites.</p>
-    </div>
-
-    <div class="faq-item">
-      <h2 id="manettes">🕹️ Manette Xbox et PS5</h2>
-      <p>NEON BAR prend en charge les manettes Xbox et PlayStation 5 pour naviguer et jouer confortablement, comme sur console.</p>
-    </div>
-
-    <div class="faq-item">
-      <h2 id="obs-et-rgb">🎥 OBS et RGB</h2>
-      <p>Préparez vos lives avec l'intégration OBS et personnalisez l'ambiance de votre setup grâce au RGB : votre espace de jeu à vos couleurs, prêt à streamer.</p>
-    </div>
-
-    <div class="faq-item">
-      <h2 id="rejoindre-neon-bar">🚀 Rejoindre NEON BAR</h2>
-      <p>NEON BAR est gratuit sur PC. Retrouvez le projet et sa communauté :</p>
-      <ul>
-        <li><a href="https://neonbar.duckdns.org" target="_blank" rel="noopener noreferrer">Site officiel : neonbar.duckdns.org</a></li>
-        <li><a href="https://discord.gg/52ZbPaBHjc" target="_blank" rel="noopener noreferrer">Serveur Discord</a></li>
-        <li><a href="https://www.youtube.com/@neonbar_officiel" target="_blank" rel="noopener noreferrer">Chaîne YouTube @neonbar_officiel</a></li>
-      </ul>
-    </div>
-  </section>
-
-  <div class="info-back">
-    <a href="index.html" class="main-button">Retour à l'accueil</a>
-  </div>
 </main>
 
 <footer class="footer">
-  <a href="index.html" class="footer-brand">AXOR <sup>BY AXEL</sup></a>
-  <p>L'aventure prend de la hauteur.</p>
-  <p>© 2026 AXOR — Tous droits réservés.</p>
+    <a href="index.html" class="footer-brand">AXOR <sup>BY AXEL</sup></a>
+    <p>L'aventure prend de la hauteur.</p>
+    <p>© 2026 AXOR — Tous droits réservés.</p>
 </footer>
 <script src="lightbox.js"></script>
 <script src="recherche.js" defer></script>
